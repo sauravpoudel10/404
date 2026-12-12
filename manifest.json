@@ -1,0 +1,1775 @@
+{
+  "cards": [
+    {
+      "id": "20261210-122004-crimean-bridge-repairs-strike-fears",
+      "story_id": "crimean-bridge-repairs-strike-fears",
+      "file": "cards/20261210-122004-crimean-bridge-repairs-strike-fears.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261210-122004-crimean-bridge-repairs-strike-fears.jpg",
+      "created_at": "2026-12-10T12:20:04.896463+00:00",
+      "style": "feature",
+      "slot": 4,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "Russia is working to repair the Crimean bridge as reports say fears of another Ukrainian strike are growing. The story was reported by UNITED24 Media.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20261210-133421-lsu-jayce-brown-transfer-portal",
+      "story_id": "lsu-jayce-brown-transfer-portal",
+      "file": "cards/20261210-133421-lsu-jayce-brown-transfer-portal.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261210-133421-lsu-jayce-brown-transfer-portal.jpg",
+      "created_at": "2026-12-10T13:34:21.828269+00:00",
+      "style": "poster",
+      "slot": 5,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "LSU receiver Jayce Brown plans to enter the NCAA transfer portal, and the search interest suggests more Tigers players could follow.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      },
+      "video_file": "cards/20261210-133421-lsu-jayce-brown-transfer-portal.mp4",
+      "video_url": "https://sauravpoudel10.github.io/404/cards/20261210-133421-lsu-jayce-brown-transfer-portal.mp4"
+    },
+    {
+      "id": "20261210-144940-apple-up-29-percent-tech-slump",
+      "story_id": "apple-up-29-percent-tech-slump",
+      "file": "cards/20261210-144940-apple-up-29-percent-tech-slump.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261210-144940-apple-up-29-percent-tech-slump.jpg",
+      "created_at": "2026-12-10T14:49:40.656348+00:00",
+      "style": "carousel",
+      "slot": 6,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "Apple is up 29% this year while much of tech slumps, and investors are asking whether it can work as a steady long-term holding. This is market news, not investment advice.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20261210-144940-apple-up-29-percent-tech-slump-2.jpg",
+        "cards/20261210-144940-apple-up-29-percent-tech-slump-3.jpg",
+        "cards/20261210-144940-apple-up-29-percent-tech-slump-4.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20261210-144940-apple-up-29-percent-tech-slump.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261210-144940-apple-up-29-percent-tech-slump-2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261210-144940-apple-up-29-percent-tech-slump-3.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261210-144940-apple-up-29-percent-tech-slump-4.jpg"
+      ]
+    },
+    {
+      "id": "20261210-160636-oil-two-week-high-uae-nuclear-plant-dron",
+      "story_id": "oil-two-week-high-uae-nuclear-plant-drone",
+      "file": "cards/20261210-160636-oil-two-week-high-uae-nuclear-plant-dron.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261210-160636-oil-two-week-high-uae-nuclear-plant-dron.jpg",
+      "created_at": "2026-12-10T16:06:36.938375+00:00",
+      "style": "classic",
+      "slot": 7,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "Oil prices touched a two-week high after a drone attack on a nuclear power plant in the United Arab Emirates, according to EnergyNow.com. The headline reports no casualty figures.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20261210-172052-texas-police-48-arrests-blocked-immigrat",
+      "story_id": "texas-police-48-arrests-blocked-immigration-law",
+      "file": "cards/20261210-172052-texas-police-48-arrests-blocked-immigrat.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261210-172052-texas-police-48-arrests-blocked-immigrat.jpg",
+      "created_at": "2026-12-10T17:20:52.306830+00:00",
+      "style": "poster",
+      "slot": 8,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "The Texas Tribune reports that at least 48 people were arrested under a blocked state immigration law, and many of them were later deported. The story raises questions about how the law was enforced while it was on hold.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      },
+      "video_file": "cards/20261210-172052-texas-police-48-arrests-blocked-immigrat.mp4",
+      "video_url": "https://sauravpoudel10.github.io/404/cards/20261210-172052-texas-police-48-arrests-blocked-immigrat.mp4"
+    },
+    {
+      "id": "20261210-183515-deepseek-250b-shanghai-ipo",
+      "story_id": "deepseek-250b-shanghai-ipo",
+      "file": "cards/20261210-183515-deepseek-250b-shanghai-ipo.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261210-183515-deepseek-250b-shanghai-ipo.jpg",
+      "created_at": "2026-12-10T18:35:15.533842+00:00",
+      "style": "carousel",
+      "slot": 9,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "Chinese AI startup DeepSeek is reportedly weighing a Shanghai IPO at a $250 billion valuation, nearly triple its October level. Reports say a filing could come by early February.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20261210-183515-deepseek-250b-shanghai-ipo-2.jpg",
+        "cards/20261210-183515-deepseek-250b-shanghai-ipo-3.jpg",
+        "cards/20261210-183515-deepseek-250b-shanghai-ipo-4.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20261210-183515-deepseek-250b-shanghai-ipo.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261210-183515-deepseek-250b-shanghai-ipo-2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261210-183515-deepseek-250b-shanghai-ipo-3.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261210-183515-deepseek-250b-shanghai-ipo-4.jpg"
+      ]
+    },
+    {
+      "id": "20261210-195011-gukesh-sindarov-world-chess-championship",
+      "story_id": "gukesh-sindarov-world-chess-championship-game-13",
+      "file": "cards/20261210-195011-gukesh-sindarov-world-chess-championship.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261210-195011-gukesh-sindarov-world-chess-championship.jpg",
+      "created_at": "2026-12-10T19:50:11.694039+00:00",
+      "style": "poster",
+      "slot": 10,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "The FIDE World Championship match between Gukesh Dommaraju and Javokhir Sindarov reached Game 13, drawing a surge of US searches for live updates and how to watch.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20261210-210601-ukraine-strikes-bolkhov-electronics-plan",
+      "story_id": "ukraine-strikes-bolkhov-electronics-plant",
+      "file": "cards/20261210-210601-ukraine-strikes-bolkhov-electronics-plan.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261210-210601-ukraine-strikes-bolkhov-electronics-plan.jpg",
+      "created_at": "2026-12-10T21:06:01.928255+00:00",
+      "style": "feature",
+      "slot": 11,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "Ukrainian military-focused outlet \u041c\u0456\u043b\u0456\u0442\u0430\u0440\u043d\u0438\u0439 reports a strike on a Russian military electronics manufacturer in Bolkhov. The details have not been independently confirmed in these headlines.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "video_file": "cards/20261210-210601-ukraine-strikes-bolkhov-electronics-plan.mp4",
+      "video_url": "https://sauravpoudel10.github.io/404/cards/20261210-210601-ukraine-strikes-bolkhov-electronics-plan.mp4"
+    },
+    {
+      "id": "20261210-222211-micron-4-percent-drop-despite-buyback",
+      "story_id": "micron-4-percent-drop-despite-buyback",
+      "file": "cards/20261210-222211-micron-4-percent-drop-despite-buyback.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261210-222211-micron-4-percent-drop-despite-buyback.jpg",
+      "created_at": "2026-12-10T22:22:11.564038+00:00",
+      "style": "carousel",
+      "slot": 12,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "Micron shares slipped 4% today even with a massive $35 billion buyback announced. Wall Street sold off as AI fears and more rate hikes weighed on tech.",
+      "extra": false,
+      "posted": {
+        "instagram": false,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20261210-222211-micron-4-percent-drop-despite-buyback-2.jpg",
+        "cards/20261210-222211-micron-4-percent-drop-despite-buyback-3.jpg",
+        "cards/20261210-222211-micron-4-percent-drop-despite-buyback-4.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20261210-222211-micron-4-percent-drop-despite-buyback.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261210-222211-micron-4-percent-drop-despite-buyback-2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261210-222211-micron-4-percent-drop-despite-buyback-3.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261210-222211-micron-4-percent-drop-despite-buyback-4.jpg"
+      ]
+    },
+    {
+      "id": "20261210-233616-doj-lawyer-voter-data-grab-admission",
+      "story_id": "doj-lawyer-voter-data-grab-admission",
+      "file": "cards/20261210-233616-doj-lawyer-voter-data-grab-admission.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261210-233616-doj-lawyer-voter-data-grab-admission.jpg",
+      "created_at": "2026-12-10T23:36:16.425600+00:00",
+      "style": "poster",
+      "slot": 13,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "A DOJ lawyer told a Democracy Docket report he could not defend the administration's voter data request, saying 'I apologize. I don't know.' The exchange has put the request under scrutiny.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20261211-005104-house-fourth-vote-block-iran-strikes",
+      "story_id": "house-fourth-vote-block-iran-strikes",
+      "file": "cards/20261211-005104-house-fourth-vote-block-iran-strikes.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261211-005104-house-fourth-vote-block-iran-strikes.jpg",
+      "created_at": "2026-12-11T00:51:04.858409+00:00",
+      "style": "classic",
+      "slot": 14,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "The House has voted for the fourth time to block new strikes on Iran, according to The Washington Post. Senators have also voiced frustration with the war and the officials running it.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "video_file": "cards/20261211-005104-house-fourth-vote-block-iran-strikes.mp4",
+      "video_url": "https://sauravpoudel10.github.io/404/cards/20261211-005104-house-fourth-vote-block-iran-strikes.mp4"
+    },
+    {
+      "id": "20261211-020658-chivas-cruz-azul-apertura-2026-final-fir",
+      "story_id": "chivas-cruz-azul-apertura-2026-final-first-leg",
+      "file": "cards/20261211-020658-chivas-cruz-azul-apertura-2026-final-fir.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261211-020658-chivas-cruz-azul-apertura-2026-final-fir.jpg",
+      "created_at": "2026-12-11T02:06:58.994103+00:00",
+      "style": "poster",
+      "slot": 15,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "Chivas and Cruz Azul open the Apertura 2026 Final in the first leg, and US search interest is climbing this hour. Here is what to know before kickoff.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20261211-032043-rogo-400m-ai-investment-banks",
+      "story_id": "rogo-400m-ai-investment-banks",
+      "file": "cards/20261211-032043-rogo-400m-ai-investment-banks.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261211-032043-rogo-400m-ai-investment-banks.jpg",
+      "created_at": "2026-12-11T03:20:43.068780+00:00",
+      "style": "carousel",
+      "slot": 16,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "Rogo has raised $400 million to expand its AI operating system for investment banks. The round puts a large sum behind AI tools aimed at the finance industry.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20261211-032043-rogo-400m-ai-investment-banks-2.jpg",
+        "cards/20261211-032043-rogo-400m-ai-investment-banks-3.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20261211-032043-rogo-400m-ai-investment-banks.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261211-032043-rogo-400m-ai-investment-banks-2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261211-032043-rogo-400m-ai-investment-banks-3.jpg"
+      ]
+    },
+    {
+      "id": "20261211-043628-h1b-pay-hike-dol-final-rule",
+      "story_id": "h1b-pay-hike-dol-final-rule",
+      "file": "cards/20261211-043628-h1b-pay-hike-dol-final-rule.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261211-043628-h1b-pay-hike-dol-final-rule.jpg",
+      "created_at": "2026-12-11T04:36:28.871957+00:00",
+      "style": "feature",
+      "slot": 17,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "The Labor Department's final rule raises pay requirements for H-1B workers by tens of thousands, according to Bloomberg Law. The change will affect how companies hire skilled foreign workers.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      },
+      "video_file": "cards/20261211-043628-h1b-pay-hike-dol-final-rule.mp4",
+      "video_url": "https://sauravpoudel10.github.io/404/cards/20261211-043628-h1b-pay-hike-dol-final-rule.mp4"
+    },
+    {
+      "id": "20261211-055030-lakers-doncic-calf-contusion-jazz-out",
+      "story_id": "lakers-doncic-calf-contusion-jazz-out",
+      "file": "cards/20261211-055030-lakers-doncic-calf-contusion-jazz-out.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261211-055030-lakers-doncic-calf-contusion-jazz-out.jpg",
+      "created_at": "2026-12-11T05:50:30.890688+00:00",
+      "style": "classic",
+      "slot": 18,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "The Lakers will be without Luka Doncic against the Jazz after he was ruled out with a calf contusion, and two other starters are also out. Search interest in the team has spiked as fans check the injury report.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20261211-070508-russia-northern-ukraine-shopping-centre-",
+      "story_id": "russia-northern-ukraine-shopping-centre-strike",
+      "file": "cards/20261211-070508-russia-northern-ukraine-shopping-centre-.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261211-070508-russia-northern-ukraine-shopping-centre-.jpg",
+      "created_at": "2026-12-11T07:05:08.287596+00:00",
+      "style": "poster",
+      "slot": 19,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "A deadly Russian air strike hit a shopping centre in northern Ukraine, as Zelenskyy said strikes on energy sites continue despite a claimed energy ceasefire.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "video_file": "cards/20261211-070508-russia-northern-ukraine-shopping-centre-.mp4",
+      "video_url": "https://sauravpoudel10.github.io/404/cards/20261211-070508-russia-northern-ukraine-shopping-centre-.mp4"
+    },
+    {
+      "id": "20261211-082149-starbucks-winter-menu-jan-4",
+      "story_id": "starbucks-winter-menu-jan-4",
+      "file": "cards/20261211-082149-starbucks-winter-menu-jan-4.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261211-082149-starbucks-winter-menu-jan-4.jpg",
+      "created_at": "2026-12-11T08:21:49.196147+00:00",
+      "style": "poster",
+      "slot": 0,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "Starbucks' winter menu lands January 4 with new drinks and food, and it is drawing a lot of US searches this hour. The launch is a reminder that seasonal menus are a regular fixture of the coffee chain's calendar.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      },
+      "video_file": "cards/20261211-082149-starbucks-winter-menu-jan-4.mp4",
+      "video_url": "https://sauravpoudel10.github.io/404/cards/20261211-082149-starbucks-winter-menu-jan-4.mp4"
+    },
+    {
+      "id": "20261211-093653-ukraine-military-drone-factory-three-wor",
+      "story_id": "ukraine-military-drone-factory-three-workshops",
+      "file": "cards/20261211-093653-ukraine-military-drone-factory-three-wor.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261211-093653-ukraine-military-drone-factory-three-wor.jpg",
+      "created_at": "2026-12-11T09:36:53.730238+00:00",
+      "style": "poster",
+      "slot": 1,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "Ukraine's military says it counted three drone factory workshops destroyed, while a Russian governor named only a trade equipment plant. The two accounts differ and have not been independently confirmed in these headlines.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20261211-105046-auterion-150m-military-drone-software",
+      "story_id": "auterion-150m-military-drone-software",
+      "file": "cards/20261211-105046-auterion-150m-military-drone-software.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261211-105046-auterion-150m-military-drone-software.jpg",
+      "created_at": "2026-12-11T10:50:46.245890+00:00",
+      "style": "carousel",
+      "slot": 2,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "Auterion has raised $150 million to expand its military drone software. It is one of the larger startup funding rounds in this week's headlines.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20261211-105046-auterion-150m-military-drone-software-2.jpg",
+        "cards/20261211-105046-auterion-150m-military-drone-software-3.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20261211-105046-auterion-150m-military-drone-software.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261211-105046-auterion-150m-military-drone-software-2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261211-105046-auterion-150m-military-drone-software-3.jpg"
+      ]
+    },
+    {
+      "id": "20261211-120613-senate-funding-bill-shutdown-deadline",
+      "story_id": "senate-funding-bill-shutdown-deadline",
+      "file": "cards/20261211-120613-senate-funding-bill-shutdown-deadline.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261211-120613-senate-funding-bill-shutdown-deadline.jpg",
+      "created_at": "2026-12-11T12:06:13.766967+00:00",
+      "style": "poster",
+      "slot": 3,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "The Senate is working against a deadline to pass a funding bill and avert a government shutdown. Federal services and paychecks depend on the outcome.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "video_file": "cards/20261211-120613-senate-funding-bill-shutdown-deadline.mp4",
+      "video_url": "https://sauravpoudel10.github.io/404/cards/20261211-120613-senate-funding-bill-shutdown-deadline.mp4"
+    },
+    {
+      "id": "20261211-132040-nato-allies-split-ukraine-baltic-drone-s",
+      "story_id": "nato-allies-split-ukraine-baltic-drone-strikes",
+      "file": "cards/20261211-132040-nato-allies-split-ukraine-baltic-drone-s.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261211-132040-nato-allies-split-ukraine-baltic-drone-s.jpg",
+      "created_at": "2026-12-11T13:20:40.555945+00:00",
+      "style": "feature",
+      "slot": 4,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "NATO allies are reportedly at odds over Ukrainian drone strikes in the Baltic Sea, a key shipping route. The headlines do not yet say how the disagreement will be resolved.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20261211-143621-diane-rehm-physician-assisted-death",
+      "story_id": "diane-rehm-physician-assisted-death",
+      "file": "cards/20261211-143621-diane-rehm-physician-assisted-death.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261211-143621-diane-rehm-physician-assisted-death.jpg",
+      "created_at": "2026-12-11T14:36:21.691140+00:00",
+      "style": "poster",
+      "slot": 5,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "Former NPR host Diane Rehm is speaking publicly about choosing physician-assisted death, and about what families need to discuss around medical aid in dying.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      },
+      "video_file": "cards/20261211-143621-diane-rehm-physician-assisted-death.mp4",
+      "video_url": "https://sauravpoudel10.github.io/404/cards/20261211-143621-diane-rehm-physician-assisted-death.mp4"
+    },
+    {
+      "id": "20261211-155108-wall-st-3-percent-drop-ai-fears",
+      "story_id": "wall-st-3-percent-drop-ai-fears",
+      "file": "cards/20261211-155108-wall-st-3-percent-drop-ai-fears.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261211-155108-wall-st-3-percent-drop-ai-fears.jpg",
+      "created_at": "2026-12-11T15:51:08.684630+00:00",
+      "style": "carousel",
+      "slot": 6,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "Wall Street fell around 3% as AI worries hit tech stocks and investors weighed more interest rate hikes. The move shows how sensitive markets are to rates and AI spending.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20261211-155108-wall-st-3-percent-drop-ai-fears-2.jpg",
+        "cards/20261211-155108-wall-st-3-percent-drop-ai-fears-3.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20261211-155108-wall-st-3-percent-drop-ai-fears.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261211-155108-wall-st-3-percent-drop-ai-fears-2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261211-155108-wall-st-3-percent-drop-ai-fears-3.jpg"
+      ]
+    },
+    {
+      "id": "20261211-170638-kyiv-car-bomb-senior-commander-four-kill",
+      "story_id": "kyiv-car-bomb-senior-commander-four-killed",
+      "file": "cards/20261211-170638-kyiv-car-bomb-senior-commander-four-kill.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261211-170638-kyiv-car-bomb-senior-commander-four-kill.jpg",
+      "created_at": "2026-12-11T17:06:38.731258+00:00",
+      "style": "classic",
+      "slot": 7,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "A car bomb in central Kyiv killed a senior Ukrainian military commander and three others, according to CBC's reporting. Russian strikes elsewhere in Ukraine also left dozens dead.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20261211-182226-medicaid-work-requirements-delayed-26-st",
+      "story_id": "medicaid-work-requirements-delayed-26-states",
+      "file": "cards/20261211-182226-medicaid-work-requirements-delayed-26-st.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261211-182226-medicaid-work-requirements-delayed-26-st.jpg",
+      "created_at": "2026-12-11T18:22:26.774228+00:00",
+      "style": "poster",
+      "slot": 8,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "Twenty-six states have delayed Medicaid work requirements, so enforcement now starts in July. The change gives enrollees and states more time to prepare.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      },
+      "video_file": "cards/20261211-182226-medicaid-work-requirements-delayed-26-st.mp4",
+      "video_url": "https://sauravpoudel10.github.io/404/cards/20261211-182226-medicaid-work-requirements-delayed-26-st.mp4"
+    },
+    {
+      "id": "20261211-193832-rematiq-23m-ai-compliance-us-expansion",
+      "story_id": "rematiq-23m-ai-compliance-us-expansion",
+      "file": "cards/20261211-193832-rematiq-23m-ai-compliance-us-expansion.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261211-193832-rematiq-23m-ai-compliance-us-expansion.jpg",
+      "created_at": "2026-12-11T19:38:32.418605+00:00",
+      "style": "carousel",
+      "slot": 9,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "Rematiq, an AI regulatory compliance developer, has raised $23M to expand into the US market. The round is aimed at helping more companies keep up with complex rules.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20261211-193832-rematiq-23m-ai-compliance-us-expansion-2.jpg",
+        "cards/20261211-193832-rematiq-23m-ai-compliance-us-expansion-3.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20261211-193832-rematiq-23m-ai-compliance-us-expansion.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261211-193832-rematiq-23m-ai-compliance-us-expansion-2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261211-193832-rematiq-23m-ai-compliance-us-expansion-3.jpg"
+      ]
+    },
+    {
+      "id": "20261211-205251-deloitte-us-payroll-data-september-cyber",
+      "story_id": "deloitte-us-payroll-data-september-cyber-incident",
+      "file": "cards/20261211-205251-deloitte-us-payroll-data-september-cyber.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261211-205251-deloitte-us-payroll-data-september-cyber.jpg",
+      "created_at": "2026-12-11T20:52:51.889754+00:00",
+      "style": "poster",
+      "slot": 10,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "Consulting firm Deloitte says a cybersecurity incident in September affected US employee payroll data. It is one of the trending stories people are searching for right now.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20261211-220744-trump-putin-holiday-ceasefires-prisoner-",
+      "story_id": "trump-putin-holiday-ceasefires-prisoner-exchange",
+      "file": "cards/20261211-220744-trump-putin-holiday-ceasefires-prisoner-.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261211-220744-trump-putin-holiday-ceasefires-prisoner-.jpg",
+      "created_at": "2026-12-11T22:07:44.260767+00:00",
+      "style": "feature",
+      "slot": 11,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "Trump said Putin agreed to two holiday ceasefires in the Ukraine war and a prisoner exchange, while envoy Jared Kushner said considerable work remains to end the conflict.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "video_file": "cards/20261211-220744-trump-putin-holiday-ceasefires-prisoner-.mp4",
+      "video_url": "https://sauravpoudel10.github.io/404/cards/20261211-220744-trump-putin-holiday-ceasefires-prisoner-.mp4"
+    },
+    {
+      "id": "20261211-232231-oyo-parent-162m-ipo-anchor-book",
+      "story_id": "oyo-parent-162m-ipo-anchor-book",
+      "file": "cards/20261211-232231-oyo-parent-162m-ipo-anchor-book.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261211-232231-oyo-parent-162m-ipo-anchor-book.jpg",
+      "created_at": "2026-12-11T23:22:31.402598+00:00",
+      "style": "carousel",
+      "slot": 12,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "Oyo's parent has drawn the Life Insurance Corporation of India and the Singapore government into a $162 million IPO anchor book. Anchor books are pre-committed orders placed before a share sale opens to the public.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20261211-232231-oyo-parent-162m-ipo-anchor-book-2.jpg",
+        "cards/20261211-232231-oyo-parent-162m-ipo-anchor-book-3.jpg",
+        "cards/20261211-232231-oyo-parent-162m-ipo-anchor-book-4.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20261211-232231-oyo-parent-162m-ipo-anchor-book.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261211-232231-oyo-parent-162m-ipo-anchor-book-2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261211-232231-oyo-parent-162m-ipo-anchor-book-3.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261211-232231-oyo-parent-162m-ipo-anchor-book-4.jpg"
+      ]
+    },
+    {
+      "id": "20261212-112441-us-organ-donation-groups-decertified-cra",
+      "story_id": "us-organ-donation-groups-decertified-crackdown",
+      "file": "cards/20261212-112441-us-organ-donation-groups-decertified-cra.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261212-112441-us-organ-donation-groups-decertified-cra.jpg",
+      "created_at": "2026-12-12T11:24:41.167511+00:00",
+      "style": "poster",
+      "slot": 13,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "The US will decertify 10 organ donation groups in what officials are calling its largest crackdown ever. The move targets the bodies that oversee how donated organs reach patients.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      }
+    }
+  ],
+  "history": [
+    {
+      "story_id": "nicole-scherzinger-thom-evans-split",
+      "seen_at": "2026-11-28T11:49:22.464338+00:00"
+    },
+    {
+      "story_id": "fidelity-bank-ghana-135m-ipo",
+      "seen_at": "2026-11-28T16:02:52.312659+00:00"
+    },
+    {
+      "story_id": "millions-children-losing-food-stamps",
+      "seen_at": "2026-11-28T17:16:29.931643+00:00"
+    },
+    {
+      "story_id": "lax-airport-bar-20-percent-double-tip",
+      "seen_at": "2026-11-28T18:31:05.716276+00:00"
+    },
+    {
+      "story_id": "ukraine-moscow-oblast-460-drone-attack",
+      "seen_at": "2026-11-28T19:44:39.217714+00:00"
+    },
+    {
+      "story_id": "ohio-state-eliminated-big-ten-title-game",
+      "seen_at": "2026-11-28T20:59:48.488339+00:00"
+    },
+    {
+      "story_id": "ukraine-deep-strike-range-1500-miles-five-seas",
+      "seen_at": "2026-11-28T22:15:37.004803+00:00"
+    },
+    {
+      "story_id": "avra-6m-ai-credit-fraud-raise",
+      "seen_at": "2026-11-28T23:32:24.065054+00:00"
+    },
+    {
+      "story_id": "iran-starlink-attacks-against-us",
+      "seen_at": "2026-11-29T00:47:45.977463+00:00"
+    },
+    {
+      "story_id": "costa-rica-bars-albanese-un-rapporteur",
+      "seen_at": "2026-11-29T02:03:01.406543+00:00"
+    },
+    {
+      "story_id": "trump-admin-sued-unmask-ice-critics",
+      "seen_at": "2026-11-29T03:14:38.765146+00:00"
+    },
+    {
+      "story_id": "millennium-cuts-spacex-stake-89-percent",
+      "seen_at": "2026-11-29T04:28:55.214761+00:00"
+    },
+    {
+      "story_id": "myanmar-airstrikes-wedding-market-30-killed",
+      "seen_at": "2026-11-29T05:42:30.337563+00:00"
+    },
+    {
+      "story_id": "macys-parade-postponed-marching-bands-fundraise",
+      "seen_at": "2026-11-29T06:56:44.090796+00:00"
+    },
+    {
+      "story_id": "general-flash-128m-critical-metals-raise",
+      "seen_at": "2026-11-29T08:11:44.880872+00:00"
+    },
+    {
+      "story_id": "mike-love-beach-boys-dies-85",
+      "seen_at": "2026-11-29T09:26:46.449170+00:00"
+    },
+    {
+      "story_id": "zelenskyy-ceasefire-current-front-line",
+      "seen_at": "2026-11-29T10:40:35.981907+00:00"
+    },
+    {
+      "story_id": "intel-46-percent-stock-rise",
+      "seen_at": "2026-11-29T11:54:43.954240+00:00"
+    },
+    {
+      "story_id": "trump-dc-golf-course-flood-act-of-god",
+      "seen_at": "2026-11-29T13:07:47.345519+00:00"
+    },
+    {
+      "story_id": "iran-rial-hits-3-million-per-dollar",
+      "seen_at": "2026-11-29T14:21:15.496828+00:00"
+    },
+    {
+      "story_id": "aubameyang-car-crash-deportivo-training",
+      "seen_at": "2026-11-29T15:35:34.642638+00:00"
+    },
+    {
+      "story_id": "alphabet-ai-drug-startup-5b-raise",
+      "seen_at": "2026-11-29T16:50:05.729475+00:00"
+    },
+    {
+      "story_id": "southern-california-powerful-storm-next-week",
+      "seen_at": "2026-11-29T18:05:40.462953+00:00"
+    },
+    {
+      "story_id": "vikings-falcons-kirk-cousins-week-12",
+      "seen_at": "2026-11-29T19:20:56.982196+00:00"
+    },
+    {
+      "story_id": "sudan-drone-strike-market-villagers-eight",
+      "seen_at": "2026-11-29T20:34:32.004607+00:00"
+    },
+    {
+      "story_id": "chiefs-benching-butker-for-tucker",
+      "seen_at": "2026-11-29T21:51:30.416111+00:00"
+    },
+    {
+      "story_id": "berdiansk-rubicon-base-drone-strike",
+      "seen_at": "2026-11-29T23:05:13.093642+00:00"
+    },
+    {
+      "story_id": "astrobase-75m-reusable-rocket-raise",
+      "seen_at": "2026-11-30T00:19:22.241648+00:00"
+    },
+    {
+      "story_id": "carr-fcc-abc-court-defeat",
+      "seen_at": "2026-11-30T01:34:38.650764+00:00"
+    },
+    {
+      "story_id": "ukraine-40-oil-defense-sites-50-days",
+      "seen_at": "2026-11-30T02:54:34.503809+00:00"
+    },
+    {
+      "story_id": "lendeborg-arenas-imposter-warriors",
+      "seen_at": "2026-11-30T04:08:53.611173+00:00"
+    },
+    {
+      "story_id": "sp500-surges-5-6-percent-week",
+      "seen_at": "2026-11-30T05:24:18.719195+00:00"
+    },
+    {
+      "story_id": "us-destroys-iranian-drone-hormuz-mines",
+      "seen_at": "2026-11-30T06:38:40.463683+00:00"
+    },
+    {
+      "story_id": "alaska-m7-4-earthquake-no-tsunami",
+      "seen_at": "2026-11-30T07:54:28.877699+00:00"
+    },
+    {
+      "story_id": "dangote-refinery-ipo-272-percent-demand",
+      "seen_at": "2026-11-30T09:08:41.888130+00:00"
+    },
+    {
+      "story_id": "julianne-hough-stylist-fan-backlash-dwts",
+      "seen_at": "2026-11-30T10:23:38.205901+00:00"
+    },
+    {
+      "story_id": "zelensky-rejects-us-mediated-peace-deal",
+      "seen_at": "2026-11-30T11:37:28.405278+00:00"
+    },
+    {
+      "story_id": "southeast-asia-ipo-funds-fall-22-percent",
+      "seen_at": "2026-11-30T12:53:18.767623+00:00"
+    },
+    {
+      "story_id": "los-angeles-earthquake-100-aftershocks",
+      "seen_at": "2026-11-30T14:09:30.114905+00:00"
+    },
+    {
+      "story_id": "iran-hormuz-six-ships-struck",
+      "seen_at": "2026-11-30T15:23:26.751542+00:00"
+    },
+    {
+      "story_id": "dunkin-1-million-free-coffees-nov-30",
+      "seen_at": "2026-11-30T16:38:58.179858+00:00"
+    },
+    {
+      "story_id": "vuon-10m-seed-ai-agent-checks",
+      "seen_at": "2026-11-30T17:52:32.941235+00:00"
+    },
+    {
+      "story_id": "fort-hood-gunman-military-execution-court-bid",
+      "seen_at": "2026-11-30T19:09:10.808358+00:00"
+    },
+    {
+      "story_id": "rylee-arnold-walker-lyons-split",
+      "seen_at": "2026-11-30T20:23:24.120055+00:00"
+    },
+    {
+      "story_id": "yemen-army-705-strikes-houthi-claim",
+      "seen_at": "2026-11-30T21:37:29.666672+00:00"
+    },
+    {
+      "story_id": "oklahoma-names-jason-witten-full-time-oc",
+      "seen_at": "2026-11-30T22:52:21.006619+00:00"
+    },
+    {
+      "story_id": "estonia-russia-border-closure",
+      "seen_at": "2026-12-01T00:07:17.523874+00:00"
+    },
+    {
+      "story_id": "nuvacore-200m-raise-2-2b-valuation",
+      "seen_at": "2026-12-01T01:22:06.710943+00:00"
+    },
+    {
+      "story_id": "higgins-gaudreau-plea-deal",
+      "seen_at": "2026-12-01T02:36:47.978055+00:00"
+    },
+    {
+      "story_id": "gaza-stabilization-force-approved-january",
+      "seen_at": "2026-12-01T03:51:20.858951+00:00"
+    },
+    {
+      "story_id": "panthers-38-20-buccaneers-mnf-week-12",
+      "seen_at": "2026-12-01T05:08:06.495522+00:00"
+    },
+    {
+      "story_id": "newhouse-buys-lindblad-3-2b",
+      "seen_at": "2026-12-01T06:22:15.986849+00:00"
+    },
+    {
+      "story_id": "us-caribbean-boat-strike-six-killed-southcom",
+      "seen_at": "2026-12-01T07:37:06.158824+00:00"
+    },
+    {
+      "story_id": "faa-contractor-routers-nationwide-ground-stop",
+      "seen_at": "2026-12-01T08:50:32.038387+00:00"
+    },
+    {
+      "story_id": "sierra-1-75b-series-f-30b-valuation",
+      "seen_at": "2026-12-01T10:06:04.697453+00:00"
+    },
+    {
+      "story_id": "mlb-lockout-looms-salary-cap-poll",
+      "seen_at": "2026-12-01T11:21:34.900535+00:00"
+    },
+    {
+      "story_id": "un-warns-mass-confiscation-displaced-ukrainians-homes",
+      "seen_at": "2026-12-01T12:35:13.722975+00:00"
+    },
+    {
+      "story_id": "hong-kong-52b-ipo-haul",
+      "seen_at": "2026-12-01T13:49:21.275652+00:00"
+    },
+    {
+      "story_id": "alabama-doj-prison-settlement",
+      "seen_at": "2026-12-01T15:04:57.164765+00:00"
+    },
+    {
+      "story_id": "netanyahu-backs-off-iran-strike-us-support",
+      "seen_at": "2026-12-01T16:19:46.022943+00:00"
+    },
+    {
+      "story_id": "michael-caine-death",
+      "seen_at": "2026-12-01T17:34:57.655687+00:00"
+    },
+    {
+      "story_id": "eon-250m-series-e-7b-valuation",
+      "seen_at": "2026-12-01T18:49:51.754281+00:00"
+    },
+    {
+      "story_id": "wsj-seeks-1m-trump-epstein-suit",
+      "seen_at": "2026-12-01T20:05:14.443066+00:00"
+    },
+    {
+      "story_id": "american-anthem-singer-o-canada-redo-toronto",
+      "seen_at": "2026-12-01T21:20:21.266145+00:00"
+    },
+    {
+      "story_id": "houthi-missile-attack-60-yemeni-soldiers",
+      "seen_at": "2026-12-01T22:34:38.419431+00:00"
+    },
+    {
+      "story_id": "warren-buffett-dies-96",
+      "seen_at": "2026-12-01T23:52:37.019400+00:00"
+    },
+    {
+      "story_id": "kyiv-region-russian-attacks-kill-six",
+      "seen_at": "2026-12-02T01:07:36.626072+00:00"
+    },
+    {
+      "story_id": "cyberstarts-460m-raise",
+      "seen_at": "2026-12-02T02:21:57.367543+00:00"
+    },
+    {
+      "story_id": "house-passes-epstein-files-bill-defying-gop",
+      "seen_at": "2026-12-02T03:36:48.764563+00:00"
+    },
+    {
+      "story_id": "gaza-tent-camps-flood-warning",
+      "seen_at": "2026-12-02T04:53:06.687594+00:00"
+    },
+    {
+      "story_id": "trail-blazers-beat-pelicans-112-109",
+      "seen_at": "2026-12-02T06:07:56.315858+00:00"
+    },
+    {
+      "story_id": "okta-sinks-8-percent-q3-guidance",
+      "seen_at": "2026-12-02T07:22:23.389728+00:00"
+    },
+    {
+      "story_id": "bryansk-strike-three-killed-russian-officials",
+      "seen_at": "2026-12-02T08:37:22.900971+00:00"
+    },
+    {
+      "story_id": "supreme-court-ar15-state-bans",
+      "seen_at": "2026-12-02T09:53:41.104493+00:00"
+    },
+    {
+      "story_id": "deepseek-nearly-23b-raise",
+      "seen_at": "2026-12-02T11:08:47.688907+00:00"
+    },
+    {
+      "story_id": "us-loses-measles-elimination-status-2026",
+      "seen_at": "2026-12-02T12:23:19.532442+00:00"
+    },
+    {
+      "story_id": "rubio-warns-ukraine-war-spillover",
+      "seen_at": "2026-12-02T13:37:29.901416+00:00"
+    },
+    {
+      "story_id": "marvell-falls-after-earnings-lumentum-115b-bet",
+      "seen_at": "2026-12-02T14:53:12.344032+00:00"
+    },
+    {
+      "story_id": "snap-proposed-rule-cut-6-million",
+      "seen_at": "2026-12-02T16:07:33.616475+00:00"
+    },
+    {
+      "story_id": "kharkiv-russian-strike-six-killed",
+      "seen_at": "2026-12-02T17:22:24.446243+00:00"
+    },
+    {
+      "story_id": "aurora-northern-lights-12-states-thursday-friday",
+      "seen_at": "2026-12-02T18:40:54.088675+00:00"
+    },
+    {
+      "story_id": "captura-20m-ocean-co2-raise",
+      "seen_at": "2026-12-02T19:55:38.418652+00:00"
+    },
+    {
+      "story_id": "florida-21st-execution-record-year",
+      "seen_at": "2026-12-02T21:11:17.131955+00:00"
+    },
+    {
+      "story_id": "chi-mcbride-dies-at-65",
+      "seen_at": "2026-12-02T22:26:15.242428+00:00"
+    },
+    {
+      "story_id": "kyiv-daytime-drone-attack-10-killed",
+      "seen_at": "2026-12-02T23:41:00.430920+00:00"
+    },
+    {
+      "story_id": "vanderbilt-basketball-notre-dame-litmus-test",
+      "seen_at": "2026-12-03T00:55:54.317576+00:00"
+    },
+    {
+      "story_id": "german-embassy-kyiv-25-killed-russian-attacks",
+      "seen_at": "2026-12-03T02:10:35.048994+00:00"
+    },
+    {
+      "story_id": "discovery-loop-1-2b-seed-round",
+      "seen_at": "2026-12-03T03:25:15.515824+00:00"
+    },
+    {
+      "story_id": "sanders-declares-ai-national-emergency",
+      "seen_at": "2026-12-03T04:40:18.852326+00:00"
+    },
+    {
+      "story_id": "ukraine-s400-launchers-strike",
+      "seen_at": "2026-12-03T05:54:37.201483+00:00"
+    },
+    {
+      "story_id": "darius-garland-groin-limited-20-minutes",
+      "seen_at": "2026-12-03T07:09:13.163308+00:00"
+    },
+    {
+      "story_id": "razorpay-290m-ipo-filing",
+      "seen_at": "2026-12-03T08:24:21.020144+00:00"
+    },
+    {
+      "story_id": "kuwait-drone-army-inquiry-six-troops",
+      "seen_at": "2026-12-03T09:40:00.253658+00:00"
+    },
+    {
+      "story_id": "americans-cut-food-to-pay-healthcare",
+      "seen_at": "2026-12-03T10:53:57.210221+00:00"
+    },
+    {
+      "story_id": "suprema-25m-superconducting-tape",
+      "seen_at": "2026-12-03T12:09:11.113563+00:00"
+    },
+    {
+      "story_id": "jensen-huang-senate-banking-testimony",
+      "seen_at": "2026-12-03T13:23:24.240041+00:00"
+    },
+    {
+      "story_id": "russian-attacks-across-ukraine-kill-24",
+      "seen_at": "2026-12-03T14:37:25.818881+00:00"
+    },
+    {
+      "story_id": "anthropic-shares-119-post-ipo-high",
+      "seen_at": "2026-12-03T15:52:29.560648+00:00"
+    },
+    {
+      "story_id": "mamdani-37b-bike-plan-nyc",
+      "seen_at": "2026-12-03T17:08:19.275404+00:00"
+    },
+    {
+      "story_id": "hormuz-150-ships-targeted-26-killed",
+      "seen_at": "2026-12-03T18:22:49.852029+00:00"
+    },
+    {
+      "story_id": "tottenham-vs-fulham-premier-league",
+      "seen_at": "2026-12-03T19:37:36.760040+00:00"
+    },
+    {
+      "story_id": "baseten-3b-raise",
+      "seen_at": "2026-12-03T20:54:10.858037+00:00"
+    },
+    {
+      "story_id": "trump-signs-energy-permitting-bill-1-5t",
+      "seen_at": "2026-12-03T22:08:31.063399+00:00"
+    },
+    {
+      "story_id": "clemson-players-suspended-fined-50000-acc",
+      "seen_at": "2026-12-03T23:24:06.165663+00:00"
+    },
+    {
+      "story_id": "syrian-officers-killed-houthi-strike-saudi",
+      "seen_at": "2026-12-04T00:37:25.901102+00:00"
+    },
+    {
+      "story_id": "simon-edvinsson-red-wings-contract-offer",
+      "seen_at": "2026-12-04T01:50:20.934989+00:00"
+    },
+    {
+      "story_id": "ukraine-hundreds-of-drones-russia-attack",
+      "seen_at": "2026-12-04T03:04:44.195962+00:00"
+    },
+    {
+      "story_id": "pangram-50m-a16z-round",
+      "seen_at": "2026-12-04T04:18:50.962894+00:00"
+    },
+    {
+      "story_id": "trump-63-pardons-commutations",
+      "seen_at": "2026-12-04T05:33:13.974141+00:00"
+    },
+    {
+      "story_id": "gaza-peacekeeping-force-60-days",
+      "seen_at": "2026-12-04T06:49:46.279444+00:00"
+    },
+    {
+      "story_id": "pittsburgh-possible-snowless-december-record",
+      "seen_at": "2026-12-04T08:03:26.667063+00:00"
+    },
+    {
+      "story_id": "hershey-2-8b-built-brands-acquisition",
+      "seen_at": "2026-12-04T09:18:07.235351+00:00"
+    },
+    {
+      "story_id": "trump-iran-10-day-timeline-talks-or-strike",
+      "seen_at": "2026-12-04T10:31:13.425113+00:00"
+    },
+    {
+      "story_id": "trump-g20-florida-highway-70-miles",
+      "seen_at": "2026-12-04T11:46:29.921287+00:00"
+    },
+    {
+      "story_id": "oxford-medical-17m-drug-free-raise",
+      "seen_at": "2026-12-04T13:00:56.233688+00:00"
+    },
+    {
+      "story_id": "minneapolis-shelter-in-place-alert",
+      "seen_at": "2026-12-04T14:15:35.629026+00:00"
+    },
+    {
+      "story_id": "ukraine-st-petersburg-oil-terminal-1000-drones",
+      "seen_at": "2026-12-04T15:30:33.859046+00:00"
+    },
+    {
+      "story_id": "klaviyo-95-percent-stock-surge",
+      "seen_at": "2026-12-04T16:45:22.316569+00:00"
+    },
+    {
+      "story_id": "kennedy-center-two-year-closure-judge",
+      "seen_at": "2026-12-04T18:00:33.895725+00:00"
+    },
+    {
+      "story_id": "iran-president-ready-for-dialogue-us",
+      "seen_at": "2026-12-04T19:15:10.928309+00:00"
+    },
+    {
+      "story_id": "bayern-munich-paderborn-matchday-12-preview",
+      "seen_at": "2026-12-04T20:24:45.008536+00:00"
+    },
+    {
+      "story_id": "openai-revenue-50b-stall-ipo",
+      "seen_at": "2026-12-04T21:40:10.367042+00:00"
+    },
+    {
+      "story_id": "bolton-six-months-classified-sentence",
+      "seen_at": "2026-12-04T22:54:29.873308+00:00"
+    },
+    {
+      "story_id": "coinbase-ceo-code-red-bitcoin-collapse",
+      "seen_at": "2026-12-05T00:09:21.348520+00:00"
+    },
+    {
+      "story_id": "russia-68000-losses-november-20sq-km",
+      "seen_at": "2026-12-05T01:24:49.807274+00:00"
+    },
+    {
+      "story_id": "wiggins-decline-64m-heat-problem",
+      "seen_at": "2026-12-05T02:42:26.908303+00:00"
+    },
+    {
+      "story_id": "russia-summons-uk-france-envoys-fake-transcript",
+      "seen_at": "2026-12-05T03:57:30.862779+00:00"
+    },
+    {
+      "story_id": "t-rowe-price-880m-late-stage-raise",
+      "seen_at": "2026-12-05T05:12:14.364135+00:00"
+    },
+    {
+      "story_id": "portland-city-workers-strike-700-more",
+      "seen_at": "2026-12-05T06:25:50.181614+00:00"
+    },
+    {
+      "story_id": "ukraine-strikes-russian-explosives-maker",
+      "seen_at": "2026-12-05T07:40:44.674668+00:00"
+    },
+    {
+      "story_id": "arizona-state-hockey-mayich-lawsuit-notice",
+      "seen_at": "2026-12-05T08:54:40.497540+00:00"
+    },
+    {
+      "story_id": "swara-baby-86m-ipo-66-percent-bids",
+      "seen_at": "2026-12-05T10:08:49.865929+00:00"
+    },
+    {
+      "story_id": "ukraine-operation-whale-16000-russian-troops",
+      "seen_at": "2026-12-05T11:23:56.388660+00:00"
+    },
+    {
+      "story_id": "trump-names-michael-waltz-press-secretary",
+      "seen_at": "2026-12-05T12:37:34.511751+00:00"
+    },
+    {
+      "story_id": "nasdaq-8m-sec-microcap-ipo-settlement",
+      "seen_at": "2026-12-05T13:52:02.378462+00:00"
+    },
+    {
+      "story_id": "rockstar-employees-reject-union-gta-vi-bonuses",
+      "seen_at": "2026-12-05T15:06:48.077647+00:00"
+    },
+    {
+      "story_id": "ukraine-rare-battlefield-win-technology",
+      "seen_at": "2026-12-05T16:22:22.174342+00:00"
+    },
+    {
+      "story_id": "africa-richest-man-people-ipo-29b",
+      "seen_at": "2026-12-05T17:36:10.414849+00:00"
+    },
+    {
+      "story_id": "mangione-asks-25-year-sentence-cap",
+      "seen_at": "2026-12-05T18:50:32.114570+00:00"
+    },
+    {
+      "story_id": "us-f16-downed-near-iran-pilot-rescued",
+      "seen_at": "2026-12-05T20:01:32.220157+00:00"
+    },
+    {
+      "story_id": "gunner-stockton-kirby-smart-throwback",
+      "seen_at": "2026-12-05T21:16:04.275729+00:00"
+    },
+    {
+      "story_id": "cognition-78b-valuation-3b-round",
+      "seen_at": "2026-12-05T22:30:01.004924+00:00"
+    },
+    {
+      "story_id": "china-linked-hackers-ai-us-agency-breaches",
+      "seen_at": "2026-12-05T23:44:19.346046+00:00"
+    },
+    {
+      "story_id": "nidal-hasan-executed-firing-squad",
+      "seen_at": "2026-12-06T01:00:13.908862+00:00"
+    },
+    {
+      "story_id": "russian-attacks-kill-at-least-12-ukraine",
+      "seen_at": "2026-12-06T02:10:36.266664+00:00"
+    },
+    {
+      "story_id": "big-12-cfp-25-percent-playoff-field",
+      "seen_at": "2026-12-06T03:25:41.943334+00:00"
+    },
+    {
+      "story_id": "ukraine-underwater-bridges-37-settlements",
+      "seen_at": "2026-12-06T04:39:05.797759+00:00"
+    },
+    {
+      "story_id": "baseten-3b-series-g-30b-valuation",
+      "seen_at": "2026-12-06T05:52:40.072523+00:00"
+    },
+    {
+      "story_id": "la-captures-2-billion-gallons-historic-storm",
+      "seen_at": "2026-12-06T07:08:12.321414+00:00"
+    },
+    {
+      "story_id": "israel-gaza-strike-hamas-commander-nafez-sabih",
+      "seen_at": "2026-12-06T08:22:29.847691+00:00"
+    },
+    {
+      "story_id": "turning-point-usa-kirk-memorial-campus",
+      "seen_at": "2026-12-06T09:40:41.250419+00:00"
+    },
+    {
+      "story_id": "boston-scientific-55-percent-stock-drop",
+      "seen_at": "2026-12-06T10:54:40.963845+00:00"
+    },
+    {
+      "story_id": "ukraine-drones-strike-russian-locomotives",
+      "seen_at": "2026-12-06T12:08:38.563236+00:00"
+    },
+    {
+      "story_id": "schumer-not-seeking-reelection-2028",
+      "seen_at": "2026-12-06T13:22:30.352084+00:00"
+    },
+    {
+      "story_id": "decart-7-5b-deal-idf-startups",
+      "seen_at": "2026-12-06T14:38:11.585335+00:00"
+    },
+    {
+      "story_id": "tottenham-arsenal-derby-team-news",
+      "seen_at": "2026-12-06T15:52:15.077740+00:00"
+    },
+    {
+      "story_id": "cia-chief-russia-unlikely-ukraine-deal-until-spring",
+      "seen_at": "2026-12-06T17:06:07.699312+00:00"
+    },
+    {
+      "story_id": "moore-capital-206m-meta-stake-microsoft-710",
+      "seen_at": "2026-12-06T18:19:32.348512+00:00"
+    },
+    {
+      "story_id": "arkansas-tornado-injures-25",
+      "seen_at": "2026-12-06T19:34:37.371035+00:00"
+    },
+    {
+      "story_id": "ukraine-army-deaths-missing-down-25",
+      "seen_at": "2026-12-06T20:49:46.608525+00:00"
+    },
+    {
+      "story_id": "nfl-super-bowl-lxi-la-events-lineup",
+      "seen_at": "2026-12-06T22:04:21.895549+00:00"
+    },
+    {
+      "story_id": "ambak-15m-raise-india-mortgage-market",
+      "seen_at": "2026-12-06T23:18:44.825231+00:00"
+    },
+    {
+      "story_id": "trump-renames-california-landmarks-john-wayne",
+      "seen_at": "2026-12-07T00:34:11.341148+00:00"
+    },
+    {
+      "story_id": "aj-dybantsa-records-wizards-fall-heat",
+      "seen_at": "2026-12-07T01:50:09.792585+00:00"
+    },
+    {
+      "story_id": "eu-russian-attacks-possible-war-crimes",
+      "seen_at": "2026-12-07T03:03:57.056687+00:00"
+    },
+    {
+      "story_id": "us-stock-exchanges-23-5-overnight-trading",
+      "seen_at": "2026-12-07T04:18:03.821204+00:00"
+    },
+    {
+      "story_id": "lavrov-russia-will-never-allow-ukraine-nato",
+      "seen_at": "2026-12-07T05:32:46.802780+00:00"
+    },
+    {
+      "story_id": "batera-1-1m-seed-chile-ai-battery-storage",
+      "seen_at": "2026-12-07T06:48:22.657983+00:00"
+    },
+    {
+      "story_id": "white-house-tiktok-settlement-dc-construction",
+      "seen_at": "2026-12-07T08:02:51.060950+00:00"
+    },
+    {
+      "story_id": "ukraine-military-chief-freeze-weak-position",
+      "seen_at": "2026-12-07T09:17:03.128722+00:00"
+    },
+    {
+      "story_id": "glenn-close-malkovich-dangerous-liaisons-reunion",
+      "seen_at": "2026-12-07T10:36:10.846126+00:00"
+    },
+    {
+      "story_id": "mynt-gcash-965m-philippine-ipo",
+      "seen_at": "2026-12-07T11:51:12.419601+00:00"
+    },
+    {
+      "story_id": "us-caribbean-drug-boat-strikes-death-toll-248",
+      "seen_at": "2026-12-07T13:05:23.057441+00:00"
+    },
+    {
+      "story_id": "soldier-polymarket-maduro-bets-400k",
+      "seen_at": "2026-12-07T14:20:09.309847+00:00"
+    },
+    {
+      "story_id": "blue-origin-10b-raise-bezos-help",
+      "seen_at": "2026-12-07T15:36:22.214435+00:00"
+    },
+    {
+      "story_id": "keon-coleman-inactive-bills-patriots",
+      "seen_at": "2026-12-07T16:51:38.904595+00:00"
+    },
+    {
+      "story_id": "romania-rejects-russia-nato-troop-demand",
+      "seen_at": "2026-12-07T18:05:45.702436+00:00"
+    },
+    {
+      "story_id": "nvidia-shares-fall-5-quarterly-report-delay",
+      "seen_at": "2026-12-07T19:19:50.628861+00:00"
+    },
+    {
+      "story_id": "new-orleans-racketeering-15-charged-10-murders",
+      "seen_at": "2026-12-07T20:38:46.681786+00:00"
+    },
+    {
+      "story_id": "iran-hits-five-ships-gulf-of-oman",
+      "seen_at": "2026-12-07T21:53:07.647037+00:00"
+    },
+    {
+      "story_id": "jontay-porter-500m-bets-nba-aware",
+      "seen_at": "2026-12-07T23:07:30.265828+00:00"
+    },
+    {
+      "story_id": "a24-400m-raise-5b-valuation",
+      "seen_at": "2026-12-08T00:23:46.652971+00:00"
+    },
+    {
+      "story_id": "congress-air-safety-overhaul-deal",
+      "seen_at": "2026-12-08T01:38:45.856985+00:00"
+    },
+    {
+      "story_id": "fsu-co-defensive-coordinators-guerreri-uzo-diribe",
+      "seen_at": "2026-12-08T02:52:36.703944+00:00"
+    },
+    {
+      "story_id": "yemen-army-507-strikes-houthis-24-hours",
+      "seen_at": "2026-12-08T04:06:20.259447+00:00"
+    },
+    {
+      "story_id": "larry-david-daughter-playboy-shoot",
+      "seen_at": "2026-12-08T05:22:13.457398+00:00"
+    },
+    {
+      "story_id": "trump-threatens-ukraine-aid-budget-row",
+      "seen_at": "2026-12-08T06:37:20.239024+00:00"
+    },
+    {
+      "story_id": "qiz-security-36m-post-quantum-funding",
+      "seen_at": "2026-12-08T07:50:35.378418+00:00"
+    },
+    {
+      "story_id": "snap-cuts-delayed-two-years-farm-bill",
+      "seen_at": "2026-12-08T09:05:28.325061+00:00"
+    },
+    {
+      "story_id": "gaza-rain-displacement-camps-disaster-areas",
+      "seen_at": "2026-12-08T10:15:36.265503+00:00"
+    },
+    {
+      "story_id": "perijove-covid-variant-30-states",
+      "seen_at": "2026-12-08T11:29:41.306052+00:00"
+    },
+    {
+      "story_id": "verizon-6-5b-fidium-acquisition",
+      "seen_at": "2026-12-08T12:44:51.228440+00:00"
+    },
+    {
+      "story_id": "ukraine-51000-strikes-november-record",
+      "seen_at": "2026-12-08T13:59:40.808258+00:00"
+    },
+    {
+      "story_id": "mamdani-8b-wall-street-tax-hike",
+      "seen_at": "2026-12-08T15:14:27.781051+00:00"
+    },
+    {
+      "story_id": "epana-118m-ai-autoimmune-medicines",
+      "seen_at": "2026-12-08T16:31:10.765739+00:00"
+    },
+    {
+      "story_id": "google-nano-banana-3-image-editor-rollout",
+      "seen_at": "2026-12-08T17:45:17.556375+00:00"
+    },
+    {
+      "story_id": "mexico-confirms-recruitment-nationals-russia-ukraine-war",
+      "seen_at": "2026-12-08T18:59:51.830998+00:00"
+    },
+    {
+      "story_id": "tmc-transformers-59-4m-ipo-clears",
+      "seen_at": "2026-12-08T20:14:42.087334+00:00"
+    },
+    {
+      "story_id": "record-shark-magnus-north-carolina",
+      "seen_at": "2026-12-08T21:29:52.630678+00:00"
+    },
+    {
+      "story_id": "iran-guard-claims-91-us-drones",
+      "seen_at": "2026-12-08T22:45:52.157721+00:00"
+    },
+    {
+      "story_id": "alibaba-qwen4-open-weight-local-ai",
+      "seen_at": "2026-12-09T00:00:05.161493+00:00"
+    },
+    {
+      "story_id": "inco-ai-45m-seed-compute-hiring",
+      "seen_at": "2026-12-09T01:14:11.032684+00:00"
+    },
+    {
+      "story_id": "ocasio-cortez-2028-senate-run",
+      "seen_at": "2026-12-09T02:29:38.277232+00:00"
+    },
+    {
+      "story_id": "woody-harrelson-oregon-cafe-reunion",
+      "seen_at": "2026-12-09T03:45:22.637530+00:00"
+    },
+    {
+      "story_id": "afghanistan-pakistan-retaliatory-strikes-nimroz",
+      "seen_at": "2026-12-09T05:00:00.600758+00:00"
+    },
+    {
+      "story_id": "ford-56000-vehicle-engine-fire-recall",
+      "seen_at": "2026-12-09T06:14:05.162768+00:00"
+    },
+    {
+      "story_id": "germany-personnel-ukraine-intel-strikes-russia",
+      "seen_at": "2026-12-09T07:31:59.036482+00:00"
+    },
+    {
+      "story_id": "enara-117m-dark-genome-cancer-drugs",
+      "seen_at": "2026-12-09T08:46:18.523443+00:00"
+    },
+    {
+      "story_id": "la-south-bay-quake-230-aftershocks",
+      "seen_at": "2026-12-09T10:01:10.821876+00:00"
+    },
+    {
+      "story_id": "gaza-water-systems-collapsing-restrictions",
+      "seen_at": "2026-12-09T11:16:30.265918+00:00"
+    },
+    {
+      "story_id": "kevin-kregel-nasa-astronaut-dies-70",
+      "seen_at": "2026-12-09T12:31:25.565453+00:00"
+    },
+    {
+      "story_id": "cogent-biosciences-46-run-wiped-setback",
+      "seen_at": "2026-12-09T13:46:16.546406+00:00"
+    },
+    {
+      "story_id": "houthi-strike-saudi-capital-skyscraper-second-hit",
+      "seen_at": "2026-12-09T15:00:12.978947+00:00"
+    },
+    {
+      "story_id": "arkansas-tornado-outbreak-40-tornadoes",
+      "seen_at": "2026-12-09T16:14:03.956724+00:00"
+    },
+    {
+      "story_id": "quickmart-115m-ipo-kenya-chain",
+      "seen_at": "2026-12-09T17:29:58.273653+00:00"
+    },
+    {
+      "story_id": "dana-white-apologizes-obamas-hokit-insult",
+      "seen_at": "2026-12-09T18:44:50.784894+00:00"
+    },
+    {
+      "story_id": "ukraine-draft-exemptions-tens-of-thousands",
+      "seen_at": "2026-12-09T19:59:29.833460+00:00"
+    },
+    {
+      "story_id": "indonesia-first-ipo-since-msci-threat-pops-25",
+      "seen_at": "2026-12-09T21:15:30.212674+00:00"
+    },
+    {
+      "story_id": "mamdani-162m-homelessness-plan-1600-beds",
+      "seen_at": "2026-12-09T22:30:45.405187+00:00"
+    },
+    {
+      "story_id": "russia-zaporizhzhia-storm-pledge",
+      "seen_at": "2026-12-09T23:44:54.737739+00:00"
+    },
+    {
+      "story_id": "wheel-of-fortune-returning-champion-secret-santa",
+      "seen_at": "2026-12-10T01:00:33.718560+00:00"
+    },
+    {
+      "story_id": "blue-origin-10b-first-outside-funding",
+      "seen_at": "2026-12-10T02:15:05.339418+00:00"
+    },
+    {
+      "story_id": "hawley-ai-data-center-moratorium-bill",
+      "seen_at": "2026-12-10T03:30:55.949603+00:00"
+    },
+    {
+      "story_id": "gta-vi-french-retirement-home",
+      "seen_at": "2026-12-10T04:44:53.714897+00:00"
+    },
+    {
+      "story_id": "trump-pickaxe-mountain-iran-strike-threat",
+      "seen_at": "2026-12-10T05:59:42.436036+00:00"
+    },
+    {
+      "story_id": "ryan-garcia-teofimo-lopez-feb-6-fight",
+      "seen_at": "2026-12-10T07:14:57.059232+00:00"
+    },
+    {
+      "story_id": "taganrog-atlant-aero-drone-plant-strike",
+      "seen_at": "2026-12-10T08:29:20.916773+00:00"
+    },
+    {
+      "story_id": "exa-500m-more-ai-web-search",
+      "seen_at": "2026-12-10T09:44:24.474968+00:00"
+    },
+    {
+      "story_id": "trump-halts-california-coastal-commission-funding",
+      "seen_at": "2026-12-10T11:05:01.374697+00:00"
+    },
+    {
+      "story_id": "crimean-bridge-repairs-strike-fears",
+      "seen_at": "2026-12-10T12:20:04.896463+00:00"
+    },
+    {
+      "story_id": "lsu-jayce-brown-transfer-portal",
+      "seen_at": "2026-12-10T13:34:21.828269+00:00"
+    },
+    {
+      "story_id": "apple-up-29-percent-tech-slump",
+      "seen_at": "2026-12-10T14:49:40.656348+00:00"
+    },
+    {
+      "story_id": "oil-two-week-high-uae-nuclear-plant-drone",
+      "seen_at": "2026-12-10T16:06:36.938375+00:00"
+    },
+    {
+      "story_id": "texas-police-48-arrests-blocked-immigration-law",
+      "seen_at": "2026-12-10T17:20:52.306830+00:00"
+    },
+    {
+      "story_id": "deepseek-250b-shanghai-ipo",
+      "seen_at": "2026-12-10T18:35:15.533842+00:00"
+    },
+    {
+      "story_id": "gukesh-sindarov-world-chess-championship-game-13",
+      "seen_at": "2026-12-10T19:50:11.694039+00:00"
+    },
+    {
+      "story_id": "ukraine-strikes-bolkhov-electronics-plant",
+      "seen_at": "2026-12-10T21:06:01.928255+00:00"
+    },
+    {
+      "story_id": "micron-4-percent-drop-despite-buyback",
+      "seen_at": "2026-12-10T22:22:11.564038+00:00"
+    },
+    {
+      "story_id": "doj-lawyer-voter-data-grab-admission",
+      "seen_at": "2026-12-10T23:36:16.425600+00:00"
+    },
+    {
+      "story_id": "house-fourth-vote-block-iran-strikes",
+      "seen_at": "2026-12-11T00:51:04.858409+00:00"
+    },
+    {
+      "story_id": "chivas-cruz-azul-apertura-2026-final-first-leg",
+      "seen_at": "2026-12-11T02:06:58.994103+00:00"
+    },
+    {
+      "story_id": "rogo-400m-ai-investment-banks",
+      "seen_at": "2026-12-11T03:20:43.068780+00:00"
+    },
+    {
+      "story_id": "h1b-pay-hike-dol-final-rule",
+      "seen_at": "2026-12-11T04:36:28.871957+00:00"
+    },
+    {
+      "story_id": "lakers-doncic-calf-contusion-jazz-out",
+      "seen_at": "2026-12-11T05:50:30.890688+00:00"
+    },
+    {
+      "story_id": "russia-northern-ukraine-shopping-centre-strike",
+      "seen_at": "2026-12-11T07:05:08.287596+00:00"
+    },
+    {
+      "story_id": "starbucks-winter-menu-jan-4",
+      "seen_at": "2026-12-11T08:21:49.196147+00:00"
+    },
+    {
+      "story_id": "ukraine-military-drone-factory-three-workshops",
+      "seen_at": "2026-12-11T09:36:53.730238+00:00"
+    },
+    {
+      "story_id": "auterion-150m-military-drone-software",
+      "seen_at": "2026-12-11T10:50:46.245890+00:00"
+    },
+    {
+      "story_id": "senate-funding-bill-shutdown-deadline",
+      "seen_at": "2026-12-11T12:06:13.766967+00:00"
+    },
+    {
+      "story_id": "nato-allies-split-ukraine-baltic-drone-strikes",
+      "seen_at": "2026-12-11T13:20:40.555945+00:00"
+    },
+    {
+      "story_id": "diane-rehm-physician-assisted-death",
+      "seen_at": "2026-12-11T14:36:21.691140+00:00"
+    },
+    {
+      "story_id": "wall-st-3-percent-drop-ai-fears",
+      "seen_at": "2026-12-11T15:51:08.684630+00:00"
+    },
+    {
+      "story_id": "kyiv-car-bomb-senior-commander-four-killed",
+      "seen_at": "2026-12-11T17:06:38.731258+00:00"
+    },
+    {
+      "story_id": "medicaid-work-requirements-delayed-26-states",
+      "seen_at": "2026-12-11T18:22:26.774228+00:00"
+    },
+    {
+      "story_id": "rematiq-23m-ai-compliance-us-expansion",
+      "seen_at": "2026-12-11T19:38:32.418605+00:00"
+    },
+    {
+      "story_id": "deloitte-us-payroll-data-september-cyber-incident",
+      "seen_at": "2026-12-11T20:52:51.889754+00:00"
+    },
+    {
+      "story_id": "trump-putin-holiday-ceasefires-prisoner-exchange",
+      "seen_at": "2026-12-11T22:07:44.260767+00:00"
+    },
+    {
+      "story_id": "oyo-parent-162m-ipo-anchor-book",
+      "seen_at": "2026-12-11T23:22:31.402598+00:00"
+    },
+    {
+      "story_id": "us-organ-donation-groups-decertified-crackdown",
+      "seen_at": "2026-12-12T11:24:41.167511+00:00"
+    }
+  ],
+  "updated_at": "2026-12-12T11:25:29.162422+00:00"
+}
