@@ -1,0 +1,459 @@
+{
+  "cards": [
+    {
+      "id": "20261218-200354-alabama-cincinnati-gasparilla-bowl-roste",
+      "story_id": "alabama-cincinnati-gasparilla-bowl-roster",
+      "file": "cards/20261218-200354-alabama-cincinnati-gasparilla-bowl-roste.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261218-200354-alabama-cincinnati-gasparilla-bowl-roste.jpg",
+      "created_at": "2026-12-18T20:03:54.374465+00:00",
+      "style": "poster",
+      "slot": 0,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "Alabama's roster for Friday's Gasparilla Bowl against Cincinnati will look significantly different from its usual lineup. Fans searching for the matchup are watching to see who suits up.",
+      "extra": false,
+      "posted": {
+        "instagram": false,
+        "facebook": false,
+        "x": false,
+        "tiktok": false
+      },
+      "video_file": "cards/20261218-200354-alabama-cincinnati-gasparilla-bowl-roste.mp4",
+      "video_url": "https://sauravpoudel10.github.io/404/cards/20261218-200354-alabama-cincinnati-gasparilla-bowl-roste.mp4"
+    },
+    {
+      "id": "20261218-212020-ukraine-kerch-bridge-strike-ceasefire",
+      "story_id": "ukraine-kerch-bridge-strike-ceasefire",
+      "file": "cards/20261218-212020-ukraine-kerch-bridge-strike-ceasefire.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261218-212020-ukraine-kerch-bridge-strike-ceasefire.jpg",
+      "created_at": "2026-12-18T21:20:20.858615+00:00",
+      "style": "poster",
+      "slot": 1,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "Ukraine has struck the Kerch Bridge linking Crimea to Russia again, as Zelenskyy urges an extended ceasefire. Russia says the strike came before the holiday truce.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20261218-223442-databricks-4b-round-236b-valuation",
+      "story_id": "databricks-4b-round-236b-valuation",
+      "file": "cards/20261218-223442-databricks-4b-round-236b-valuation.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261218-223442-databricks-4b-round-236b-valuation.jpg",
+      "created_at": "2026-12-18T22:34:42.821961+00:00",
+      "style": "carousel",
+      "slot": 2,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "Databricks has raised a $4 billion strategic round led by TPG at a $236 billion valuation. The deal shows how much investors are willing to pay for the company's AI and data business.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20261218-223442-databricks-4b-round-236b-valuation-2.jpg",
+        "cards/20261218-223442-databricks-4b-round-236b-valuation-3.jpg",
+        "cards/20261218-223442-databricks-4b-round-236b-valuation-4.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20261218-223442-databricks-4b-round-236b-valuation.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261218-223442-databricks-4b-round-236b-valuation-2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261218-223442-databricks-4b-round-236b-valuation-3.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261218-223442-databricks-4b-round-236b-valuation-4.jpg"
+      ]
+    },
+    {
+      "id": "20261218-234937-us-life-expectancy-record-79",
+      "story_id": "us-life-expectancy-record-79",
+      "file": "cards/20261218-234937-us-life-expectancy-record-79.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261218-234937-us-life-expectancy-record-79.jpg",
+      "created_at": "2026-12-18T23:49:37.284911+00:00",
+      "style": "poster",
+      "slot": 3,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "The Washington Post reports U.S. life expectancy has passed 79 years, a new national record. The headline figure covers the country as a whole.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "video_file": "cards/20261218-234937-us-life-expectancy-record-79.mp4",
+      "video_url": "https://sauravpoudel10.github.io/404/cards/20261218-234937-us-life-expectancy-record-79.mp4"
+    },
+    {
+      "id": "20261219-010847-us-arms-sale-israel-7b-bypasses-congress",
+      "story_id": "us-arms-sale-israel-7b-bypasses-congress",
+      "file": "cards/20261219-010847-us-arms-sale-israel-7b-bypasses-congress.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261219-010847-us-arms-sale-israel-7b-bypasses-congress.jpg",
+      "created_at": "2026-12-19T01:08:47.298672+00:00",
+      "style": "feature",
+      "slot": 4,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "The Trump administration is advancing nearly $7 billion in arms to Israel by bypassing Congress, according to The New York Times. The move comes as the Gaza conflict continues to draw international scrutiny.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20261219-022331-49ers-chargers-record-rout",
+      "story_id": "49ers-chargers-record-rout",
+      "file": "cards/20261219-022331-49ers-chargers-record-rout.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261219-022331-49ers-chargers-record-rout.jpg",
+      "created_at": "2026-12-19T02:23:31.649098+00:00",
+      "style": "poster",
+      "slot": 5,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "The 49ers set a string of records in a lopsided win over the Chargers, with visiting fans filling the home stadium. The rout has become the most-searched football story of the moment.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      },
+      "video_file": "cards/20261219-022331-49ers-chargers-record-rout.mp4",
+      "video_url": "https://sauravpoudel10.github.io/404/cards/20261219-022331-49ers-chargers-record-rout.mp4"
+    },
+    {
+      "id": "20261219-033846-anthropic-stock-2-trillion-record",
+      "story_id": "anthropic-stock-2-trillion-record",
+      "file": "cards/20261219-033846-anthropic-stock-2-trillion-record.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261219-033846-anthropic-stock-2-trillion-record.jpg",
+      "created_at": "2026-12-19T03:38:46.957686+00:00",
+      "style": "carousel",
+      "slot": 6,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "Anthropic's stock jumped 12% to close above a $2 trillion market value for the first time. Analysts are already projecting where the shares could go by the end of 2027.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20261219-033846-anthropic-stock-2-trillion-record-2.jpg",
+        "cards/20261219-033846-anthropic-stock-2-trillion-record-3.jpg",
+        "cards/20261219-033846-anthropic-stock-2-trillion-record-4.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20261219-033846-anthropic-stock-2-trillion-record.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261219-033846-anthropic-stock-2-trillion-record-2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261219-033846-anthropic-stock-2-trillion-record-3.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261219-033846-anthropic-stock-2-trillion-record-4.jpg"
+      ]
+    },
+    {
+      "id": "20261219-045356-israel-syria-un-post-strike-peacekeepers",
+      "story_id": "israel-syria-un-post-strike-peacekeepers",
+      "file": "cards/20261219-045356-israel-syria-un-post-strike-peacekeepers.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261219-045356-israel-syria-un-post-strike-peacekeepers.jpg",
+      "created_at": "2026-12-19T04:53:56.994222+00:00",
+      "style": "classic",
+      "slot": 7,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "An Israeli strike on a UN post in Syria killed four peacekeepers, and Israel says it was caused by an error. Nepal is demanding justice and UN envoys want Israel to withdraw from southern Syria.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20261219-061100-luigi-mangione-sentenced-35-years",
+      "story_id": "luigi-mangione-sentenced-35-years",
+      "file": "cards/20261219-061100-luigi-mangione-sentenced-35-years.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261219-061100-luigi-mangione-sentenced-35-years.jpg",
+      "created_at": "2026-12-19T06:11:00.354596+00:00",
+      "style": "poster",
+      "slot": 8,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "Luigi Mangione has been sentenced to 35 years in prison for killing a health insurance CEO, according to Reuters. The sentence closes a case that drew wide national attention.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      },
+      "video_file": "cards/20261219-061100-luigi-mangione-sentenced-35-years.mp4",
+      "video_url": "https://sauravpoudel10.github.io/404/cards/20261219-061100-luigi-mangione-sentenced-35-years.mp4"
+    },
+    {
+      "id": "20261219-072447-crux-100m-series-c",
+      "story_id": "crux-100m-series-c",
+      "file": "cards/20261219-072447-crux-100m-series-c.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261219-072447-crux-100m-series-c.jpg",
+      "created_at": "2026-12-19T07:24:47.864092+00:00",
+      "style": "carousel",
+      "slot": 9,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "Crux, backed by a16z, has raised a $100 million Series C to fund its push into US clean energy and infrastructure. The round is aimed at expanding projects across the country.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20261219-072447-crux-100m-series-c-2.jpg",
+        "cards/20261219-072447-crux-100m-series-c-3.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20261219-072447-crux-100m-series-c.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261219-072447-crux-100m-series-c-2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261219-072447-crux-100m-series-c-3.jpg"
+      ]
+    },
+    {
+      "id": "20261219-083827-ind-vs-sl-3rd-odi-ahmedabad",
+      "story_id": "ind-vs-sl-3rd-odi-ahmedabad",
+      "file": "cards/20261219-083827-ind-vs-sl-3rd-odi-ahmedabad.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261219-083827-ind-vs-sl-3rd-odi-ahmedabad.jpg",
+      "created_at": "2026-12-19T08:38:27.777545+00:00",
+      "style": "poster",
+      "slot": 10,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "India and Sri Lanka meet in the third ODI in Ahmedabad, with Sri Lanka looking for a historic result. Fans are following the live scorecard and result.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20261219-095246-romania-black-sea-ship-drone-strikes",
+      "story_id": "romania-black-sea-ship-drone-strikes",
+      "file": "cards/20261219-095246-romania-black-sea-ship-drone-strikes.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261219-095246-romania-black-sea-ship-drone-strikes.jpg",
+      "created_at": "2026-12-19T09:52:46.496132+00:00",
+      "style": "feature",
+      "slot": 11,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "Drones struck three ships off Romania's Black Sea coast, and Al Jazeera reports one captain is missing. Romania has also said it foiled several Russian-linked sabotage attempts.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "video_file": "cards/20261219-095246-romania-black-sea-ship-drone-strikes.mp4",
+      "video_url": "https://sauravpoudel10.github.io/404/cards/20261219-095246-romania-black-sea-ship-drone-strikes.mp4"
+    },
+    {
+      "id": "20261219-110851-nvidia-12-percent-lutnick-rally",
+      "story_id": "nvidia-12-percent-lutnick-rally",
+      "file": "cards/20261219-110851-nvidia-12-percent-lutnick-rally.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261219-110851-nvidia-12-percent-lutnick-rally.jpg",
+      "created_at": "2026-12-19T11:08:51.351173+00:00",
+      "style": "carousel",
+      "slot": 12,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "Nvidia's stock rallied 12%, and Barron's argues the move looks more like desperation than strength. Moves like this are worth watching closely.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20261219-110851-nvidia-12-percent-lutnick-rally-2.jpg",
+        "cards/20261219-110851-nvidia-12-percent-lutnick-rally-3.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20261219-110851-nvidia-12-percent-lutnick-rally.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261219-110851-nvidia-12-percent-lutnick-rally-2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261219-110851-nvidia-12-percent-lutnick-rally-3.jpg"
+      ]
+    },
+    {
+      "id": "20261219-122228-us-net-migration-negative-17-states-shri",
+      "story_id": "us-net-migration-negative-17-states-shrinking",
+      "file": "cards/20261219-122228-us-net-migration-negative-17-states-shri.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261219-122228-us-net-migration-negative-17-states-shri.jpg",
+      "created_at": "2026-12-19T12:22:28.164399+00:00",
+      "style": "poster",
+      "slot": 13,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "Fortune reports that more people left the U.S. than moved here for the first time since 1954, and 17 states are now shrinking. The shift is a notable turn in American population trends.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20261219-133704-iran-hormuz-tanker-attacks-200-ships",
+      "story_id": "iran-hormuz-tanker-attacks-200-ships",
+      "file": "cards/20261219-133704-iran-hormuz-tanker-attacks-200-ships.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261219-133704-iran-hormuz-tanker-attacks-200-ships.jpg",
+      "created_at": "2026-12-19T13:37:04.535810+00:00",
+      "style": "classic",
+      "slot": 14,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "Attacks on shipping in and around the Strait of Hormuz have reached at least 200 ships, according to AFP. Oil has risen above $80 after Iran reportedly struck eight tankers in one day.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "video_file": "cards/20261219-133704-iran-hormuz-tanker-attacks-200-ships.mp4",
+      "video_url": "https://sauravpoudel10.github.io/404/cards/20261219-133704-iran-hormuz-tanker-attacks-200-ships.mp4"
+    },
+    {
+      "id": "20261219-145311-pslf-forgiveness-credit-may-be-lost",
+      "story_id": "pslf-forgiveness-credit-may-be-lost",
+      "file": "cards/20261219-145311-pslf-forgiveness-credit-may-be-lost.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261219-145311-pslf-forgiveness-credit-may-be-lost.jpg",
+      "created_at": "2026-12-19T14:53:11.074703+00:00",
+      "style": "poster",
+      "slot": 15,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "The Education Department has confirmed that some public service borrowers may lose forgiveness credit after updates to the PSLF program. It is one of the most searched money stories in the US right now.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      }
+    }
+  ],
+  "history": [
+    {
+      "story_id": "alabama-cincinnati-gasparilla-bowl-roster",
+      "seen_at": "2026-12-18T20:03:54.374465+00:00"
+    },
+    {
+      "story_id": "ukraine-kerch-bridge-strike-ceasefire",
+      "seen_at": "2026-12-18T21:20:20.858615+00:00"
+    },
+    {
+      "story_id": "databricks-4b-round-236b-valuation",
+      "seen_at": "2026-12-18T22:34:42.821961+00:00"
+    },
+    {
+      "story_id": "us-life-expectancy-record-79",
+      "seen_at": "2026-12-18T23:49:37.284911+00:00"
+    },
+    {
+      "story_id": "us-arms-sale-israel-7b-bypasses-congress",
+      "seen_at": "2026-12-19T01:08:47.298672+00:00"
+    },
+    {
+      "story_id": "49ers-chargers-record-rout",
+      "seen_at": "2026-12-19T02:23:31.649098+00:00"
+    },
+    {
+      "story_id": "anthropic-stock-2-trillion-record",
+      "seen_at": "2026-12-19T03:38:46.957686+00:00"
+    },
+    {
+      "story_id": "israel-syria-un-post-strike-peacekeepers",
+      "seen_at": "2026-12-19T04:53:56.994222+00:00"
+    },
+    {
+      "story_id": "luigi-mangione-sentenced-35-years",
+      "seen_at": "2026-12-19T06:11:00.354596+00:00"
+    },
+    {
+      "story_id": "crux-100m-series-c",
+      "seen_at": "2026-12-19T07:24:47.864092+00:00"
+    },
+    {
+      "story_id": "ind-vs-sl-3rd-odi-ahmedabad",
+      "seen_at": "2026-12-19T08:38:27.777545+00:00"
+    },
+    {
+      "story_id": "romania-black-sea-ship-drone-strikes",
+      "seen_at": "2026-12-19T09:52:46.496132+00:00"
+    },
+    {
+      "story_id": "nvidia-12-percent-lutnick-rally",
+      "seen_at": "2026-12-19T11:08:51.351173+00:00"
+    },
+    {
+      "story_id": "us-net-migration-negative-17-states-shrinking",
+      "seen_at": "2026-12-19T12:22:28.164399+00:00"
+    },
+    {
+      "story_id": "iran-hormuz-tanker-attacks-200-ships",
+      "seen_at": "2026-12-19T13:37:04.535810+00:00"
+    },
+    {
+      "story_id": "pslf-forgiveness-credit-may-be-lost",
+      "seen_at": "2026-12-19T14:53:11.074703+00:00"
+    }
+  ],
+  "updated_at": "2026-12-19T14:54:07.827577+00:00"
+}
