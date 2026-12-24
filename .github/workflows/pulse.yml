@@ -17,7 +17,7 @@ on:
   workflow_dispatch:
     inputs:
       carousel_now:
-        description: "Post one venture carousel immediately, then carry on with the schedule"
+        description: "Post one funding carousel immediately, then carry on with the schedule"
         type: boolean
         default: false
 

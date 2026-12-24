@@ -1,18 +1,20 @@
-"""Draw a venture carousel: 3-5 slides, 1080x1350 JPEG each.
+"""Draw a funding carousel: 3 slides, 1080x1350 JPEG each.
 
 The layout follows the funding-announcement carousels this account was asked
-to match:
+to match, with the 404 mark where theirs goes:
 
-1. Cover: a full-bleed photograph (no people -- see venture.py), the company
-   name in green and the action in white, a one-line tagline, and an
-   optional "powered by" credit beside the 404 wordmark.
-2. The number: black, with the figure set huge on a white band and its
-   label run vertically in a black box beside it.
-3-5. Statements: the cover photograph sunk almost to black, an eyebrow, and
-   a short statement with its key phrases in green.
+1. Cover: a colour-graded scene with the product cut out and scattered over
+   it, a green ring behind the main subject, "<Company> raises $X at a $Y
+   valuation", one line on what it does, the investors in green-ringed
+   circles, and "powered by" with the brand's logo.
+2. What it does: a tracked-out eyebrow, two short paragraphs with the key
+   phrases in green, and the same collage underneath.
+3. The money: company bar, the scene with the round set over it, and the
+   amount in full on a white band with a vertical RAISE box.
 
-Only the cover costs an image generation; the rest is type, so a five-slide
-carousel costs the same as a single card.
+The subject in the ring is the founder when a verified, freely licensed
+portrait exists (see logos.py) and the product otherwise. Two images are
+generated per carousel, a scene and an object; neither ever has a person.
 """
 
 import base64
@@ -20,18 +22,21 @@ import io
 from pathlib import Path
 from xml.sax.saxutils import escape
 
-from PIL import Image
+from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
-from . import cards
+from . import cards, logos
 
 automate = cards.automate
 
 W, H = automate.CANVAS_W, automate.CANVAS_H
-M = 64                                    # side margin
+M = 84                                    # side margin
 GREEN = "#A6E36E"
 INK = "#050607"
 BOLD = automate.HEADLINE_FONT_STACK
 TEXT = automate.BODY_FONT_STACK
+SBOLD = f"'Card404SlideBold', {BOLD}"
+STEXT = f"'Card404Slide', {TEXT}"
+FOOTER_Y = 1290
 
 BRAND_DIR = Path(__file__).resolve().parent.parent / "brands"
 # brand key -> (logo file or None for the drawn 404 tile, name as printed)
@@ -40,6 +45,16 @@ BRANDS = {
     "aethvra": ("aethvra.png", "aethvra"),
     "editsz": ("editsz.png", "editsz"),
 }
+
+SCENE_RULES = (" Vertical 4:5 photograph, cinematic, rich saturated colour, "
+               "strong light. No people, no faces, no text, no letters, no "
+               "numbers, no logos, no screens.")
+OBJECT_RULES = (" A single object, photographed as a studio product shot, "
+                "three-quarter view, whole object in frame with a clear margin "
+                "on every side, sharp edges, on a perfectly plain, evenly lit, "
+                "solid pure white background with no shadow, no floor line and "
+                "no reflection. No people, no hands, no text, no letters, no "
+                "logos, no screens.")
 
 
 # --- text helpers ----------------------------------------------------------
@@ -106,6 +121,93 @@ def _line_svg(line, x, y, size, family, colours) -> str:
             f'font-family="{family}" font-size="{size:.1f}">{"".join(spans)}</text>')
 
 
+# --- images ----------------------------------------------------------------
+def _open(image) -> Image.Image | None:
+    if not image:
+        return None
+    return Image.open(io.BytesIO(base64.b64decode(image[0]))).convert("RGB")
+
+
+def _jpg_uri(im: Image.Image, quality: int = 90) -> str:
+    buf = io.BytesIO()
+    im.save(buf, format="JPEG", quality=quality)
+    return "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode()
+
+
+def _drop_shadow(im: Image.Image, mask: Image.Image) -> Image.Image:
+    """Clear the pale floor shadow a studio shot leaves under its object.
+
+    On a dark scene that shadow turns into a white slab. Only pale, colourless
+    pixels joined to the background go, and only in the object's lowest third,
+    so a white product keeps its body.
+    """
+    box = mask.getbbox()
+    if not box:
+        return mask
+    w, h = im.size
+    floor = box[3] - (box[3] - box[1]) // 3
+    low = Image.new("L", (w, h), 0)
+    low.paste(255, (0, floor, w, h))
+    r, g, b = im.split()
+    top = ImageChops.lighter(ImageChops.lighter(r, g), b)
+    bottom = ImageChops.darker(ImageChops.darker(r, g), b)
+    pale = ImageChops.multiply(
+        bottom.point(lambda v: 255 if v > 150 else 0),
+        ImageChops.difference(top, bottom).point(lambda v: 255 if v < 20 else 0))
+    pale = ImageChops.multiply(pale, low)
+    grown = ImageChops.invert(mask)
+    open_to = ImageChops.lighter(grown, pale)
+    for _ in range(max(w, h)):
+        wider = ImageChops.darker(grown.filter(ImageFilter.MaxFilter(3)), open_to)
+        if wider.tobytes() == grown.tobytes():
+            break
+        grown = wider
+    return ImageChops.invert(grown)
+
+
+def cut_out(im: Image.Image | None) -> Image.Image | None:
+    """The object lifted off its plain background, or None if it won't lift.
+
+    Fills inward from the edges, so white parts INSIDE the object survive. If
+    nearly all or nearly nothing is left the background was not plain, and
+    the caller frames the picture instead of pasting a ragged cut-out.
+    """
+    if im is None:
+        return None
+    small = im.copy()
+    small.thumbnail((560, 700))
+    w, h = small.size
+    key = (255, 0, 255)
+    filled = small.copy()
+    edge = ([(x, y) for x in range(0, w, 14) for y in (0, h - 1)]
+            + [(x, y) for y in range(0, h, 14) for x in (0, w - 1)])
+    for point in edge:
+        if filled.getpixel(point) != key and min(small.getpixel(point)) > 150:
+            ImageDraw.floodfill(filled, point, key, thresh=34)
+    gone = ImageChops.difference(filled, Image.new("RGB", (w, h), key))
+    r, g, b = gone.split()
+    mask = ImageChops.lighter(ImageChops.lighter(r, g), b).point(
+        lambda v: 255 if v else 0)
+    mask = _drop_shadow(small, mask)
+    share = mask.histogram()[255] / (w * h)
+    if not 0.05 < share < 0.72:
+        return None
+    # Pull the edge in a touch, then soften it, so no white fringe shows.
+    mask = mask.filter(ImageFilter.MinFilter(5)).filter(ImageFilter.GaussianBlur(1.1))
+    out = im.convert("RGBA")
+    out.putalpha(mask.resize(im.size, Image.LANCZOS))
+    box = out.getchannel("A").point(lambda v: 255 if v > 40 else 0).getbbox()
+    return out.crop(box) if box else None
+
+
+def _place(uri: str, size, cx: float, cy: float, width: float,
+           turn: float = 0, opacity: float = 1.0) -> str:
+    h = width * size[1] / size[0]
+    return (f'<image href="{uri}" x="{cx - width / 2:.0f}" y="{cy - h / 2:.0f}" '
+            f'width="{width:.0f}" height="{h:.0f}" opacity="{opacity}" '
+            f'transform="rotate({turn} {cx:.0f} {cy:.0f})"/>')
+
+
 # --- shared pieces ---------------------------------------------------------
 def _png_uri(path: Path) -> str:
     return "data:image/png;base64," + base64.b64encode(path.read_bytes()).decode()
@@ -120,26 +222,25 @@ def _tile_404(x: float, y: float, size: float) -> str:
             f'fill="#0A0B0D">404</text>')
 
 
-def _footer(brand: str | None, y: float = 1290) -> str:
+def _footer(brand: str | None, y: float = FOOTER_Y) -> str:
     """'powered by <logo> <name>' on the left, the 404 wordmark on the right."""
-    out = (f'<text x="{W - M}" y="{y}" text-anchor="end" font-family="{BOLD}" '
-           f'font-size="50" letter-spacing="-1" fill="#FFFFFF">404</text>')
+    out = (f'<text x="{W - M + 14}" y="{y}" text-anchor="end" font-family="{SBOLD}" '
+           f'font-size="66" letter-spacing="-2" fill="#FFFFFF">404</text>')
     if not brand:
         return out
     logo_file, name = BRANDS[brand]
-    label = "powered by"
-    lx = M
-    out += (f'<text x="{lx}" y="{y}" font-family="{BOLD}" font-size="36" '
+    label, size, lx = "powered by", 46, M
+    out += (f'<text x="{lx}" y="{y}" font-family="{SBOLD}" font-size="{size}" '
             f'fill="{GREEN}">{label}</text>')
-    lx += _w(label, "bold", 36) + 16
-    icon = 44
+    lx += _w(label, "slidebold", size) + 18
+    icon = 52
     if logo_file:
         out += (f'<image href="{_png_uri(BRAND_DIR / logo_file)}" x="{lx:.0f}" '
-                f'y="{y - icon + 6:.0f}" width="{icon}" height="{icon}"/>')
+                f'y="{y - icon + 10:.0f}" width="{icon}" height="{icon}"/>')
     else:
-        out += _tile_404(lx, y - icon + 6, icon)
+        out += _tile_404(lx, y - icon + 10, icon)
     lx += icon + 12
-    out += (f'<text x="{lx:.0f}" y="{y}" font-family="{BOLD}" font-size="36" '
+    out += (f'<text x="{lx:.0f}" y="{y}" font-family="{SBOLD}" font-size="{size}" '
             f'fill="#FFFFFF">{escape(name)}</text>')
     return out
 
@@ -152,149 +253,297 @@ def _svg(body: str, defs: str = "") -> str:
             f'<rect width="{W}" height="{H}" fill="{INK}"/>{body}</svg>')
 
 
-def _photo(image, opacity: float = 1.0) -> str:
-    if not image:
-        return f'<rect width="{W}" height="{H}" fill="#14231C"/>'
-    b64, mime = image
-    return (f'<image href="data:{mime};base64,{b64}" x="0" y="0" width="{W}" '
-            f'height="{H}" preserveAspectRatio="xMidYMid slice" '
-            f'opacity="{opacity}"/>')
+def _company(c: dict, y: float, size: float = 68, max_w: float = 700) -> str:
+    """The company's icon and name, top left."""
+    x = M
+    out = ""
+    if c.get("logo"):
+        box = size * 1.02
+        out += (f'<clipPath id="lg"><rect x="{x}" y="{y - box * 0.83:.0f}" '
+                f'width="{box:.0f}" height="{box:.0f}" rx="{box * 0.22:.0f}"/></clipPath>'
+                f'<g clip-path="url(#lg)"><rect x="{x}" y="{y - box * 0.83:.0f}" '
+                f'width="{box:.0f}" height="{box:.0f}" fill="#FFFFFF"/>'
+                f'<image href="{c["logo"]}" x="{x}" y="{y - box * 0.83:.0f}" '
+                f'width="{box:.0f}" height="{box:.0f}"/></g>')
+        x += box + 18
+    while size > 34 and _w(c["company"], "slidebold", size) > max_w - (x - M):
+        size -= 2
+    return out + (f'<text x="{x:.0f}" y="{y}" font-family="{SBOLD}" '
+                  f'font-size="{size}" letter-spacing="-1" fill="#FFFFFF">'
+                  f'{escape(c["company"])}</text>')
+
+
+def _investor_rings(c: dict, cy: float, r: float = 49) -> str:
+    """Investors as black discs with a green ring: logo if verified, else name."""
+    out = ""
+    for i, inv in enumerate(c.get("rings", [])[:6]):
+        cx = M + r + i * (r * 2 + 15)
+        out += (f'<circle cx="{cx:.0f}" cy="{cy}" r="{r}" fill="#060A07" '
+                f'stroke="{GREEN}" stroke-width="5"/>')
+        if inv["icon"]:
+            s = r * 1.12
+            out += (f'<clipPath id="iv{i}"><rect x="{cx - s / 2:.0f}" y="{cy - s / 2:.0f}" '
+                    f'width="{s:.0f}" height="{s:.0f}" rx="10"/></clipPath>'
+                    f'<image href="{inv["icon"]}" x="{cx - s / 2:.0f}" '
+                    f'y="{cy - s / 2:.0f}" width="{s:.0f}" height="{s:.0f}" '
+                    f'clip-path="url(#iv{i})"/>')
+            continue
+        words = [w for w in inv["name"].split()
+                 if w.lower() not in ("the", "and", "&", "of", "at")][:2]
+        size = 27.0
+        while size > 11 and max(_w(w, "slidebold", size) for w in words) > r * 1.62:
+            size -= 1
+        size = min(size, r * 1.5 / len(words))
+        top = cy - size * 1.02 * (len(words) - 1) / 2 + size * 0.35
+        for j, word in enumerate(words):
+            out += (f'<text x="{cx:.0f}" y="{top + j * size * 1.02:.1f}" '
+                    f'text-anchor="middle" font-family="{SBOLD}" '
+                    f'font-size="{size:.1f}" fill="#FFFFFF">{escape(word)}</text>')
+    return out
+
+
+def _scene(art: dict, opacity: float = 1.0) -> str:
+    if not art["scene"]:
+        return f'<rect width="{W}" height="{H}" fill="url(#plain)"/>'
+    return (f'<image href="{art["scene"]}" x="0" y="0" width="{W}" height="{H}" '
+            f'preserveAspectRatio="xMidYMid slice" opacity="{opacity}"/>')
+
+
+PLAIN = ('<linearGradient id="plain" x1="0" y1="0" x2="1" y2="1">'
+         '<stop offset="0%" stop-color="#C5531D"/>'
+         '<stop offset="100%" stop-color="#2A0F07"/></linearGradient>')
+
+
+def _ring(cx: float, cy: float, r: float, art: dict, founder: dict | None,
+          logo: str | None = None) -> str:
+    """The green ring, and whoever or whatever stands in front of it."""
+    ring = (f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{GREEN}" '
+            f'stroke-width="9"/>')
+    clip = (f'<clipPath id="ring"><circle cx="{cx}" cy="{cy}" r="{r}"/></clipPath>')
+    framed = founder["uri"] if founder else art["object_photo"]
+    if founder or not art["cut"]:
+        if not framed:
+            # No picture came back: the company's own logo, or no ring at all.
+            if not logo:
+                return ""
+            side = r * 0.95
+            return (f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="#FFFFFF" '
+                    f'fill-opacity="1"/>' + ring
+                    + f'<image href="{logo}" x="{cx - side / 2:.0f}" '
+                    f'y="{cy - side / 2:.0f}" width="{side:.0f}" height="{side:.0f}"/>')
+        # A portrait stays a whole photograph inside the ring. It is never
+        # cut out and set down somewhere the person was not.
+        align = "xMidYMin" if founder else "xMidYMid"
+        return (clip + f'<image href="{framed}" x="{cx - r}" y="{cy - r}" '
+                f'width="{2 * r}" height="{2 * r}" clip-path="url(#ring)" '
+                f'preserveAspectRatio="{align} slice"/>' + ring)
+    cut_w, cut_h = art["cut_size"]
+    width = min(r * 2.6, r * 1.85 * cut_w / cut_h)
+    return (f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="#FFFFFF" fill-opacity="0.72"/>'
+            + ring
+            + _place(art["cut"], art["cut_size"], cx + r * 0.3, cy + r * 0.12, width))
 
 
 # --- slides ----------------------------------------------------------------
-def cover(c: dict, image, brand: str | None) -> str:
-    max_w = W - 2 * M
-    title = _words(c["company"], "green") + _words(c["action"], "white")
-    t_size, t_lines = _fit(title, "bold", 96, 56, max_w, 2)
-    s_size, s_lines = _fit(_words(c["tagline"], "white"), "text", 38, 28, max_w, 3)
+def cover(c: dict, art: dict, brand: str | None) -> str:
+    max_w = W - 2 * M + 10
+    amount = c["short_amount"]
+    if c["short_valuation"]:
+        title = _runs_to_words([(c["company"], "green"), (f" raises {amount} at a ", "white"),
+                                (f"{c['short_valuation']} valuation", "green")])
+    else:
+        title = _runs_to_words([(c["company"], "green"), (" raises ", "white"),
+                                (amount, "green")]
+                               + ([(f" {c['round']}", "white")] if c["round"] else []))
+    t_size, t_lines = _fit(title, "slidebold", 88, 56, max_w, 2)
+    s_size, s_lines = _fit(_words(c["tagline"], "white"), "slide", 37, 30, max_w, 3)
 
-    # Title anchored high, at a fixed top, with the tagline straight under
-    # it; the footer stays pinned to the bottom edge. Anchoring the title to
-    # the footer instead put it in the bottom fifth of the frame.
-    footer_y = 1290
-    title_top = 640
-    t_step = t_size * 1.04
-    title_first = title_top + t_size * 0.75
-    title_last = title_first + t_step * (len(t_lines) - 1)
-    s_step = s_size * 1.28
-    tag_first = title_last + s_size + 34
-    # The fade has to be well under way by the title, but a short steep ramp
-    # shows as a hard line across the photo, so it starts 280px higher.
-    fade_top = title_top - 280
-    title_stop = (title_top - fade_top) / (H - fade_top) * 100
+    # Built up from the footer: rings, tagline, title.
+    rings = bool(c.get("rings"))
+    ring_cy = 1176
+    tag_last = (ring_cy - 49 - 34) if rings else 1212
+    tag_first = tag_last - s_size * 1.2 * (len(s_lines) - 1)
+    t_step = t_size * 1.1
+    title_last = tag_first - s_size - 24
+    title_first = title_last - t_step * (len(t_lines) - 1)
+    title_top = title_first - t_size * 0.8
 
-    colours = {"green": GREEN, "white": "#FFFFFF"}
-    body = _photo(image)
+    body = _scene(art)
+    body += f'<rect width="{W}" height="{H}" fill="url(#warm)"/>'
+    founder = c["portraits"][0] if c["portraits"] else None
+    if art["cut"]:
+        size = art["cut_size"]
+        tall = min(1.0, 0.9 * size[0] / size[1])      # keep tall objects in check
+        body += _place(art["cut"], size, 96, 345, 330 * tall, -14)
+        body += _place(art["cut"], size, W - 40, 150, 330 * tall, 16)
+        body += _place(art["cut"], size, 70, 690, 300 * tall, 8)
+    body += _ring(610 if founder else 520, 455, 262 if founder else 240, art, founder,
+                  c.get("logo"))
+    fade_top = title_top - 330
     body += (f'<rect x="0" y="{fade_top:.0f}" width="{W}" height="{H - fade_top:.0f}" '
              f'fill="url(#fade)"/>')
-    pill = c["category"]
-    pw = _w(pill, "bold", 24) + 3 * len(pill) + 44   # + letter-spacing, padding
-    body += (f'<rect x="{M}" y="60" width="{pw:.0f}" height="48" rx="24" '
-             f'fill="#000000" fill-opacity="0.55"/>'
-             f'<text x="{M + 22}" y="92" font-family="{BOLD}" font-size="24" '
-             f'letter-spacing="3" fill="#FFFFFF">{escape(pill)}</text>')
+    body += _company(c, 128)
+    colours = {"green": GREEN, "white": "#FFFFFF"}
     for i, line in enumerate(t_lines):
-        body += _line_svg(line, M, title_first + i * t_step, t_size, BOLD, colours)
+        body += _line_svg(line, M, title_first + i * t_step, t_size, SBOLD, colours)
     for i, line in enumerate(s_lines):
-        body += _line_svg(line, M, tag_first + i * s_step, s_size, TEXT,
-                          {"white": "#EDEDED"})
-    body += _footer(brand, footer_y)
-    defs = ('<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">'
-            '<stop offset="0%" stop-color="#000" stop-opacity="0"/>'
-            f'<stop offset="{title_stop / 2:.1f}%" stop-color="#000" stop-opacity="0.22"/>'
-            f'<stop offset="{title_stop:.1f}%" stop-color="#000" stop-opacity="0.62"/>'
-            f'<stop offset="{title_stop + 20:.1f}%" stop-color="#000" stop-opacity="0.86"/>'
-            '<stop offset="100%" stop-color="#000" stop-opacity="0.96"/>'
-            '</linearGradient>')
+        body += _line_svg(line, M, tag_first + i * s_size * 1.2, s_size, STEXT,
+                          {"white": "#F4F4F4"})
+    body += _investor_rings(c, ring_cy)
+    body += _footer(brand)
+    at = (title_top - fade_top) / (H - fade_top) * 100
+    defs = PLAIN + (
+        '<linearGradient id="warm" x1="0" y1="0" x2="0" y2="1">'
+        '<stop offset="0%" stop-color="#000" stop-opacity="0.38"/>'
+        '<stop offset="22%" stop-color="#000" stop-opacity="0.04"/>'
+        '<stop offset="100%" stop-color="#000" stop-opacity="0.10"/></linearGradient>'
+        '<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">'
+        '<stop offset="0%" stop-color="#000" stop-opacity="0"/>'
+        f'<stop offset="{at * 0.6:.1f}%" stop-color="#000" stop-opacity="0.34"/>'
+        f'<stop offset="{at:.1f}%" stop-color="#000" stop-opacity="0.76"/>'
+        f'<stop offset="{at + 18:.1f}%" stop-color="#000" stop-opacity="0.92"/>'
+        '<stop offset="100%" stop-color="#000" stop-opacity="0.98"/></linearGradient>')
     return _svg(body, defs)
 
 
-def hero_text(c: dict) -> str:
-    """The figure as the slide sets it: "$15 million" -> "$15,000,000"."""
-    raw = c["hero_number"].strip()
-    from .venture import values
-    vals = values(raw)
-    if raw.startswith("$") and vals:
-        v = vals[0]
-        if v >= 1e9:
-            return f"${v / 1e9:,.2f}".rstrip("0").rstrip(".") + "B"
-        if v >= 1e3:
-            return f"${v:,.0f}"
-    return raw
+def about(c: dict, art: dict, brand: str | None) -> str:
+    max_w = W - 2 * M + 20
+    body = _scene(art)
+    body += f'<rect width="{W}" height="{H}" fill="url(#sink)"/>'
+    if art["cut"]:
+        size = art["cut_size"]
+        tall = min(1.0, 0.9 * size[0] / size[1])
+        body += _place(art["cut"], size, 250, 975, 430 * tall, -6)
+        body += _place(art["cut"], size, 560, 860, 130 * tall, 10, 0.9)
+        if not c["portraits"]:
+            body += _place(art["cut"], size, 800, 1010, 520 * tall, 5)
+    if c["portraits"]:
+        body += _ring(820, 1010, 185, art, c["portraits"][0])
+    body += f'<rect y="1100" width="{W}" height="250" fill="url(#foot)"/>'
+    body += _company(c, 128)
 
-
-def number(c: dict) -> str:
-    body = ""
-    # Quiet wireframe texture, after the instrument-panel slide in the brief.
-    for r in (180, 260, 340, 420):
-        body += (f'<circle cx="{W - 160}" cy="420" r="{r}" fill="none" '
-                 f'stroke="#1C2B23" stroke-width="2"/>')
-    for gx in range(M, W, 120):
-        body += (f'<line x1="{gx}" y1="760" x2="{gx}" y2="960" '
-                 f'stroke="#141D18" stroke-width="2"/>')
-
-    c_size, c_lines = _fit(_words(c["company"], "white"), "bold", 84, 52, W - 2 * M - 90, 2)
-    for i, line in enumerate(c_lines):
-        body += _line_svg(line, M, 170 + i * c_size * 1.05, c_size, BOLD,
-                          {"white": "#FFFFFF"})
-    body += (f'<text x="{M}" y="{170 + (len(c_lines) - 1) * c_size * 1.05 + 62:.0f}" '
-             f'font-family="{BOLD}" font-size="26" letter-spacing="3" '
-             f'fill="{GREEN}">{escape(c["category"])}</text>')
-    h_size, h_lines = _fit(_words(c["hero_line"], "white"), "bold", 64, 40,
-                           W - 2 * M, 4)
-    h_step = h_size * 1.16
-    h_first = 640 - h_step * (len(h_lines) - 1) / 2
-    for i, line in enumerate(h_lines):
-        body += _line_svg(line, M, h_first + i * h_step, h_size, BOLD,
-                          {"white": "#FFFFFF"})
-
-    # The band: label box, then the figure as large as fits.
-    band_y, band_h, label_w = 1020, 200, 78
-    figure = hero_text(c)
-    room = W - 2 * M - label_w - 56
-    size = 170
-    while size > 60 and _w(figure, "bold", size) > room:
-        size -= 4
-    label = c["hero_label"].upper()[:10]
-    lsize = min(34, (band_h - 30) / max(1, len(label)) * 1.6)
-    body += (f'<rect x="{M}" y="{band_y}" width="{W - 2 * M}" height="{band_h}" '
-             f'fill="#FFFFFF"/>'
-             f'<rect x="{M}" y="{band_y}" width="{label_w}" height="{band_h}" '
-             f'fill="{INK}"/>'
-             f'<text transform="translate({M + label_w / 2 + lsize * 0.36:.1f},'
-             f'{band_y + band_h - 18}) rotate(-90)" font-family="{BOLD}" '
-             f'font-size="{lsize:.1f}" letter-spacing="3" fill="#FFFFFF">'
-             f'{escape(label)}</text>'
-             f'<text x="{M + label_w + 28}" y="{band_y + band_h / 2 + size * 0.36:.1f}" '
-             f'font-family="{BOLD}" font-size="{size}" letter-spacing="-3" '
-             f'fill="{INK}">{escape(figure)}</text>')
-    body += (f'<text x="{W - M}" y="1300" text-anchor="end" font-family="{BOLD}" '
-             f'font-size="40" fill="#FFFFFF">404</text>')
-    return _svg(body)
-
-
-def statement(c: dict, s: dict, image, brand: str | None) -> str:
-    body = _photo(image, opacity=0.30)
-    body += (f'<rect width="{W}" height="{H}" fill="url(#sink)"/>')
-    body += (f'<text x="{M}" y="130" font-family="{automate.SERIF_BOLD_FONT_STACK}" '
-             f'font-size="44" fill="#FFFFFF">{escape(c["company"])}</text>')
-    body += (f'<text x="{M}" y="196" font-family="{BOLD}" font-size="26" '
-             f'letter-spacing="3" fill="#CFE8D8">{escape(s["eyebrow"].upper())}</text>')
-    runs = _runs_to_words([(p["text"], p["color"]) for p in s["parts"]])
-    size, lines = _fit(runs, "bold", 72, 40, W - 2 * M, 9)
-    step = size * 1.18
-    # Centred in the band between the eyebrow and the footer, so a short
-    # statement doesn't leave the bottom half of the slide empty.
-    block = step * (len(lines) - 1) + size * 0.75
-    first = 250 + max(0.0, (1200 - 250 - block) / 2) + size * 0.75
-    for i, line in enumerate(lines):
-        body += _line_svg(line, M, first + i * step, size, BOLD,
-                          {"green": GREEN, "white": "#FFFFFF"})
+    e_size, e_lines = 33, None
+    words = _words(c["eyebrow"].upper(), "white")
+    # Tracked out by 2px a letter, which the measure has to allow for.
+    e_lines = _wrap_runs(words, "slide", e_size, max_w * 0.88)[:2]
+    y = 214
+    for line in e_lines:
+        text = " ".join("".join(t for t, _ in w) for w in line)
+        body += (f'<text x="{M}" y="{y}" font-family="{STEXT}" font-size="{e_size}" '
+                 f'letter-spacing="2" fill="#C9C4BF">{escape(text)}</text>')
+        y += 42
+    colours = {"green": GREEN, "white": "#FFFFFF"}
+    y += 34
+    for runs, base, limit in ((c["para1"], 47, 5), (c["para2"], 41, 5)):
+        words = _runs_to_words([(r["text"], r["color"]) for r in runs])
+        size, lines = _fit(words, "slidebold", base, 32, max_w, limit)
+        for i, line in enumerate(lines):
+            body += _line_svg(line, M, y + i * size * 1.16, size, SBOLD, colours)
+        y += size * 1.16 * len(lines) + 30
     body += _footer(brand)
-    defs = ('<linearGradient id="sink" x1="0" y1="0" x2="0" y2="1">'
-            '<stop offset="0%" stop-color="#06120E" stop-opacity="0.80"/>'
-            '<stop offset="100%" stop-color="#000" stop-opacity="0.95"/>'
-            '</linearGradient>')
+    defs = PLAIN + (
+        '<linearGradient id="sink" x1="0" y1="0" x2="0" y2="1">'
+        '<stop offset="0%" stop-color="#0B0503" stop-opacity="0.90"/>'
+        '<stop offset="50%" stop-color="#0B0503" stop-opacity="0.80"/>'
+        '<stop offset="66%" stop-color="#0B0503" stop-opacity="0.30"/>'
+        '<stop offset="100%" stop-color="#0B0503" stop-opacity="0.35"/></linearGradient>'
+        '<linearGradient id="foot" x1="0" y1="0" x2="0" y2="1">'
+        '<stop offset="0%" stop-color="#000" stop-opacity="0"/>'
+        '<stop offset="75%" stop-color="#000" stop-opacity="0.85"/>'
+        '<stop offset="100%" stop-color="#000" stop-opacity="0.95"/></linearGradient>')
+    return _svg(body, defs)
+
+
+def _glitch(text: str, x: float, y: float, size: float, i: int) -> str:
+    """White type with split colour channels and one displaced slice."""
+    def line(dx, fill, opacity, clip=""):
+        return (f'<text x="{x + dx:.0f}" y="{y:.0f}" font-family="{SBOLD}" '
+                f'font-size="{size}" letter-spacing="2" fill="{fill}" '
+                f'fill-opacity="{opacity}"{clip}>{escape(text)}</text>')
+    width = _w(text, "slidebold", size) + 60
+    cuts = (f'<clipPath id="g{i}"><rect x="{x - 20:.0f}" y="{y - size * 0.30:.0f}" '
+            f'width="{width:.0f}" height="{size * 0.12:.0f}"/></clipPath>')
+    return (cuts + line(-5, "#46E8FF", 0.65) + line(5, "#FF4D6D", 0.55)
+            + line(0, "#FFFFFF", 1) + line(9, "#FFFFFF", 1, f' clip-path="url(#g{i})"'))
+
+
+def money(c: dict, art: dict) -> str:
+    bar, photo_h, band_y = 116, 590, 1212
+    body = f'<rect width="{W}" height="{H}" fill="#000000"/>'
+    if art["scene"]:
+        body += (f'<image href="{art["scene"]}" x="0" y="{bar}" width="{W}" '
+                 f'height="{photo_h}" preserveAspectRatio="xMidYMid slice"/>')
+    else:
+        body += f'<rect y="{bar}" width="{W}" height="{photo_h}" fill="url(#plain)"/>'
+    body += (f'<rect y="{bar}" width="{W}" height="{photo_h}" fill="#04101C" '
+             f'fill-opacity="0.34"/>')
+
+    # The round over the scene, on a smoked panel, second line stepped in.
+    top_line = c["short_amount"]
+    second = (c["round"] or "FUNDING").upper()
+    size = 92
+    while size > 44 and _w(second, "slidebold", size) + 2 * len(second) > 560:
+        size -= 2
+    wide = max(_w(top_line, "slidebold", size),
+               _w(second, "slidebold", size) + 90) + 2 * len(second)
+    bx = (W - wide - 90) / 2
+    by = bar + photo_h / 2 - size * 1.35
+    body += (f'<rect x="{bx:.0f}" y="{by:.0f}" width="{wide + 90:.0f}" '
+             f'height="{size * 2.7:.0f}" fill="#000000" fill-opacity="0.48"/>')
+    body += _glitch(top_line, bx + 40, by + size * 1.15, size, 0)
+    body += _glitch(second, bx + 130, by + size * 2.1, size, 1)
+
+    # Who or what it was for, on black.
+    people = c["portraits"]
+    floor = bar + photo_h
+    if people:
+        slot = W / len(people)
+        for i, p in enumerate(people):
+            body += (f'<clipPath id="p{i}"><rect x="{i * slot:.0f}" y="{floor}" '
+                     f'width="{slot:.0f}" height="{band_y - floor}"/></clipPath>'
+                     f'<image href="{p["uri"]}" x="{i * slot:.0f}" y="{floor}" '
+                     f'width="{slot:.0f}" height="{band_y - floor}" '
+                     f'clip-path="url(#p{i})" preserveAspectRatio="xMidYMin slice"/>')
+    elif art["cut"]:
+        size_ = art["cut_size"]
+        room = band_y - floor + 60
+        width = min(560, room * 0.95 * size_[0] / size_[1])
+        mid = floor + (band_y - floor) / 2
+        body += (f'<ellipse cx="{W / 2}" cy="{mid:.0f}" rx="520" ry="300" '
+                 f'fill="url(#glow)"/>')
+        body += _place(art["cut"], size_, 190, mid + 30, width * 0.62, -8, 0.9)
+        body += _place(art["cut"], size_, W - 190, mid + 30, width * 0.62, 8, 0.9)
+        body += _place(art["cut"], size_, W / 2, mid, width)
+    elif art["object_photo"]:
+        body += (f'<image href="{art["object_photo"]}" x="0" y="{floor}" width="{W}" '
+                 f'height="{band_y - floor}" preserveAspectRatio="xMidYMid slice"/>')
+
+    # Top bar, with the 404 tag where the reference has its own.
+    body += f'<rect width="{W}" height="{bar}" fill="#000000"/>'
+    body += _company(c, 84, 66, 690)
+    body += (f'<rect x="{W - 250}" y="0" width="250" height="84" fill="#E9E9E9"/>'
+             f'<text x="{W - 125}" y="64" text-anchor="middle" font-family="{SBOLD}" '
+             f'font-size="68" letter-spacing="-2" fill="{INK}">404</text>')
+
+    # The band: RAISE box, then the figure as large as fits.
+    label_w, band_h = 66, H - band_y
+    figure = c["long_amount"]
+    room = W - label_w - 60
+    f_size = 150
+    while f_size > 60 and _w(figure, "slidebold", f_size) - 3 * len(figure) > room:
+        f_size -= 2
+    body += (f'<rect x="0" y="{band_y}" width="{W}" height="{band_h}" fill="#F1F1F1"/>'
+             f'<rect x="0" y="{band_y}" width="{label_w}" height="{band_h}" fill="{INK}"/>'
+             f'<text transform="translate({label_w / 2 + 12:.0f},{band_y + band_h / 2:.0f}) '
+             f'rotate(-90)" text-anchor="middle" font-family="{SBOLD}" font-size="34" '
+             f'letter-spacing="1" fill="#FFFFFF">RAISE</text>'
+             f'<text x="{label_w + (W - label_w) / 2:.0f}" '
+             f'y="{band_y + band_h / 2 + f_size * 0.35:.0f}" text-anchor="middle" '
+             f'font-family="{SBOLD}" font-size="{f_size}" letter-spacing="-3" '
+             f'fill="{INK}">{escape(figure)}</text>')
+    defs = PLAIN + ('<radialGradient id="glow"><stop offset="0%" stop-color="#5B6B62" '
+                    'stop-opacity="0.75"/><stop offset="100%" stop-color="#000" '
+                    'stop-opacity="0"/></radialGradient>')
     return _svg(body, defs)
 
 
@@ -312,16 +561,49 @@ def _jpeg(svg: str, quality: int = 90) -> bytes:
         png_path.unlink(missing_ok=True)
 
 
+def _prepare(content: dict) -> dict:
+    """Everything the slides need beyond the copy: figures, logos, faces."""
+    from . import venture
+    c = dict(content)
+    c["short_amount"] = venture.money_short(c["amount"])
+    c["long_amount"] = venture.money_long(c["amount"])
+    c["short_valuation"] = venture.money_short(c["valuation"]) if c["valuation"] else ""
+    c["logo"] = logos.icon(c["domain"])
+    c["portraits"] = logos.founder_portraits(c["company"], c["domain"], c["founders"])
+    c["rings"] = [{"name": n, "icon": logos.investor_icon(n, d)}
+                  for n, d in zip(c["investors"][:6], c["investor_domains"])]
+    print(f"  logo {'found' if c['logo'] else 'none'}, "
+          f"{sum(1 for r in c['rings'] if r['icon'])}/{len(c['rings'])} investor "
+          f"logos, {len(c['portraits'])} founder portraits")
+    return c
+
+
 def render(content: dict, brand: str | None, use_batch: bool = True,
-           image=None) -> list[bytes]:
-    """All slides as JPEG bytes, cover first. `image` skips generation (tests)."""
+           images=None) -> list[bytes]:
+    """All slides as JPEG bytes, cover first.
+
+    `images` is (scene, object) and skips generation (tests). Any portrait
+    credit is added to content["caption"], since a CC BY photo needs one.
+    """
     automate.ensure_fonts()
-    if image is None:
-        got = automate.generate_backgrounds([content["image_prompt"]],
-                                            use_batch=use_batch, aspect="4:5")
-        image = got[0]
-    if image:
-        image = automate.brighten_photo(*image)
-    svgs = [cover(content, image, brand), number(content)]
-    svgs += [statement(content, s, image, brand) for s in content["slides"][:3]]
-    return [_jpeg(s) for s in svgs]
+    c = _prepare(content)
+    if images is None:
+        images = automate.generate_backgrounds(
+            [content["background_prompt"] + SCENE_RULES,
+             content["object_prompt"] + OBJECT_RULES],
+            use_batch=use_batch, aspect="4:5")
+    scene, thing = _open(images[0]), _open(images[1])
+    cut = cut_out(thing)
+    if cut:
+        cut.thumbnail((900, 900))
+    art = {
+        "scene": _jpg_uri(scene) if scene else None,
+        "object_photo": _jpg_uri(thing) if thing else None,
+        "cut": logos._uri(cut) if cut else None,
+        "cut_size": cut.size if cut else None,
+    }
+    if c["portraits"]:
+        content["caption"] += "\n\nPhoto: " + "; ".join(
+            f"{p['name']} by {p['credit']}, cropped" for p in c["portraits"])
+    return [_jpeg(s) for s in (cover(c, art, brand), about(c, art, brand),
+                               money(c, art))]

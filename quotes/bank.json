@@ -1,0 +1,1418 @@
+{
+ "people": {
+  "sam-altman": {
+   "name": "Sam Altman",
+   "title": "CEO of OpenAI",
+   "photos": [
+    {
+     "file": "sam-altman-1.jpg",
+     "credit": "TechCrunch (CC BY 2.0)",
+     "commons": "Sam Altman CropEdit James Tamim.jpg",
+     "lic": "CC BY 2.0"
+    },
+    {
+     "file": "sam-altman-2.jpg",
+     "credit": "Village Global (CC BY 2.0)",
+     "commons": "Sam Altman November 2022.jpg",
+     "lic": "CC BY 2.0"
+    },
+    {
+     "file": "sam-altman-3.jpg",
+     "credit": "TechCrunch (CC BY 2.0)",
+     "commons": "Sam Altman - TechCrunch Disrupt SF 2017 (36522988343).jpg",
+     "lic": "CC BY 2.0"
+    }
+   ]
+  },
+  "steve-jobs": {
+   "name": "Steve Jobs",
+   "title": "Co-founder of Apple",
+   "photos": [
+    {
+     "file": "steve-jobs-1.jpg",
+     "credit": "Presidential Press and Information Office (CC BY 4.0)",
+     "commons": "Medvedev and Steve Jobs (Steve Jobs crop).jpg",
+     "lic": "CC BY 4.0"
+    },
+    {
+     "file": "steve-jobs-2.jpg",
+     "credit": "Photo: Bernard Gotfryd - Edited from tif by Cart (public domain)",
+     "commons": "Steve Jobs and Macintosh computer, January 1984, by Bernard Gotfryd - edited.jpg",
+     "lic": "Public domain"
+    },
+    {
+     "file": "steve-jobs-3.jpg",
+     "credit": "JD Lasica from Pleasanton, CA, US (CC BY 2.0)",
+     "commons": "Steve Jobs (352583094).jpg",
+     "lic": "CC BY 2.0"
+    }
+   ]
+  },
+  "elon-musk": {
+   "name": "Elon Musk",
+   "title": "CEO of Tesla and SpaceX",
+   "photos": [
+    {
+     "file": "elon-musk-1.jpg",
+     "credit": "Steve Jurvetson (CC BY 2.0)",
+     "commons": "Elon Musk 2015.jpg",
+     "lic": "CC BY 2.0"
+    },
+    {
+     "file": "elon-musk-2.jpg",
+     "credit": "David Shankbone (CC BY 3.0)",
+     "commons": "Elon Musk 2011 Shankbone.JPG",
+     "lic": "CC BY 3.0"
+    },
+    {
+     "file": "elon-musk-3.jpg",
+     "credit": "Trevor Cokley (public domain)",
+     "commons": "Elon Musk Colorado 2022.jpg",
+     "lic": "Public domain"
+    }
+   ]
+  },
+  "jeff-bezos": {
+   "name": "Jeff Bezos",
+   "title": "Founder of Amazon",
+   "photos": [
+    {
+     "file": "jeff-bezos-1.jpg",
+     "credit": "Seattle City Council from Seattle (CC BY 2.0)",
+     "commons": "Jeff Bezos at Amazon Spheres Grand Opening in Seattle - 2018 (39074799225) (cropped2).jpg",
+     "lic": "CC BY 2.0"
+    },
+    {
+     "file": "jeff-bezos-2.jpg",
+     "credit": "SECWAR (public domain)",
+     "commons": "260202-D-PM193-2205 SECWAR Arsenal of Freedom Tour - Florida (3x4 cropped on Bezos and rotated).jpg",
+     "lic": "Public domain"
+    },
+    {
+     "file": "jeff-bezos-3.jpg",
+     "credit": "Van Ha (public domain)",
+     "commons": "Jeff Bezos talking.jpg",
+     "lic": "Public domain"
+    }
+   ]
+  },
+  "bill-gates": {
+   "name": "Bill Gates",
+   "title": "Co-founder of Microsoft",
+   "photos": [
+    {
+     "file": "bill-gates-1.jpg",
+     "credit": "Kuhlmann /MSC (CC BY 3.0 de)",
+     "commons": "Bill Gates 2017 (cropped).jpg",
+     "lic": "CC BY 3.0 de"
+    }
+   ]
+  },
+  "warren-buffett": {
+   "name": "Warren Buffett",
+   "title": "Former Chairman and CEO of Berkshire Hathaway",
+   "photos": [
+    {
+     "file": "warren-buffett-1.jpg",
+     "credit": "USA International Trade Administration (public domain)",
+     "commons": "Warren Buffett at the 2015 SelectUSA Investment Summit.jpg",
+     "lic": "Public domain"
+    }
+   ]
+  },
+  "charlie-munger": {
+   "name": "Charlie Munger",
+   "title": "Former Vice Chairman of Berkshire Hathaway",
+   "photos": [
+    {
+     "file": "charlie-munger-1.jpg",
+     "credit": "Nick Webb (CC BY 2.0)",
+     "commons": "Charlie Munger 2 (cropped).jpg",
+     "lic": "CC BY 2.0"
+    }
+   ]
+  },
+  "mark-zuckerberg": {
+   "name": "Mark Zuckerberg",
+   "title": "CEO of Meta",
+   "photos": [
+    {
+     "file": "mark-zuckerberg-1.jpg",
+     "credit": "Anthony Quintano from Honolulu, HI, United States (CC BY 2.0)",
+     "commons": "Mark Zuckerberg F8 2018 Keynote.jpg",
+     "lic": "CC BY 2.0"
+    },
+    {
+     "file": "mark-zuckerberg-2.jpg",
+     "credit": "JD Lasica from Pleasanton, CA, US (CC BY 2.0)",
+     "commons": "Mark Zuckerberg (7985194652).jpg",
+     "lic": "CC BY 2.0"
+    }
+   ]
+  },
+  "jensen-huang": {
+   "name": "Jensen Huang",
+   "title": "CEO of Nvidia",
+   "photos": [
+    {
+     "file": "jensen-huang-1.jpg",
+     "credit": "Anders Eidesvik (CC BY 4.0)",
+     "commons": "Jensen Huang at the “U.S. Leadership in AI” discussion, Stanford University, 2026 (cropped).jpg",
+     "lic": "CC BY 4.0"
+    }
+   ]
+  },
+  "satya-nadella": {
+   "name": "Satya Nadella",
+   "title": "CEO of Microsoft",
+   "photos": [
+    {
+     "file": "satya-nadella-1.jpg",
+     "credit": "OFFICIAL LEWEB PHOTOS (CC BY 2.0)",
+     "commons": "Satya Nadella.jpg",
+     "lic": "CC BY 2.0"
+    }
+   ]
+  },
+  "tim-cook": {
+   "name": "Tim Cook",
+   "title": "Executive Chairman of Apple",
+   "photos": [
+    {
+     "file": "tim-cook-1.jpg",
+     "credit": "Austin Community College (CC BY 2.0)",
+     "commons": "Tim Cook (2017) (cropped).jpg",
+     "lic": "CC BY 2.0"
+    }
+   ]
+  },
+  "paul-graham": {
+   "name": "Paul Graham",
+   "title": "Co-founder of Y Combinator",
+   "photos": [
+    {
+     "file": "paul-graham-1.jpg",
+     "credit": "TechCrunch (CC BY 2.0)",
+     "commons": "Paul Graham TechCrunch Disrupt New York May 2011.jpg",
+     "lic": "CC BY 2.0"
+    }
+   ]
+  },
+  "marc-andreessen": {
+   "name": "Marc Andreessen",
+   "title": "Co-founder of Andreessen Horowitz",
+   "photos": [
+    {
+     "file": "marc-andreessen-1.jpg",
+     "credit": "Joi (CC BY 2.0)",
+     "commons": "Marc Andreessen (1).jpg",
+     "lic": "CC BY 2.0"
+    }
+   ]
+  },
+  "oprah-winfrey": {
+   "name": "Oprah Winfrey",
+   "title": "Media Entrepreneur",
+   "photos": [
+    {
+     "file": "oprah-winfrey-1.jpg",
+     "credit": "https://www.flickr.com/photos/aphrodite-in-nyc (CC BY 2.0)",
+     "commons": "Oprah in 2014.jpg",
+     "lic": "CC BY 2.0"
+    }
+   ]
+  },
+  "walt-disney": {
+   "name": "Walt Disney",
+   "title": "Co-founder of The Walt Disney Company",
+   "photos": [
+    {
+     "file": "walt-disney-1.jpg",
+     "credit": "Wikimedia Commons (public domain)",
+     "commons": "Walt-Disney-1956-crop.jpg",
+     "lic": "Public domain"
+    }
+   ]
+  },
+  "henry-ford": {
+   "name": "Henry Ford",
+   "title": "Founder of Ford Motor Company",
+   "photos": [
+    {
+     "file": "henry-ford-1.jpg",
+     "credit": "Fred Hartsook (public domain)",
+     "commons": "Henry ford 1919.jpg",
+     "lic": "Public domain"
+    },
+    {
+     "file": "henry-ford-2.jpg",
+     "credit": "Ford Motor Company. Photographic Department (public domain)",
+     "commons": "Henry Ford portrait 1915 cropped.png",
+     "lic": "Public domain"
+    }
+   ]
+  },
+  "richard-branson": {
+   "name": "Richard Branson",
+   "title": "Founder of Virgin Group",
+   "photos": [
+    {
+     "file": "richard-branson-1.jpg",
+     "credit": "User:David Shankbone (CC BY 3.0)",
+     "commons": "5.3.10RichardBransonByDavidShankbone.jpg",
+     "lic": "CC BY 3.0"
+    }
+   ]
+  },
+  "jack-ma": {
+   "name": "Jack Ma",
+   "title": "Co-founder of Alibaba",
+   "photos": [
+    {
+     "file": "jack-ma-1.jpg",
+     "credit": "Foundations World Economic Forum (CC BY 2.0)",
+     "commons": "20th Anniversary Schwab Foundation Gala Dinner (44887783681) (cropped).jpg",
+     "lic": "CC BY 2.0"
+    }
+   ]
+  },
+  "larry-page": {
+   "name": "Larry Page",
+   "title": "Co-founder of Google",
+   "photos": [
+    {
+     "file": "larry-page-1.jpg",
+     "credit": "Georges Boulougouris / CE - Service audiovisuel (CC BY 4.0)",
+     "commons": "Visit of Larry Page, Co-Founder of Google, to the EC (cropped).jpg",
+     "lic": "CC BY 4.0"
+    }
+   ]
+  },
+  "sergey-brin": {
+   "name": "Sergey Brin",
+   "title": "Co-founder of Google",
+   "photos": [
+    {
+     "file": "sergey-brin-1.jpg",
+     "credit": "Steve Jurvetson (CC BY 2.0)",
+     "commons": "Sergey Brin Ted 2010.jpg",
+     "lic": "CC BY 2.0"
+    }
+   ]
+  },
+  "ray-dalio": {
+   "name": "Ray Dalio",
+   "title": "Founder of Bridgewater Associates",
+   "photos": [
+    {
+     "file": "ray-dalio-1.jpg",
+     "credit": "Web Summit (CC BY 2.0)",
+     "commons": "Web Summit 2018 - Forum - Day 2, November 7 HM1 7481 (44858045925).jpg",
+     "lic": "CC BY 2.0"
+    }
+   ]
+  },
+  "eric-schmidt": {
+   "name": "Eric Schmidt",
+   "title": "Former CEO of Google",
+   "photos": [
+    {
+     "file": "eric-schmidt-1.jpg",
+     "credit": "Guillaume Paumier (CC BY 3.0)",
+     "commons": "Eric Schmidt at the 37th G8 Summit in Deauville 037 (cropped).jpg",
+     "lic": "CC BY 3.0"
+    }
+   ]
+  },
+  "andrew-carnegie": {
+   "name": "Andrew Carnegie",
+   "title": "Industrialist and Philanthropist",
+   "photos": [
+    {
+     "file": "andrew-carnegie-1.jpg",
+     "credit": "Theodore C. Marceau (public domain)",
+     "commons": "Andrew Carnegie, three-quarter length portrait, seated, facing slightly left, 1913-cropped(b).jpg",
+     "lic": "Public domain"
+    }
+   ]
+  },
+  "john-d-rockefeller": {
+   "name": "John D. Rockefeller",
+   "title": "Founder of Standard Oil",
+   "photos": [
+    {
+     "file": "john-d-rockefeller-1.jpg",
+     "credit": "Published by Scientific American Compiling Dep't, New York. 1907. (public domain)",
+     "commons": "Portrait of J. D. Rockefeller.jpg",
+     "lic": "Public domain"
+    },
+    {
+     "file": "john-d-rockefeller-2.jpg",
+     "credit": "Pach Brothers Studio (public domain)",
+     "commons": "Portrait of John D. Rockefeller.jpg",
+     "lic": "Public domain"
+    }
+   ]
+  },
+  "thomas-edison": {
+   "name": "Thomas Edison",
+   "title": "Inventor and Businessman",
+   "photos": [
+    {
+     "file": "thomas-edison-1.jpg",
+     "credit": "Louis Bachrach, Bachrach Studios, restored by Michel Vuijlsteke (public domain)",
+     "commons": "Thomas Edison2.jpg",
+     "lic": "Public domain"
+    }
+   ]
+  },
+  "michael-jordan": {
+   "name": "Michael Jordan",
+   "title": "Six-Time NBA Champion",
+   "photos": [
+    {
+     "file": "michael-jordan-1.jpg",
+     "credit": "Zach Catanzareti Photo (CC BY 2.0)",
+     "commons": "Michael jordan (51277310548) (cropped).jpg",
+     "lic": "CC BY 2.0"
+    },
+    {
+     "file": "michael-jordan-2.jpg",
+     "credit": "United Press International (public domain)",
+     "commons": "Michael Jordan holds up his Chicago Bulls jersey on September 12, 1984 (closeup).jpg",
+     "lic": "Public domain"
+    }
+   ]
+  },
+  "muhammad-ali": {
+   "name": "Muhammad Ali",
+   "title": "Three-Time Heavyweight Champion",
+   "photos": [
+    {
+     "file": "muhammad-ali-1.jpg",
+     "credit": "Ira Rosenberg (public domain)",
+     "commons": "Muhammad Ali NYWTS.jpg",
+     "lic": "Public domain"
+    }
+   ]
+  },
+  "albert-einstein": {
+   "name": "Albert Einstein",
+   "title": "Theoretical Physicist",
+   "photos": [
+    {
+     "file": "albert-einstein-1.jpg",
+     "credit": "Oren Jack Turner (public domain)",
+     "commons": "Albert Einstein Head cleaned.jpg",
+     "lic": "Public domain"
+    },
+    {
+     "file": "albert-einstein-2.jpg",
+     "credit": "Harris & Ewing Studio, active 1905 - 1977 (CC0)",
+     "commons": "Albert Einstein 1921 (re-cropped).jpg",
+     "lic": "CC0"
+    }
+   ]
+  },
+  "nelson-mandela": {
+   "name": "Nelson Mandela",
+   "title": "Former President of South Africa",
+   "photos": [
+    {
+     "file": "nelson-mandela-1.jpg",
+     "credit": "Wikimedia Commons (no known copyright restrictions)",
+     "commons": "Nelson Mandela, 2000 (5) (cropped).jpg",
+     "lic": "No restrictions"
+    }
+   ]
+  },
+  "theodore-roosevelt": {
+   "name": "Theodore Roosevelt",
+   "title": "26th U.S. President",
+   "photos": [
+    {
+     "file": "theodore-roosevelt-1.jpg",
+     "credit": "Adam Cuerden (public domain)",
+     "commons": "Theodore Roosevelt by the Pach Bros (4x5 cropped) (3).jpg",
+     "lic": "Public domain"
+    },
+    {
+     "file": "theodore-roosevelt-2.jpg",
+     "credit": "Pach Brothers (public domain)",
+     "commons": "President Theodore Roosevelt, 1904.jpg",
+     "lic": "Public domain"
+    }
+   ]
+  },
+  "marie-curie": {
+   "name": "Marie Curie",
+   "title": "Two-Time Nobel Prize Winner",
+   "photos": [
+    {
+     "file": "marie-curie-1.jpg",
+     "credit": "Henri Manuel (public domain)",
+     "commons": "Marie Curie c. 1920s.jpg",
+     "lic": "Public domain"
+    }
+   ]
+  },
+  "linus-torvalds": {
+   "name": "Linus Torvalds",
+   "title": "Creator of Linux",
+   "photos": [
+    {
+     "file": "linus-torvalds-1.jpg",
+     "credit": "Beraldo Leal from Natal / RN, Brazil (CC BY 2.0)",
+     "commons": "Linus Torvalds - Linuxcon2011.jpg",
+     "lic": "CC BY 2.0"
+    }
+   ]
+  },
+  "grace-hopper": {
+   "name": "Grace Hopper",
+   "title": "Computer Scientist, U.S. Navy Admiral",
+   "photos": [
+    {
+     "file": "grace-hopper-1.jpg",
+     "credit": "James S. Davis (public domain)",
+     "commons": "Commodore Grace M. Hopper, USN (covered) head and shoulders crop.jpg",
+     "lic": "Public domain"
+    }
+   ]
+  },
+  "larry-ellison": {
+   "name": "Larry Ellison",
+   "title": "Co-founder of Oracle",
+   "photos": [
+    {
+     "file": "larry-ellison-1.jpg",
+     "credit": "Oracle PR Hartmann Studios (CC BY 2.0)",
+     "commons": "Larry Ellison picture.png",
+     "lic": "CC BY 2.0"
+    },
+    {
+     "file": "larry-ellison-2.jpg",
+     "credit": "Oracle Corporate Communications (CC BY 2.0)",
+     "commons": "Larry Ellison on stage.jpg",
+     "lic": "CC BY 2.0"
+    }
+   ]
+  },
+  "richard-feynman": {
+   "name": "Richard Feynman",
+   "title": "Nobel Prize-Winning Physicist",
+   "photos": [
+    {
+     "file": "richard-feynman-1.jpg",
+     "credit": "Wikimedia Commons (public domain)",
+     "commons": "Richard Feynman 1959.png",
+     "lic": "Public domain"
+    }
+   ]
+  },
+  "benjamin-franklin": {
+   "name": "Benjamin Franklin",
+   "title": "Founding Father and Inventor",
+   "photos": [
+    {
+     "file": "benjamin-franklin-1.jpg",
+     "credit": "Joseph-Siffred Duplessis (public domain)",
+     "commons": "Joseph Siffrein Duplessis - Benjamin Franklin - Google Art Project.jpg",
+     "lic": "Public domain"
+    }
+   ]
+  },
+  "michael-dell": {
+   "name": "Michael Dell",
+   "title": "Founder of Dell Technologies",
+   "photos": [
+    {
+     "file": "michael-dell-1.jpg",
+     "credit": "Oracle PR from Redwood Shores, Calif., USA (CC BY 2.0)",
+     "commons": "Michael Dell (6211618173).jpg",
+     "lic": "CC BY 2.0"
+    }
+   ]
+  },
+  "nikola-tesla": {
+   "name": "Nikola Tesla",
+   "title": "Inventor and Engineer",
+   "photos": [
+    {
+     "file": "nikola-tesla-1.jpg",
+     "credit": "Napoleon Sarony (public domain)",
+     "commons": "Tesla circa 1890.jpeg",
+     "lic": "Public domain"
+    }
+   ]
+  },
+  "maya-angelou": {
+   "name": "Maya Angelou",
+   "title": "Poet and Author",
+   "photos": [
+    {
+     "file": "maya-angelou-1.jpg",
+     "credit": "Clinton Library (public domain)",
+     "commons": "Angelou at Clinton inauguration (cropped 2).jpg",
+     "lic": "Public domain"
+    }
+   ]
+  },
+  "arnold-schwarzenegger": {
+   "name": "Arnold Schwarzenegger",
+   "title": "Actor and Former Governor of California",
+   "photos": [
+    {
+     "file": "arnold-schwarzenegger-1.jpg",
+     "credit": "State of California (public domain)",
+     "commons": "A. Schwarzenegger (reduced flash).jpg",
+     "lic": "Public domain"
+    },
+    {
+     "file": "arnold-schwarzenegger-2.jpg",
+     "credit": "Maureen Keating (public domain)",
+     "commons": "Arnold Schwarzenegger on Capitol Hill (cropped).jpg",
+     "lic": "Public domain"
+    }
+   ]
+  },
+  "eleanor-roosevelt": {
+   "name": "Eleanor Roosevelt",
+   "title": "Diplomat and Former First Lady",
+   "photos": [
+    {
+     "file": "eleanor-roosevelt-1.jpg",
+     "credit": "FDR Presidential Library & Museum (CC BY 2.0)",
+     "commons": "Eleanor Roosevelt at the United Nations, circa 1946-1947 (3x4 cropped).jpg",
+     "lic": "CC BY 2.0"
+    }
+   ]
+  }
+ },
+ "quotes": [
+  {
+   "id": "sam-altman-1",
+   "person": "sam-altman",
+   "text": "Extreme people get extreme results.",
+   "highlight": "extreme results",
+   "source": "How To Be Successful, blog (2019)",
+   "photo": 0
+  },
+  {
+   "id": "sam-altman-2",
+   "person": "sam-altman",
+   "text": "Focus is a force multiplier on work.",
+   "highlight": "force multiplier",
+   "source": "How To Be Successful, blog (2019)",
+   "photo": 1
+  },
+  {
+   "id": "sam-altman-3",
+   "person": "sam-altman",
+   "text": "Most people overestimate risk and underestimate reward.",
+   "highlight": "underestimate reward",
+   "source": "How To Be Successful, blog (2019)",
+   "photo": 2
+  },
+  {
+   "id": "sam-altman-4",
+   "person": "sam-altman",
+   "text": "You get truly rich by owning things that increase rapidly in value.",
+   "highlight": "owning things",
+   "source": "How To Be Successful, blog (2019)",
+   "photo": 0
+  },
+  {
+   "id": "sam-altman-5",
+   "person": "sam-altman",
+   "text": "It is much more important to work on the right thing than it is to work many hours.",
+   "highlight": "the right thing",
+   "source": "How To Be Successful, blog (2019)",
+   "photo": 1
+  },
+  {
+   "id": "sam-altman-6",
+   "person": "sam-altman",
+   "text": "Things in life are rarely as risky as they seem.",
+   "highlight": "rarely as risky",
+   "source": "The Days Are Long But The Decades Are Short, blog (2015)",
+   "photo": 2
+  },
+  {
+   "id": "sam-altman-7",
+   "person": "sam-altman",
+   "text": "Growth and momentum are the keys to great execution.",
+   "highlight": "Growth and momentum",
+   "source": "Startup Playbook (2015)",
+   "photo": 0
+  },
+  {
+   "id": "sam-altman-8",
+   "person": "sam-altman",
+   "text": "Trust the exponential. Flat looking backwards, vertical looking forwards.",
+   "highlight": "vertical looking forwards",
+   "source": "Post on Twitter (December 2022)",
+   "photo": 1
+  },
+  {
+   "id": "steve-jobs-1",
+   "person": "steve-jobs",
+   "text": "It's more fun to be a pirate than to join the Navy.",
+   "highlight": "pirate",
+   "source": "Apple retreat (1982), quoted by John Sculley",
+   "photo": 0
+  },
+  {
+   "id": "steve-jobs-2",
+   "person": "steve-jobs",
+   "text": "A lot of times, people don't know what they want until you show it to them.",
+   "highlight": "until you show it to them",
+   "source": "BusinessWeek (25 May 1998)",
+   "photo": 1
+  },
+  {
+   "id": "steve-jobs-3",
+   "person": "steve-jobs",
+   "text": "It's not just what it looks like and feels like. Design is how it works.",
+   "highlight": "how it works",
+   "source": "The New York Times (30 November 2003)",
+   "photo": 2
+  },
+  {
+   "id": "steve-jobs-4",
+   "person": "steve-jobs",
+   "text": "Your time is limited, so don't waste it living someone else's life.",
+   "highlight": "time is limited",
+   "source": "Stanford commencement address (2005)",
+   "photo": 0
+  },
+  {
+   "id": "steve-jobs-5",
+   "person": "steve-jobs",
+   "text": "I would trade all of my technology for an afternoon with Socrates.",
+   "highlight": "an afternoon with Socrates",
+   "source": "Newsweek (29 October 2001)",
+   "photo": 1
+  },
+  {
+   "id": "steve-jobs-6",
+   "person": "steve-jobs",
+   "text": "We hire people to tell us what to do.",
+   "highlight": "tell us what to do",
+   "source": "Fresh Air, NPR (1996)",
+   "photo": 2
+  },
+  {
+   "id": "elon-musk-1",
+   "person": "elon-musk",
+   "text": "When something is important enough, you do it even if the odds are not in your favor.",
+   "highlight": "important enough",
+   "source": "60 Minutes (18 March 2012)",
+   "photo": 0
+  },
+  {
+   "id": "elon-musk-2",
+   "person": "elon-musk",
+   "text": "I would like to die on Mars; just not on impact.",
+   "highlight": "die on Mars",
+   "source": "Vance, \"Elon Musk, the 21st Century Industrialist\" (2012)",
+   "photo": 1
+  },
+  {
+   "id": "elon-musk-3",
+   "person": "elon-musk",
+   "text": "Possibly, the most common error of a smart engineer is to optimize something that should not exist.",
+   "highlight": "should not exist",
+   "source": "Starbase tour with Tim Dodd (2021)",
+   "photo": 2
+  },
+  {
+   "id": "elon-musk-4",
+   "person": "elon-musk",
+   "text": "Every person in your company is a vector. Your progress is determined by the sum of all vectors.",
+   "highlight": "the sum of all vectors",
+   "source": "Quoted by Dharmesh Shah, LinkedIn (2017)",
+   "photo": 0
+  },
+  {
+   "id": "jeff-bezos-1",
+   "person": "jeff-bezos",
+   "text": "Day 2 is stasis. Followed by irrelevance.",
+   "highlight": "Day 2 is stasis",
+   "source": "2016 Letter to Shareholders, Amazon",
+   "photo": 0
+  },
+  {
+   "id": "jeff-bezos-2",
+   "person": "jeff-bezos",
+   "text": "If you're good at course correcting, being wrong may be less costly than you think, whereas being slow is going to be expensive for sure.",
+   "highlight": "being slow",
+   "source": "2016 Letter to Shareholders, Amazon",
+   "photo": 1
+  },
+  {
+   "id": "jeff-bezos-3",
+   "person": "jeff-bezos",
+   "text": "If you absolutely can't tolerate critics, then don't do anything new or interesting.",
+   "highlight": "new or interesting",
+   "source": "Code Conference (2016)",
+   "photo": 2
+  },
+  {
+   "id": "jeff-bezos-4",
+   "person": "jeff-bezos",
+   "text": "Your margin is my opportunity.",
+   "highlight": "my opportunity",
+   "source": "Quoted in Forbes",
+   "photo": 0
+  },
+  {
+   "id": "jeff-bezos-5",
+   "person": "jeff-bezos",
+   "text": "If you have a really good idea, stick to it, but be flexible on how you get there.",
+   "highlight": "stick to it",
+   "source": "Quoted in The New Yorker (October 2019)",
+   "photo": 1
+  },
+  {
+   "id": "bill-gates-1",
+   "person": "bill-gates",
+   "text": "Your most unhappy customers are your greatest source of learning.",
+   "highlight": "unhappy customers",
+   "source": "Business @ the Speed of Thought (1999)",
+   "photo": 0
+  },
+  {
+   "id": "bill-gates-2",
+   "person": "bill-gates",
+   "text": "Success is a lousy teacher. It seduces smart people into thinking they can't lose.",
+   "highlight": "lousy teacher",
+   "source": "The Road Ahead (1995)",
+   "photo": 0
+  },
+  {
+   "id": "warren-buffett-1",
+   "person": "warren-buffett",
+   "text": "It's far better to buy a wonderful company at a fair price than a fair company at a wonderful price.",
+   "highlight": "wonderful company at a fair price",
+   "source": "1989 Letter to Shareholders, Berkshire Hathaway",
+   "photo": 0
+  },
+  {
+   "id": "warren-buffett-2",
+   "person": "warren-buffett",
+   "text": "We simply attempt to be fearful when others are greedy and to be greedy only when others are fearful.",
+   "highlight": "fearful when others are greedy",
+   "source": "1986 Letter to Shareholders, Berkshire Hathaway",
+   "photo": 0
+  },
+  {
+   "id": "warren-buffett-3",
+   "person": "warren-buffett",
+   "text": "It takes 20 years to build a reputation and five minutes to ruin it.",
+   "highlight": "five minutes to ruin it",
+   "source": "Quoted in Corporate Survival (2005)",
+   "photo": 0
+  },
+  {
+   "id": "warren-buffett-4",
+   "person": "warren-buffett",
+   "text": "Someone's sitting in the shade today because someone planted a tree a long time ago.",
+   "highlight": "planted a tree",
+   "source": "Statement of January 1991, quoted in Of Permanent Value",
+   "photo": 0
+  },
+  {
+   "id": "warren-buffett-5",
+   "person": "warren-buffett",
+   "text": "You only find out who is swimming naked when the tide goes out.",
+   "highlight": "when the tide goes out",
+   "source": "2001 Chairman's Letter, Berkshire Hathaway",
+   "photo": 0
+  },
+  {
+   "id": "warren-buffett-6",
+   "person": "warren-buffett",
+   "text": "We don't get paid for activity, just for being right.",
+   "highlight": "just for being right",
+   "source": "Berkshire Hathaway annual meeting (1998)",
+   "photo": 0
+  },
+  {
+   "id": "charlie-munger-1",
+   "person": "charlie-munger",
+   "text": "You fix what can be fixed, and what can't be fixed you endure.",
+   "highlight": "you endure",
+   "source": "Daily Journal annual meeting (February 2021)",
+   "photo": 0
+  },
+  {
+   "id": "charlie-munger-2",
+   "person": "charlie-munger",
+   "text": "We don't want to make our money selling things that are bad for people.",
+   "highlight": "bad for people",
+   "source": "Berkshire Hathaway annual meeting (May 2021)",
+   "photo": 0
+  },
+  {
+   "id": "mark-zuckerberg-1",
+   "person": "mark-zuckerberg",
+   "text": "The idea of a single eureka moment is a dangerous lie.",
+   "highlight": "dangerous lie",
+   "source": "Harvard commencement speech (2017)",
+   "photo": 0
+  },
+  {
+   "id": "mark-zuckerberg-2",
+   "person": "mark-zuckerberg",
+   "text": "Change starts local. Even global changes start small.",
+   "highlight": "start small",
+   "source": "Harvard commencement speech (2017)",
+   "photo": 1
+  },
+  {
+   "id": "jensen-huang-1",
+   "person": "jensen-huang",
+   "text": "Everyone is a programmer now. You just have to say something to the computer.",
+   "highlight": "Everyone is a programmer",
+   "source": "Computex, Taipei (May 2023)",
+   "photo": 0
+  },
+  {
+   "id": "satya-nadella-1",
+   "person": "satya-nadella",
+   "text": "We need to ask ourselves not only what computers can do, but what computers should do.",
+   "highlight": "what computers should do",
+   "source": "Microsoft Build (May 2018)",
+   "photo": 0
+  },
+  {
+   "id": "tim-cook-1",
+   "person": "tim-cook",
+   "text": "Don't just accept the world you inherit today. Don't just accept the status quo.",
+   "highlight": "the status quo",
+   "source": "Duke University commencement (2018)",
+   "photo": 0
+  },
+  {
+   "id": "tim-cook-2",
+   "person": "tim-cook",
+   "text": "Our base philosophy is to never fear cannibalization.",
+   "highlight": "never fear cannibalization",
+   "source": "Apple earnings call (January 2013)",
+   "photo": 0
+  },
+  {
+   "id": "tim-cook-3",
+   "person": "tim-cook",
+   "text": "No big challenge has ever been solved, and no lasting improvement has ever been achieved, unless people dare to try something different.",
+   "highlight": "dare to try something different",
+   "source": "Duke University commencement (2018)",
+   "photo": 0
+  },
+  {
+   "id": "paul-graham-1",
+   "person": "paul-graham",
+   "text": "Live in the future, then build what's missing.",
+   "highlight": "build what's missing",
+   "source": "How to Get Startup Ideas (2012)",
+   "photo": 0
+  },
+  {
+   "id": "paul-graham-2",
+   "person": "paul-graham",
+   "text": "The way to get startup ideas is not to try to think of startup ideas.",
+   "highlight": "not to try",
+   "source": "How to Get Startup Ideas (2012)",
+   "photo": 0
+  },
+  {
+   "id": "paul-graham-3",
+   "person": "paul-graham",
+   "text": "A startup is a company designed to grow fast.",
+   "highlight": "designed to grow fast",
+   "source": "Startup = Growth (2012)",
+   "photo": 0
+  },
+  {
+   "id": "paul-graham-4",
+   "person": "paul-graham",
+   "text": "It's better to make a few people really happy than to make a lot of people semi-happy.",
+   "highlight": "a few people really happy",
+   "source": "Startups in 13 Sentences (2009)",
+   "photo": 0
+  },
+  {
+   "id": "paul-graham-5",
+   "person": "paul-graham",
+   "text": "If you can just avoid dying, you get rich.",
+   "highlight": "avoid dying",
+   "source": "How Not to Die (2007)",
+   "photo": 0
+  },
+  {
+   "id": "paul-graham-6",
+   "person": "paul-graham",
+   "text": "Curiosity is the best guide.",
+   "highlight": "Curiosity",
+   "source": "How to Do Great Work (2023)",
+   "photo": 0
+  },
+  {
+   "id": "paul-graham-7",
+   "person": "paul-graham",
+   "text": "Startups take off because the founders make them take off.",
+   "highlight": "the founders",
+   "source": "Do Things that Don't Scale (2013)",
+   "photo": 0
+  },
+  {
+   "id": "marc-andreessen-1",
+   "person": "marc-andreessen",
+   "text": "Software is eating the world.",
+   "highlight": "eating the world",
+   "source": "The Wall Street Journal (August 2011)",
+   "photo": 0
+  },
+  {
+   "id": "oprah-winfrey-1",
+   "person": "oprah-winfrey",
+   "text": "What other people label or might try to call failure, I have learned is just God's way of pointing you in a new direction.",
+   "highlight": "a new direction",
+   "source": "Howard University commencement (2007)",
+   "photo": 0
+  },
+  {
+   "id": "oprah-winfrey-2",
+   "person": "oprah-winfrey",
+   "text": "Things will get better when we make them better.",
+   "highlight": "when we make them better",
+   "source": "Entertainment Tonight interview",
+   "photo": 0
+  },
+  {
+   "id": "walt-disney-1",
+   "person": "walt-disney",
+   "text": "I could never convince the financiers that Disneyland was feasible, because dreams offer too little collateral.",
+   "highlight": "dreams",
+   "source": "Quoted in The Stuff Americans Are Made Of (1996)",
+   "photo": 0
+  },
+  {
+   "id": "henry-ford-1",
+   "person": "henry-ford",
+   "text": "Failure is only the opportunity to more intelligently begin again.",
+   "highlight": "begin again",
+   "source": "My Life and Work (1922)",
+   "photo": 0
+  },
+  {
+   "id": "henry-ford-2",
+   "person": "henry-ford",
+   "text": "Nothing is particularly hard if you subdivide it into small jobs.",
+   "highlight": "small jobs",
+   "source": "Industrial Management (October 1927)",
+   "photo": 1
+  },
+  {
+   "id": "henry-ford-3",
+   "person": "henry-ford",
+   "text": "Thinking is the hardest work there is, which is the probable reason why so few engage in it.",
+   "highlight": "the hardest work there is",
+   "source": "The Forum (April 1928)",
+   "photo": 0
+  },
+  {
+   "id": "richard-branson-1",
+   "person": "richard-branson",
+   "text": "One thing is certain in business. You and everyone around you will make mistakes.",
+   "highlight": "make mistakes",
+   "source": "Virgin blog, \"Learning from mistakes\"",
+   "photo": 0
+  },
+  {
+   "id": "richard-branson-2",
+   "person": "richard-branson",
+   "text": "A good PR story is infinitely more effective than a front page ad.",
+   "highlight": "infinitely more effective",
+   "source": "Virgin blog",
+   "photo": 0
+  },
+  {
+   "id": "jack-ma-1",
+   "person": "jack-ma",
+   "text": "You should learn from your competitor, but never copy. Copy and you die.",
+   "highlight": "Copy and you die",
+   "source": "International Herald Tribune (5 January 2007)",
+   "photo": 0
+  },
+  {
+   "id": "larry-page-1",
+   "person": "larry-page",
+   "text": "When a really great dream shows up, grab it.",
+   "highlight": "grab it",
+   "source": "University of Michigan commencement (2009)",
+   "photo": 0
+  },
+  {
+   "id": "sergey-brin-1",
+   "person": "sergey-brin",
+   "text": "Tough times bring out the best parts of Silicon Valley.",
+   "highlight": "Tough times",
+   "source": "Los Angeles Times (17 September 2008)",
+   "photo": 0
+  },
+  {
+   "id": "sergey-brin-2",
+   "person": "sergey-brin",
+   "text": "If what you're doing is not seen by some people as science fiction, it's probably not transformative enough.",
+   "highlight": "science fiction",
+   "source": "TIME (5 August 2013)",
+   "photo": 0
+  },
+  {
+   "id": "ray-dalio-1",
+   "person": "ray-dalio",
+   "text": "To understand what is coming at you, you need to understand what happened before you.",
+   "highlight": "what happened before you",
+   "source": "Principles for Dealing with the Changing World Order, video (2022)",
+   "photo": 0
+  },
+  {
+   "id": "eric-schmidt-1",
+   "person": "eric-schmidt",
+   "text": "Playing catch-up with the competition can only ever help you make incremental gains. It will never help you create something new.",
+   "highlight": "create something new",
+   "source": "Quoted in MacDailyNews (28 August 2014)",
+   "photo": 0
+  },
+  {
+   "id": "andrew-carnegie-1",
+   "person": "andrew-carnegie",
+   "text": "Put all your eggs in one basket, and then watch that basket.",
+   "highlight": "watch that basket",
+   "source": "Speech, Curry Commercial College, Pittsburgh (1885)",
+   "photo": 0
+  },
+  {
+   "id": "andrew-carnegie-2",
+   "person": "andrew-carnegie",
+   "text": "The man who dies thus rich dies disgraced.",
+   "highlight": "dies disgraced",
+   "source": "Wealth (1889)",
+   "photo": 0
+  },
+  {
+   "id": "john-d-rockefeller-1",
+   "person": "john-d-rockefeller",
+   "text": "I do not think that there is any other quality so essential to success of any kind as the quality of perseverance.",
+   "highlight": "perseverance",
+   "source": "How They Succeeded (1901)",
+   "photo": 0
+  },
+  {
+   "id": "john-d-rockefeller-2",
+   "person": "john-d-rockefeller",
+   "text": "I know of nothing more despicable and pathetic than a man who devotes all the hours of the waking day to the making of money for money's sake.",
+   "highlight": "money for money's sake",
+   "source": "Random Reminiscences of Men and Events (1909)",
+   "photo": 1
+  },
+  {
+   "id": "thomas-edison-1",
+   "person": "thomas-edison",
+   "text": "Genius is one percent inspiration, ninety-nine percent perspiration.",
+   "highlight": "ninety-nine percent perspiration",
+   "source": "Spoken statement, claimed by Edison in a 1927 letter",
+   "photo": 0
+  },
+  {
+   "id": "thomas-edison-2",
+   "person": "thomas-edison",
+   "text": "Show me a thoroughly satisfied man — and I will show you a failure.",
+   "highlight": "thoroughly satisfied",
+   "source": "The Diary and Sundry Observations of Thomas Alva Edison (1948)",
+   "photo": 0
+  },
+  {
+   "id": "thomas-edison-3",
+   "person": "thomas-edison",
+   "text": "We don't know a millionth of one percent about anything.",
+   "highlight": "a millionth of one percent",
+   "source": "Golden Book (April 1931)",
+   "photo": 0
+  },
+  {
+   "id": "michael-jordan-1",
+   "person": "michael-jordan",
+   "text": "I can accept failure. Everyone fails at something. But I can't accept not trying.",
+   "highlight": "not trying",
+   "source": "I Can't Accept Not Trying (1994)",
+   "photo": 0
+  },
+  {
+   "id": "michael-jordan-2",
+   "person": "michael-jordan",
+   "text": "I've failed over and over and over again in my life. And that is why I succeed.",
+   "highlight": "that is why I succeed",
+   "source": "Nike commercial \"Failure\" (1997)",
+   "photo": 1
+  },
+  {
+   "id": "michael-jordan-3",
+   "person": "michael-jordan",
+   "text": "Limits, like fears, are often just an illusion.",
+   "highlight": "just an illusion",
+   "source": "Hall of Fame induction (2009)",
+   "photo": 0
+  },
+  {
+   "id": "muhammad-ali-1",
+   "person": "muhammad-ali",
+   "text": "The man who views the world at 50 the same as he did at 20 has wasted 30 years of his life.",
+   "highlight": "wasted 30 years",
+   "source": "Playboy interview (November 1975)",
+   "photo": 0
+  },
+  {
+   "id": "muhammad-ali-2",
+   "person": "muhammad-ali",
+   "text": "Suffer now, and live the rest of your life as a champion.",
+   "highlight": "Suffer now",
+   "source": "Quoted by Pete Axthelm and Peter Bonventre, Newsweek",
+   "photo": 0
+  },
+  {
+   "id": "albert-einstein-1",
+   "person": "albert-einstein",
+   "text": "Life is like riding a bicycle. To keep your balance you must keep moving.",
+   "highlight": "keep moving",
+   "source": "Letter to his son Eduard (5 February 1930), translated",
+   "photo": 0
+  },
+  {
+   "id": "albert-einstein-2",
+   "person": "albert-einstein",
+   "text": "Try to become not a man of success, but try rather to become a man of value.",
+   "highlight": "a man of value",
+   "source": "LIFE magazine (2 May 1955)",
+   "photo": 1
+  },
+  {
+   "id": "albert-einstein-3",
+   "person": "albert-einstein",
+   "text": "Wisdom is not a product of schooling but of the lifelong attempt to acquire it.",
+   "highlight": "the lifelong attempt",
+   "source": "Letter (24 March 1954)",
+   "photo": 0
+  },
+  {
+   "id": "albert-einstein-4",
+   "person": "albert-einstein",
+   "text": "Perfection of means and confusion of goals seem—in my opinion—to characterize our age.",
+   "highlight": "confusion of goals",
+   "source": "The Common Language of Science, broadcast (1941)",
+   "photo": 1
+  },
+  {
+   "id": "nelson-mandela-1",
+   "person": "nelson-mandela",
+   "text": "I learned that courage was not the absence of fear, but the triumph over it.",
+   "highlight": "the triumph over it",
+   "source": "Long Walk to Freedom (1995)",
+   "photo": 0
+  },
+  {
+   "id": "nelson-mandela-2",
+   "person": "nelson-mandela",
+   "text": "It is what we make out of what we have, not what we are given, that separates one person from another.",
+   "highlight": "what we make out of what we have",
+   "source": "Long Walk to Freedom (1995)",
+   "photo": 0
+  },
+  {
+   "id": "nelson-mandela-3",
+   "person": "nelson-mandela",
+   "text": "A good head and a good heart are always a formidable combination.",
+   "highlight": "a formidable combination",
+   "source": "Long Walk to Freedom (1995)",
+   "photo": 0
+  },
+  {
+   "id": "theodore-roosevelt-1",
+   "person": "theodore-roosevelt",
+   "text": "The only man who makes no mistakes is the man who never does anything.",
+   "highlight": "never does anything",
+   "source": "Quoted by Jacob Riis in Theodore Roosevelt, the Citizen (1904)",
+   "photo": 0
+  },
+  {
+   "id": "theodore-roosevelt-2",
+   "person": "theodore-roosevelt",
+   "text": "The greatest doer must also be a great dreamer.",
+   "highlight": "a great dreamer",
+   "source": "Berkeley, California (1911)",
+   "photo": 1
+  },
+  {
+   "id": "marie-curie-1",
+   "person": "marie-curie",
+   "text": "One never notices what has been done; one can only see what remains to be done.",
+   "highlight": "what remains to be done",
+   "source": "Letter to her brother (1894), translated",
+   "photo": 0
+  },
+  {
+   "id": "marie-curie-2",
+   "person": "marie-curie",
+   "text": "We must have perseverance and above all confidence in ourselves.",
+   "highlight": "confidence in ourselves",
+   "source": "Quoted in Madame Curie by Eve Curie (1937), translated",
+   "photo": 0
+  },
+  {
+   "id": "linus-torvalds-1",
+   "person": "linus-torvalds",
+   "text": "Talk is cheap. Show me the code.",
+   "highlight": "Show me the code",
+   "source": "Linux kernel mailing list (25 August 2000)",
+   "photo": 0
+  },
+  {
+   "id": "grace-hopper-1",
+   "person": "grace-hopper",
+   "text": "You manage things, you lead people.",
+   "highlight": "you lead people",
+   "source": "The Wit and Wisdom of Grace Hopper (1987)",
+   "photo": 0
+  },
+  {
+   "id": "grace-hopper-2",
+   "person": "grace-hopper",
+   "text": "Humans are allergic to change. They love to say, \"We've always done it this way.\"",
+   "highlight": "allergic to change",
+   "source": "The Wit and Wisdom of Grace Hopper (1987)",
+   "photo": 0
+  },
+  {
+   "id": "larry-ellison-1",
+   "person": "larry-ellison",
+   "text": "When people start saying you're crazy, you just might be on to the most important innovation of your life.",
+   "highlight": "you're crazy",
+   "source": "University of Southern California commencement (2016)",
+   "photo": 0
+  },
+  {
+   "id": "larry-ellison-2",
+   "person": "larry-ellison",
+   "text": "I had all the disadvantages necessary for success.",
+   "highlight": "all the disadvantages",
+   "source": "Fox Business interview (2018)",
+   "photo": 1
+  },
+  {
+   "id": "richard-feynman-1",
+   "person": "richard-feynman",
+   "text": "The first principle is that you must not fool yourself — and you are the easiest person to fool.",
+   "highlight": "you must not fool yourself",
+   "source": "Cargo Cult Science, Caltech (1974)",
+   "photo": 0
+  },
+  {
+   "id": "richard-feynman-2",
+   "person": "richard-feynman",
+   "text": "What I cannot create, I do not understand.",
+   "highlight": "I do not understand",
+   "source": "Written on his blackboard (1988)",
+   "photo": 0
+  },
+  {
+   "id": "richard-feynman-3",
+   "person": "richard-feynman",
+   "text": "Everything is interesting if you go into it deeply enough.",
+   "highlight": "deeply enough",
+   "source": "Omni interview (1979)",
+   "photo": 0
+  },
+  {
+   "id": "benjamin-franklin-1",
+   "person": "benjamin-franklin",
+   "text": "Well done is better than well said.",
+   "highlight": "Well done",
+   "source": "Poor Richard's Almanack (1737)",
+   "photo": 0
+  },
+  {
+   "id": "michael-dell-1",
+   "person": "michael-dell",
+   "text": "Try never to be the smartest person in the room.",
+   "highlight": "smartest person in the room",
+   "source": "University of Texas at Austin commencement (2003)",
+   "photo": 0
+  },
+  {
+   "id": "michael-dell-2",
+   "person": "michael-dell",
+   "text": "You don't have to be a genius or a visionary or even a college graduate to be successful. You just need a framework and a dream.",
+   "highlight": "a framework and a dream",
+   "source": "Quoted in Entrepreneur (2012)",
+   "photo": 0
+  },
+  {
+   "id": "nikola-tesla-1",
+   "person": "nikola-tesla",
+   "text": "The present is theirs; the future, for which I really worked, is mine.",
+   "highlight": "the future",
+   "source": "Quoted in \"A Visit to Nikola Tesla\", Politika (April 1927)",
+   "photo": 0
+  },
+  {
+   "id": "maya-angelou-1",
+   "person": "maya-angelou",
+   "text": "You may not control all the events that happen to you, but you can decide not to be reduced by them.",
+   "highlight": "not to be reduced",
+   "source": "Letter to My Daughter (2008)",
+   "photo": 0
+  },
+  {
+   "id": "maya-angelou-2",
+   "person": "maya-angelou",
+   "text": "Develop enough courage so that you can stand up for yourself and then stand up for somebody else.",
+   "highlight": "stand up for somebody else",
+   "source": "Rainbow in the Cloud (2014)",
+   "photo": 0
+  },
+  {
+   "id": "arnold-schwarzenegger-1",
+   "person": "arnold-schwarzenegger",
+   "text": "You can't climb the ladder of success with your hands in your pockets.",
+   "highlight": "hands in your pockets",
+   "source": "University of Southern California commencement (2009)",
+   "photo": 0
+  },
+  {
+   "id": "arnold-schwarzenegger-2",
+   "person": "arnold-schwarzenegger",
+   "text": "Never complain if you don't have a better solution.",
+   "highlight": "a better solution",
+   "source": "Interview with Guenther Ziesel (2017)",
+   "photo": 1
+  },
+  {
+   "id": "eleanor-roosevelt-1",
+   "person": "eleanor-roosevelt",
+   "text": "Example is the best lesson there is.",
+   "highlight": "Example",
+   "source": "Tomorrow Is Now (1963)",
+   "photo": 0
+  },
+  {
+   "id": "eleanor-roosevelt-2",
+   "person": "eleanor-roosevelt",
+   "text": "It is not fair to ask of others what you are unwilling to do yourself.",
+   "highlight": "not fair",
+   "source": "My Day (15 June 1946)",
+   "photo": 0
+  }
+ ]
+}

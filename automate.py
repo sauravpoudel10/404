@@ -218,6 +218,8 @@ FONT_FILES = {
     "serif": str(SCRIPT_DIR / f"{SERIF_FAMILY}.ttf"),
     "serifbold": str(SCRIPT_DIR / f"{SERIF_BOLD_FAMILY}.ttf"),
     "anton": str(SCRIPT_DIR / "Anton-Regular.ttf"),   # classic headline
+    "slidebold": str(SCRIPT_DIR / "Card404SlideBold.ttf"),   # funding slides
+    "slide": str(SCRIPT_DIR / "Card404Slide.ttf"),
 }
 FONT_DOWNLOAD_URLS = {
     "anton": "https://raw.githubusercontent.com/google/fonts/main/ofl/anton/"
@@ -232,6 +234,10 @@ SERIF_VARIABLE_URL = (
     "https://raw.githubusercontent.com/google/fonts/main/ofl/sourceserif4/"
     "SourceSerif4%5Bopsz,wght%5D.ttf"
 )
+SLIDE_VARIABLE_URL = (
+    "https://raw.githubusercontent.com/google/fonts/main/ofl/dmsans/"
+    "DMSans%5Bopsz,wght%5D.ttf"
+)
 # key -> (variable font, weight, other axes). Both families ship only as
 # variable fonts, and resvg renders the default instance whatever
 # `font-weight` the SVG asks for, so each weight has to become its own file
@@ -241,6 +247,8 @@ FONT_CUTS = {
     "text": (INTER_VARIABLE_URL, 400, {"opsz": 28}),
     "serifbold": (SERIF_VARIABLE_URL, 700, {"opsz": 20}),
     "serif": (SERIF_VARIABLE_URL, 400, {"opsz": 20}),
+    "slidebold": (SLIDE_VARIABLE_URL, 650, {"opsz": 24}),
+    "slide": (SLIDE_VARIABLE_URL, 450, {"opsz": 24}),
 }
 
 
@@ -714,7 +722,8 @@ def font_families():
 # and only advances add up correctly. Without the files we fall back to a
 # deliberately pessimistic character estimate.
 _FALLBACK_CHAR_RATIO = {"bold": 0.62, "text": 0.55,
-                        "serifbold": 0.56, "serif": 0.50, "anton": 0.42}
+                        "serifbold": 0.56, "serif": 0.50, "anton": 0.42,
+                        "slidebold": 0.58, "slide": 0.54}
 
 
 def _run_width(text: str, key: str, size: float) -> float:

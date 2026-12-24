@@ -4,21 +4,21 @@ Anthropic's web_search bills $0.01 per query AND pulls 5-12k tokens of
 results into context. At a dozen-plus cards a day plus the tweet pool that was the
 single largest line on the bill. RSS does the same job for nothing.
 
-Cards follow a 20-slot cycle, one slot per card (see ROTATION):
+Posts follow a 21-slot cycle, one slot per post (see ROTATION):
 
-1. Five TRENDING slots read what is hot right now, on any subject: Google
-   Trends' US search spikes (with search volume), Google News top stories,
-   and one rotating Google News section -- entertainment, sport, tech,
-   world, science. The rotating section is what keeps two trending cards
-   from reading the identical list.
-2. Four US slots read Google News' US section.
-3. Six WAR slots read one rotating war feed (Ukraine, Israel and Gaza, Iran,
+1. Seven QUOTE slots read no feed at all: quotes.py takes the next one from
+   its own bank.
+2. Six FUNDING slots post a 3-slide carousel about one startup's round. They
+   read full-text feeds of their own (venture.FUNDING_FEEDS), not these.
+3. Four WAR slots read one rotating war feed (Ukraine, Israel and Gaza, Iran,
    wider military action) alongside the general conflict feed.
-4. Five VENTURE slots post a carousel instead of a card (venture.py,
-   carousel.py): three led by funding-round feeds, two by the stock market.
+4. Four TRENDING slots read what is hot right now, on any subject: Google
+   Trends' US search spikes (with search volume), Google News top stories,
+   and one rotating Google News section. The rotating section is what keeps
+   two trending cards from reading the identical list.
 
-The slot is the card's position in the cycle, not the clock, so every 20
-cards hold exactly that mix however the posting times drift.
+The slot is the post's position in the cycle, not the clock, so every 21
+posts hold exactly that mix however the posting times drift.
 
 All of it is free RSS, and each slot hands the model at most 90 headlines,
 so a card costs the same whichever beat it is on.
@@ -129,33 +129,35 @@ OPT_IN = {"trending_searches", "top_stories", "hot_entertainment",
 
 _TRENDING = ["trending_searches", "top_stories"]
 
-_VENTURE = ["venture_raises", "venture_rounds", "startups", "ipo"]
-_MARKETS = ["markets", "ipo", "hot_business"]   # rotation_for adds CNBC
+# Slots that write from somewhere other than FEEDS (quotes.py, venture.py).
+_QUOTE = ["quotes"]
+_FUNDING = ["funding"]
 
-# One entry per card in a 20-card cycle: 5 trending, 4 US, 6 war, 5 venture.
-# No beat runs twice in a row, including across the wrap from 19 to 0.
-# run_meta.SLOT_PATTERN has the same length and indexing.
+# One entry per post in a 21-post cycle: 7 quotes, 6 funding, 4 war, 4
+# trending. No beat runs twice in a row, including across the wrap from 20
+# to 0. run_meta.SLOT_PATTERN has the same length and indexing.
 ROTATION = [
     _TRENDING + ["hot_entertainment"],   # 0  trending
-    ["war_ukraine", "conflict"],         # 1  war
-    _VENTURE,                            # 2  venture
-    ["us_news"],                         # 3  US
-    ["war_israel", "conflict"],          # 4  war
-    _TRENDING + ["hot_sports"],          # 5  trending
-    _MARKETS,                            # 6  venture (markets)
-    ["war_military", "conflict"],        # 7  war
-    ["us_news"],                         # 8  US
-    _VENTURE,                            # 9  venture
-    _TRENDING + ["hot_tech"],            # 10 trending
-    ["war_ukraine", "conflict"],         # 11 war
-    _MARKETS,                            # 12 venture (markets)
-    ["us_news"],                         # 13 US
-    ["war_iran", "conflict"],            # 14 war
-    _TRENDING + ["hot_world"],           # 15 trending
-    _VENTURE,                            # 16 venture
-    ["us_news"],                         # 17 US
+    _QUOTE,                              # 1
+    _FUNDING,                            # 2
+    ["war_ukraine", "conflict"],         # 3  war
+    _QUOTE,                              # 4
+    _FUNDING,                            # 5
+    _TRENDING + ["hot_sports"],          # 6  trending
+    _QUOTE,                              # 7
+    _FUNDING,                            # 8
+    ["war_israel", "conflict"],          # 9  war
+    _QUOTE,                              # 10
+    _FUNDING,                            # 11
+    _TRENDING + ["hot_tech"],            # 12 trending
+    _QUOTE,                              # 13
+    _FUNDING,                            # 14
+    ["war_iran", "conflict"],            # 15 war
+    _QUOTE,                              # 16
+    _FUNDING,                            # 17
     _TRENDING + ["hot_science"],         # 18 trending
-    ["war_military", "conflict"],        # 19 war
+    _QUOTE,                              # 19
+    ["war_military", "conflict"],        # 20 war
 ]
 
 # Feeds whose slots benefit from CNBC's business wire alongside them. A
@@ -183,16 +185,17 @@ BEATS = {
     "war_israel": "war and conflict",
     "war_iran": "war and conflict",
     "war_military": "war and conflict",
-    "venture_raises": "venture and startups",
-    "markets": "the stock market",
+    "funding": "startup funding",
+    "quotes": "quotes",
 }
 
-# Lead feeds whose slots post a venture carousel rather than a card.
-VENTURE_LEADS = {"venture_raises", "markets"}
-
-
 def is_venture(slot: int) -> bool:
-    return ROTATION[slot % len(ROTATION)][0] in VENTURE_LEADS
+    return ROTATION[slot % len(ROTATION)] == _FUNDING
+
+
+def is_quote(slot: int) -> bool:
+    return ROTATION[slot % len(ROTATION)] == _QUOTE
+
 
 # Extra direction for a beat, beyond naming it. The system prompt's subject
 # list was written for the old niche beats; a trending slot has to be told
@@ -207,15 +210,6 @@ _WAR_NOTE = (
     )
 
 BEAT_NOTES = {
-    "venture_raises": (
-        "This slot is VENTURE: pick a startup funding round, IPO or "
-        "acquisition with a named company and a dollar figure."
-    ),
-    "markets": (
-        "This slot is the STOCK MARKET: pick a big index or single-stock "
-        "move, an IPO debut or an earnings shock, with its percentage or "
-        "dollar figure. A funding round is the fallback, not the target."
-    ),
     "trending_searches": (
         "Pick whatever is genuinely hottest right now, on ANY subject: "
         "entertainment, celebrities, music, TV and film, sport, viral "

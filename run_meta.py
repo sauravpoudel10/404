@@ -1,4 +1,4 @@
-"""20 posts a day: find a story, build a card or carousel, post to IG + Facebook (+ X).
+"""21 posts a day: build a card, quote or carousel, post to IG + Facebook (+ X).
 
     python run_meta.py [--no-batch] [--dry-run]
 
@@ -20,56 +20,59 @@ sys.stderr.reconfigure(encoding="utf-8", errors="replace")
 
 from datetime import datetime, timezone  # noqa: E402
 
-from pipeline import (assets, cards, carousel, feeds, meta, text,  # noqa: E402
-                      trends, venture, video, x)
+from pipeline import (assets, cards, carousel, feeds, meta, quotes,  # noqa: E402
+                      text, trends, venture, video, x)
 
-# Minimum spacing between cards. The cron fires far more often; this is what
-# actually sets the cadence. 20 a day is one every 72 minutes; 67 because
-# pulse only checks every ten minutes, so real gaps land near 72.
-MIN_GAP_MINUTES = 67
+# Minimum spacing between posts. The loop checks far more often; this is what
+# actually sets the cadence. 21 a day is one every 68 minutes; 62 because
+# pulse only checks every ten minutes, so real gaps land near 68.
+MIN_GAP_MINUTES = 62
 
-# One cycle of 20, a day's worth. The beat for each slot (5 trending, 4 US,
-# 6 war, 5 venture) is in feeds.ROTATION at the same index. Venture slots are
-# carousels. The fifteen cards are nine posters, three classic and three
-# feature, Reels alternating with feed posts. Style and format are laid out
-# together rather than alternated independently, because independent
-# alternation locks them: every Reel ends up in one design and every feed
-# post in another. Here each design appears in both formats.
+# One cycle of 21, a day's worth. The beat for each slot (7 quotes, 6 funding,
+# 4 war, 4 trending) is in feeds.ROTATION at the same index. Funding slots are
+# carousels. The True slots are Reels on Instagram, seven of them. Style and
+# format are laid out together rather than alternated independently, because
+# independent alternation locks them: every Reel ends up in one design and
+# every feed post in another. Here each design appears in both formats.
 SLOT_PATTERN = [
     ("poster", True),      # 0  trending
-    ("poster", False),     # 1  war
-    ("carousel", False),   # 2  venture   powered by 404
-    ("poster", True),      # 3  US
-    ("feature", False),    # 4  war
-    ("poster", True),      # 5  trending
-    ("carousel", False),   # 6  markets
-    ("classic", False),    # 7  war
-    ("poster", True),      # 8  US
-    ("carousel", False),   # 9  venture   powered by aethvra
-    ("poster", False),     # 10 trending
-    ("feature", True),     # 11 war
-    ("carousel", False),   # 12 markets
-    ("poster", False),     # 13 US
-    ("classic", True),     # 14 war
-    ("poster", False),     # 15 trending
-    ("carousel", False),   # 16 venture   powered by editsz
-    ("feature", True),     # 17 US
-    ("classic", False),    # 18 trending
-    ("poster", True),      # 19 war
+    ("quote", False),      # 1
+    ("carousel", False),   # 2  powered by aethvra
+    ("poster", False),     # 3  war
+    ("quote", True),       # 4
+    ("carousel", False),   # 5  powered by editsz
+    ("classic", False),    # 6  trending
+    ("quote", False),      # 7
+    ("carousel", False),   # 8  powered by aethvra
+    ("feature", True),     # 9  war
+    ("quote", True),       # 10
+    ("carousel", False),   # 11 powered by editsz
+    ("feature", False),    # 12 trending
+    ("quote", False),      # 13
+    ("carousel", False),   # 14 powered by aethvra
+    ("classic", True),     # 15 war
+    ("quote", True),       # 16
+    ("carousel", False),   # 17 powered by editsz
+    ("poster", False),     # 18 trending
+    ("quote", False),      # 19
+    ("poster", True),      # 20 war
 ]
 assert len(SLOT_PATTERN) == len(feeds.ROTATION)
 assert all((st == "carousel") == feeds.is_venture(i)
+           and (st == "quote") == feeds.is_quote(i)
            for i, (st, _) in enumerate(SLOT_PATTERN))
 
-# The "powered by" credit on venture carousels: one each for 404, Aethvra and
-# Editsz, and none on the other two.
-CAROUSEL_BRANDS = {2: "404", 9: "aethvra", 16: "editsz"}
+# The "powered by" credit on the funding carousels: three each a day.
+CAROUSEL_BRANDS = {2: "aethvra", 5: "editsz", 8: "aethvra",
+                   11: "editsz", 14: "aethvra", 17: "editsz"}
+assert set(CAROUSEL_BRANDS) == {i for i in range(len(SLOT_PATTERN))
+                                if feeds.is_venture(i)}
 
 # Instagram and Facebook get everything. X gets 13 a day: every war card,
-# every venture carousel, and two of the four US cards. No trending cards.
+# every funding carousel, and three of the seven quotes. No trending cards.
 X_SLOTS = ({i for i in range(len(SLOT_PATTERN))
             if feeds.beat_for(i) == "war and conflict" or feeds.is_venture(i)}
-           | {3, 13})
+           | {4, 10, 16})
 
 
 def next_slot(cards_by_time) -> tuple[int, str, bool]:
@@ -137,22 +140,39 @@ def build_card(slot, style, slot_reel, seen, args):
     return card, content, jpeg, mp4, as_reel
 
 
+def build_quote(slot, as_reel, history):
+    """Render and host the next quote from the bank. Generates nothing."""
+    print(f"→ slot {slot}/{len(SLOT_PATTERN)}: quote card, "
+          f"{'REEL' if as_reel else 'feed post'}")
+    content = quotes.content_for(quotes.pick(history))
+    print(f"  {content['story_id']}: {content['headline']}")
+    jpeg = quotes.render_jpeg(content)
+
+    mp4 = None
+    if as_reel:
+        print("→ rendering reel (1080x1920 MP4)")
+        mp4 = video.render_reel(jpeg)
+
+    print("→ publishing to GitHub Pages")
+    card = assets.publish_card(jpeg, content, mp4=mp4, style="quote", slot=slot,
+                               image={"source": "wikimedia", "note": ""})
+    print(f"  {card['url']}")
+    return card, content, jpeg, mp4
+
+
 def build_carousel(slot, seen, args, extra=False):
-    """Write, render and host a venture carousel.
+    """Write, render and host a funding carousel.
 
     `extra` marks an on-demand carousel: no powered-by credit (those are
-    allotted one per brand per day) and kept out of the rotation.
+    allotted three per brand per day) and kept out of the rotation.
     """
     brand = None if extra else CAROUSEL_BRANDS.get(slot)
-    print(f"→ slot {slot}/{len(SLOT_PATTERN)}: venture carousel"
+    print(f"→ slot {slot}/{len(SLOT_PATTERN)}: funding carousel"
           f"{f', powered by {brand}' if brand else ''}")
 
-    content = venture.find_story(seen, slot)
-    print(f"  {content['story_id']}: {content.get('headline_source', '')}")
-    print(f"  headline: {content['headline']}  ({content['hero_number']})")
-    if content["story_id"] in seen:
-        sys.exit(f"Model returned an already-covered story ({content['story_id']}); "
-                 "skipping this slot rather than reposting.")
+    content = venture.find_story(seen)
+    print(f"  {content['story_id']}: {content['headline_source']}")
+    print(f"  headline: {content['headline']}")
 
     print("→ generating carousel")
     slides = carousel.render(content, brand, use_batch=not args.no_batch)
@@ -177,7 +197,7 @@ def main():
     parser.add_argument("--mode", choices=("auto", "reel", "post"), default="auto",
                         help="Instagram format; 'auto' alternates by slot")
     parser.add_argument("--style",
-                        choices=("auto",) + cards.automate.STYLES + ("carousel",),
+                        choices=("auto",) + cards.automate.STYLES + ("carousel", "quote"),
                         default="auto",
                         help="card design; 'auto' alternates by slot")
     parser.add_argument("--force", action="store_true",
@@ -189,7 +209,10 @@ def main():
 
     print("→ reading manifest")
     manifest = assets.read_manifest()
-    seen = assets.recent_story_ids(manifest)
+    history = manifest.get("history", [])
+    # Quotes are not stories: left in, their ids would suppress headlines.
+    seen = [s for s in assets.recent_story_ids(manifest)
+            if not quotes.is_quote_id(s)]
     print(f"  {len(seen)} stories covered in the last 14 days")
 
     # The workflow fires hourly because GitHub drops scheduled events; the
@@ -218,8 +241,19 @@ def main():
         card, content, slides = build_carousel(slot, seen, args, extra=True)
         mp4, jpeg, as_reel = None, slides[0], False
     elif style == "carousel":
-        card, content, slides = build_carousel(slot, seen, args)
-        mp4, jpeg, as_reel = None, slides[0], False
+        try:
+            card, content, slides = build_carousel(slot, seen, args)
+            mp4, jpeg, as_reel = None, slides[0], False
+        except Exception as e:
+            # The rotation only moves on when something is posted, so a slot
+            # that cannot be filled (a holiday week with no rounds, a dead
+            # feed) would stop every post after it. A quote takes its place.
+            print(f"  no carousel ({type(e).__name__}: {e}); posting a quote")
+            style, as_reel = "quote", False
+            card, content, jpeg, mp4 = build_quote(slot, as_reel, history)
+    elif style == "quote":
+        as_reel = slot_reel if args.mode == "auto" else args.mode == "reel"
+        card, content, jpeg, mp4 = build_quote(slot, as_reel, history)
     else:
         card, content, jpeg, mp4, as_reel = build_card(
             slot, style, slot_reel, seen, args)
@@ -239,16 +273,18 @@ def main():
         print(json.dumps({"card": card, "caption": content["caption"]}, indent=2))
         return
 
-    # One sanitise for every destination: no hashtags, no links.
+    # One sanitise for every destination: no hashtags, no links. Funding
+    # carousels alone carry a short tag line, on Instagram and Facebook only.
     caption = text.sanitize(content["caption"])
+    tagged = "\n\n".join(p for p in (caption, content.get("hashtags")) if p)
     posted, failures = {}, []
 
     # Instagram and X both alternate image/video by slot; Facebook always
     # gets the square image. Meta fetches by URL, X takes raw bytes.
     if style == "carousel":
         targets = [
-            ("instagram", lambda: meta.post_instagram_carousel(urls, caption)),
-            ("facebook", lambda: meta.post_facebook_album(urls, caption)),
+            ("instagram", lambda: meta.post_instagram_carousel(urls, tagged)),
+            ("facebook", lambda: meta.post_facebook_album(urls, tagged)),
             ("x", lambda: x.post_card(caption, jpegs=slides)),
         ]
     else:

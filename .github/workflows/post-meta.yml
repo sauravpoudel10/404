@@ -17,9 +17,9 @@ on:
         options: [auto, reel, post]
         default: auto
       style:
-        description: "Card design (auto rotates 8 poster / 2 classic / 2 feature a day)"
+        description: "Card design (auto follows the 21-a-day rotation)"
         type: choice
-        options: [auto, poster, classic, feature]
+        options: [auto, poster, classic, feature, carousel, quote]
         default: auto
 
 # Needed to force-push the gh-pages branch that hosts the card images.
