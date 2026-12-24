@@ -54,7 +54,9 @@ load_dotenv(SCRIPT_DIR / ".env")
 # CONFIG - tweak these to fine-tune the look without touching the logic
 # --------------------------------------------------------------------------
 MODEL = "claude-sonnet-5"
-IMAGE_MODEL = "models/gemini-3.1-flash-lite-image"
+IMAGE_MODEL = "models/gemini-nano-banana-3"
+# Same price per image, tried only when the model above returns nothing.
+BACKUP_IMAGE_MODEL = "models/gemini-3.1-flash-lite-image"
 IMAGE_ASPECT_RATIO = "4:5"    # the canvas ratio exactly, so nothing is cropped away
 
 # 4:5 portrait. It is the tallest ratio Instagram and Facebook show uncropped
@@ -71,7 +73,7 @@ BATCH_TIMEOUT_SECONDS = 5 * 60   # then fall back to realtime, see generate_back
 
 # What happened to the last image request, for the manifest. A dark card
 # with no record of why is what made the batch stall invisible for 36 hours.
-IMAGE_STATUS = {"source": "", "note": ""}
+IMAGE_STATUS = {"source": "", "note": "", "model": ""}
 
 MARGIN_X = 72                 # left margin used by every element
 
@@ -433,23 +435,47 @@ def generate_content(topic: str) -> dict:
 # (base64_string, mime_type) tuples, with None where generation failed.
 # The batch path is the default because it is ~50% cheaper; --no-batch exists
 # for when you'd rather pay full price than wait.
-def image_gen_config(aspect: str = IMAGE_ASPECT_RATIO) -> dict:
-    return {
+def image_gen_config(aspect: str = IMAGE_ASPECT_RATIO, model: str = IMAGE_MODEL,
+                     transparent: bool = False) -> dict:
+    config = {
         "response_modalities": ["IMAGE"],
         "image_config": {"aspect_ratio": aspect},
     }
+    if model == IMAGE_MODEL:
+        # Thinking is billed on top of the image and defaults to medium.
+        config["thinking_config"] = {"thinking_level": "MINIMAL"}
+        if transparent:
+            config["image_config"]["background"] = "TRANSPARENT"
+    return config
+
+
+def _image_prompt(prompt: str, model: str, transparent: bool) -> str:
+    """Only the main model has an alpha channel. The backup gets a white
+    ground, which carousel.cut_out() removes; naming a white ground to the
+    main model as well would leave a pale fringe."""
+    if not transparent:
+        return prompt
+    if model == IMAGE_MODEL:
+        return prompt + " Isolated on a transparent background."
+    return prompt + (" On a perfectly plain, evenly lit, solid pure white "
+                     "background with no shadow, no floor line and no reflection.")
 
 
 def _gemini_client():
     from google import genai
-    return genai.Client(api_key=GEMINI_API_KEY)
+    # The SDK defaults to v1, which rejects the transparent background option.
+    return genai.Client(api_key=GEMINI_API_KEY,
+                        http_options={"api_version": "v1beta"})
 
 
 def _extract_image(response):
     """Pull the first inline image out of a Gemini response, or None."""
     if not response or not response.candidates:
         return None
-    for part in response.candidates[0].content.parts or []:
+    content = response.candidates[0].content
+    for part in (content.parts if content else None) or []:
+        if part.thought:               # a draft, not the picture
+            continue
         if part.inline_data and part.inline_data.data:
             data = part.inline_data.data
             mime = part.inline_data.mime_type or "image/png"
@@ -457,7 +483,8 @@ def _extract_image(response):
     return None
 
 
-def generate_backgrounds_batch(prompts: list[str], aspect: str = IMAGE_ASPECT_RATIO) -> list[tuple[str, str] | None]:
+def generate_backgrounds_batch(prompts: list[str], aspect: str = IMAGE_ASPECT_RATIO,
+                               transparent=()) -> list[tuple[str, str] | None]:
     """Submit every image prompt as ONE Gemini batch job, then wait for it."""
     client = _gemini_client()
 
@@ -465,10 +492,11 @@ def generate_backgrounds_batch(prompts: list[str], aspect: str = IMAGE_ASPECT_RA
         model=IMAGE_MODEL,
         src=[
             {
-                "contents": [{"role": "user", "parts": [{"text": p}]}],
-                "config": image_gen_config(aspect),
+                "contents": [{"role": "user", "parts": [
+                    {"text": _image_prompt(p, IMAGE_MODEL, i in transparent)}]}],
+                "config": image_gen_config(aspect, IMAGE_MODEL, i in transparent),
             }
-            for p in prompts
+            for i, p in enumerate(prompts)
         ],
         config={"display_name": f"404-cards-{int(time.time())}"},
     )
@@ -507,15 +535,18 @@ def generate_backgrounds_batch(prompts: list[str], aspect: str = IMAGE_ASPECT_RA
     return results
 
 
-def generate_backgrounds_sync(prompts: list[str], aspect: str = IMAGE_ASPECT_RATIO) -> list[tuple[str, str] | None]:
+def generate_backgrounds_sync(prompts: list[str], aspect: str = IMAGE_ASPECT_RATIO,
+                              transparent=(), model: str = IMAGE_MODEL) -> list[tuple[str, str] | None]:
     """Realtime generateContent, one call per prompt. Fast, full price."""
     client = _gemini_client()
     results = []
     for i, prompt in enumerate(prompts, 1):
-        print(f"  generating image {i}/{len(prompts)} ...")
+        clear = (i - 1) in transparent
+        print(f"  generating image {i}/{len(prompts)} ({model.split('/')[-1]}) ...")
         try:
             resp = client.models.generate_content(
-                model=IMAGE_MODEL, contents=prompt, config=image_gen_config(aspect)
+                model=model, contents=_image_prompt(prompt, model, clear),
+                config=image_gen_config(aspect, model, clear),
             )
             results.append(_extract_image(resp))
         except Exception as e:
@@ -525,11 +556,13 @@ def generate_backgrounds_sync(prompts: list[str], aspect: str = IMAGE_ASPECT_RAT
 
 
 def generate_backgrounds(prompts: list[str], use_batch: bool,
-                         aspect: str = IMAGE_ASPECT_RATIO):
+                         aspect: str = IMAGE_ASPECT_RATIO, transparent=()):
     """Batch first for the discount, realtime for anything batch did not
-    deliver. A card without a photograph is a worse outcome than paying full
-    price for one, so the fallback is unconditional."""
-    IMAGE_STATUS.update(source="", note="")
+    deliver, then the backup model. A card without a photograph is a worse
+    outcome than paying full price for one, so the fallback is unconditional.
+
+    `transparent` holds the indexes of prompts wanted as cut-outs."""
+    IMAGE_STATUS.update(source="", note="", model=IMAGE_MODEL.split("/")[-1])
     if not GEMINI_API_KEY:
         print("No GEMINI_API_KEY set -- using plain dark backgrounds instead.")
         IMAGE_STATUS.update(source="none", note="GEMINI_API_KEY not set")
@@ -540,7 +573,7 @@ def generate_backgrounds(prompts: list[str], use_batch: bool,
 
     if use_batch:
         try:
-            results = generate_backgrounds_batch(prompts, aspect)
+            results = generate_backgrounds_batch(prompts, aspect, transparent)
             if all(results):
                 IMAGE_STATUS.update(source="batch", note="")
                 return results
@@ -549,17 +582,25 @@ def generate_backgrounds(prompts: list[str], use_batch: bool,
             notes.append(f"batch failed: {type(e).__name__}: {str(e)[:160]}")
         print(f"  {notes[-1]} -- retrying realtime")
 
-    missing = [i for i, r in enumerate(results) if not r]
-    try:
-        retried = generate_backgrounds_sync([prompts[i] for i in missing], aspect)
-        for i, img in zip(missing, retried):
-            results[i] = img
-    except Exception as e:
-        notes.append(f"realtime failed: {type(e).__name__}: {str(e)[:160]}")
+    for model in (IMAGE_MODEL, BACKUP_IMAGE_MODEL):
+        missing = [i for i, r in enumerate(results) if not r]
+        if not missing:
+            break
+        name = model.split("/")[-1]
+        try:
+            retried = generate_backgrounds_sync(
+                [prompts[i] for i in missing], aspect,
+                {n for n, i in enumerate(missing) if i in transparent}, model)
+            for i, img in zip(missing, retried):
+                results[i] = img
+        except Exception as e:
+            notes.append(f"{name} failed: {type(e).__name__}: {str(e)[:160]}")
+        if model == BACKUP_IMAGE_MODEL and any(results[i] for i in missing):
+            notes.append(f"{len(missing)} image(s) needed the backup model")
+            IMAGE_STATUS["model"] = name
 
     if all(results):
-        IMAGE_STATUS.update(source="realtime" if missing else "batch",
-                            note="; ".join(notes))
+        IMAGE_STATUS.update(source="realtime", note="; ".join(notes))
     else:
         IMAGE_STATUS.update(source="none", note="; ".join(notes) or "no image returned")
         print(f"Image generation failed ({IMAGE_STATUS['note']}) -- "

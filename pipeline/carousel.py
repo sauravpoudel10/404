@@ -51,9 +51,7 @@ SCENE_RULES = (" Vertical 4:5 photograph, cinematic, rich saturated colour, "
                "numbers, no logos, no screens.")
 OBJECT_RULES = (" A single object, photographed as a studio product shot, "
                 "three-quarter view, whole object in frame with a clear margin "
-                "on every side, sharp edges, on a perfectly plain, evenly lit, "
-                "solid pure white background with no shadow, no floor line and "
-                "no reflection. No people, no hands, no text, no letters, no "
+                "on every side, sharp edges. No people, no hands, no text, no letters, no "
                 "logos, no screens.")
 
 
@@ -123,9 +121,20 @@ def _line_svg(line, x, y, size, family, colours) -> str:
 
 # --- images ----------------------------------------------------------------
 def _open(image) -> Image.Image | None:
+    """RGBA if the picture has see-through parts, RGB otherwise."""
     if not image:
         return None
-    return Image.open(io.BytesIO(base64.b64decode(image[0]))).convert("RGB")
+    im = Image.open(io.BytesIO(base64.b64decode(image[0]))).convert("RGBA")
+    # An opaque PNG can still carry an alpha channel, all of it 255.
+    return im if im.getchannel("A").getextrema()[0] < 16 else im.convert("RGB")
+
+
+def _opaque(im: Image.Image | None) -> Image.Image | None:
+    if im is None or im.mode == "RGB":
+        return im
+    flat = Image.new("RGB", im.size, "white")
+    flat.paste(im, mask=im.getchannel("A"))
+    return flat
 
 
 def _jpg_uri(im: Image.Image, quality: int = 90) -> str:
@@ -174,6 +183,10 @@ def cut_out(im: Image.Image | None) -> Image.Image | None:
     """
     if im is None:
         return None
+    if im.mode == "RGBA":              # the model already cut it out
+        solid = im.getchannel("A").point(lambda v: 255 if v >= 16 else 0)
+        share = solid.histogram()[255] / (im.width * im.height)
+        return im.crop(solid.getbbox()) if 0.03 < share < 0.9 else None
     small = im.copy()
     small.thumbnail((560, 700))
     w, h = small.size
@@ -591,9 +604,10 @@ def render(content: dict, brand: str | None, use_batch: bool = True,
         images = automate.generate_backgrounds(
             [content["background_prompt"] + SCENE_RULES,
              content["object_prompt"] + OBJECT_RULES],
-            use_batch=use_batch, aspect="4:5")
-    scene, thing = _open(images[0]), _open(images[1])
+            use_batch=use_batch, aspect="4:5", transparent={1})
+    scene, thing = _opaque(_open(images[0])), _open(images[1])
     cut = cut_out(thing)
+    thing = _opaque(thing)
     if cut:
         cut.thumbnail((900, 900))
     art = {

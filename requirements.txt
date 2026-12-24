@@ -1,5 +1,5 @@
 anthropic>=0.116
-google-genai>=2.16
+google-genai>=3.12
 resvg-py>=0.1
 pillow>=11
 fonttools>=4.50
