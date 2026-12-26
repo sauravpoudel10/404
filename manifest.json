@@ -1,0 +1,1657 @@
+{
+  "cards": [
+    {
+      "id": "20261224-143819-ukraine-allies-48-hour-truce-january",
+      "story_id": "ukraine-allies-48-hour-truce-january",
+      "file": "cards/20261224-143819-ukraine-allies-48-hour-truce-january.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261224-143819-ukraine-allies-48-hour-truce-january.jpg",
+      "created_at": "2026-12-24T14:38:19.131459+00:00",
+      "style": "feature",
+      "slot": 11,
+      "image": {
+        "source": "batch",
+        "note": ""
+      },
+      "caption": "Ukraine and its European allies are asking for the 48-hour truce to be extended into January, while Russia reports violations of the current pause.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "video_file": "cards/20261224-143819-ukraine-allies-48-hour-truce-january.mp4",
+      "video_url": "https://sauravpoudel10.github.io/404/cards/20261224-143819-ukraine-allies-48-hour-truce-january.mp4"
+    },
+    {
+      "id": "20261224-155501-dutch-court-bans-meta-glasses-sales",
+      "story_id": "dutch-court-bans-meta-glasses-sales",
+      "file": "cards/20261224-155501-dutch-court-bans-meta-glasses-sales.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261224-155501-dutch-court-bans-meta-glasses-sales.jpg",
+      "created_at": "2026-12-24T15:55:01.511079+00:00",
+      "style": "feature",
+      "slot": 12,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "A Dutch court has banned sales of Meta's smart glasses in the Netherlands, citing privacy concerns. The ruling applies only within the Netherlands.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20261224-170637-quote-sam-altman-5",
+      "story_id": "quote-sam-altman-5",
+      "file": "cards/20261224-170637-quote-sam-altman-5.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261224-170637-quote-sam-altman-5.jpg",
+      "created_at": "2026-12-24T17:06:37.213322+00:00",
+      "style": "quote",
+      "slot": 13,
+      "image": {
+        "source": "wikimedia",
+        "note": ""
+      },
+      "caption": "\u201cIt is much more important to work on the right thing than it is to work many hours.\u201d\n\nSam Altman, CEO of OpenAI\n\nSource: How To Be Successful, blog (2019)\nPhoto: Village Global (CC BY 2.0), cropped",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20261224-182040-cyera-funding",
+      "story_id": "cyera-funding",
+      "file": "cards/20261224-182040-cyera-funding.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261224-182040-cyera-funding.jpg",
+      "created_at": "2026-12-24T18:20:40.489943+00:00",
+      "style": "carousel",
+      "slot": 14,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "Cyera is a New York company that provides a unified AI security platform for enterprise data and AI agents. It raised $1 billion in a Series H round at a $20 billion valuation, led by Cyberstarts. The money will fund research and development, international expansion and acquisitions.\n\nFOUNDERS: Yotam Segev & Tamar Bar-Ilan & Yonatan Itai\n\nINVESTORS: Cyberstarts, Accel, Blackstone, Coatue, Goldman Sachs, Morgan Stanley Investment Management, Sequoia, Temasek\n\nROUND: Series H\nAMOUNT: $1,000,000,000\nVALUATION: $20,000,000,000\n\nHQ: New York, USA",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20261224-182040-cyera-funding-2.jpg",
+        "cards/20261224-182040-cyera-funding-3.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20261224-182040-cyera-funding.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261224-182040-cyera-funding-2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261224-182040-cyera-funding-3.jpg"
+      ]
+    },
+    {
+      "id": "20261224-192648-netanyahu-iran-strike-plans-shelved",
+      "story_id": "netanyahu-iran-strike-plans-shelved",
+      "file": "cards/20261224-192648-netanyahu-iran-strike-plans-shelved.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261224-192648-netanyahu-iran-strike-plans-shelved.jpg",
+      "created_at": "2026-12-24T19:26:48.490566+00:00",
+      "style": "classic",
+      "slot": 15,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "Reports say plans for a strike on Iran and regime change have been shelved, shifting attention toward Iraq. The story is based on a Middle East Forum headline and has not been independently confirmed here.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "video_file": "cards/20261224-192648-netanyahu-iran-strike-plans-shelved.mp4",
+      "video_url": "https://sauravpoudel10.github.io/404/cards/20261224-192648-netanyahu-iran-strike-plans-shelved.mp4"
+    },
+    {
+      "id": "20261224-202904-quote-paul-graham-6",
+      "story_id": "quote-paul-graham-6",
+      "file": "cards/20261224-202904-quote-paul-graham-6.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261224-202904-quote-paul-graham-6.jpg",
+      "created_at": "2026-12-24T20:29:04.571222+00:00",
+      "style": "quote",
+      "slot": 16,
+      "image": {
+        "source": "wikimedia",
+        "note": ""
+      },
+      "caption": "\u201cCuriosity is the best guide.\u201d\n\nPaul Graham, Co-founder of Y Combinator\n\nSource: How to Do Great Work (2023)\nPhoto: TechCrunch (CC BY 2.0), cropped",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "video_file": "cards/20261224-202904-quote-paul-graham-6.mp4",
+      "video_url": "https://sauravpoudel10.github.io/404/cards/20261224-202904-quote-paul-graham-6.mp4"
+    },
+    {
+      "id": "20261224-214035-earendil-funding",
+      "story_id": "earendil-funding",
+      "file": "cards/20261224-214035-earendil-funding.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261224-214035-earendil-funding.jpg",
+      "created_at": "2026-12-24T21:40:35.680391+00:00",
+      "style": "carousel",
+      "slot": 17,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "Earendil is an Austrian startup based in Vienna that builds Pi, open-source software enabling AI agents to carry out complex tasks. The company raised \u20ac23 million in Seed funding led by Union Square Ventures, Accel and Balderton. The round followed the launch of Pi Roam, its open source OS for building, running and sharing agentic applications.\n\nFOUNDERS: Armin Ronacher & Colin Daymond\n\nINVESTORS: Union Square Ventures, Accel, Balderton\n\nROUND: Seed\nAMOUNT: \u20ac23,000,000\n\nHQ: Vienna, Austria",
+      "extra": false,
+      "posted": {
+        "instagram": false,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20261224-214035-earendil-funding-2.jpg",
+        "cards/20261224-214035-earendil-funding-3.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20261224-214035-earendil-funding.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261224-214035-earendil-funding-2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261224-214035-earendil-funding-3.jpg"
+      ]
+    },
+    {
+      "id": "20261224-224441-brooklyn-subway-assault-death-ruled-homi",
+      "story_id": "brooklyn-subway-assault-death-ruled-homicide",
+      "file": "cards/20261224-224441-brooklyn-subway-assault-death-ruled-homi.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261224-224441-brooklyn-subway-assault-death-ruled-homi.jpg",
+      "created_at": "2026-12-24T22:44:41.589035+00:00",
+      "style": "poster",
+      "slot": 18,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "Police say a man attacked on a Brooklyn subway in late November has died, and his death is now ruled a homicide. The case is adding to concerns about train safety in New York.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20261224-235639-quote-steve-jobs-5",
+      "story_id": "quote-steve-jobs-5",
+      "file": "cards/20261224-235639-quote-steve-jobs-5.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261224-235639-quote-steve-jobs-5.jpg",
+      "created_at": "2026-12-24T23:56:39.462181+00:00",
+      "style": "quote",
+      "slot": 19,
+      "image": {
+        "source": "wikimedia",
+        "note": ""
+      },
+      "caption": "\u201cI would trade all of my technology for an afternoon with Socrates.\u201d\n\nSteve Jobs, Co-founder of Apple\n\nSource: Newsweek (29 October 2001)\nPhoto: Photo: Bernard Gotfryd - Edited from tif by Cart (public domain), cropped",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20261225-011045-gaza-strikes-kill-three-hospital-generat",
+      "story_id": "gaza-strikes-kill-three-hospital-generator",
+      "file": "cards/20261225-011045-gaza-strikes-kill-three-hospital-generat.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261225-011045-gaza-strikes-kill-three-hospital-generat.jpg",
+      "created_at": "2026-12-25T01:10:45.022199+00:00",
+      "style": "poster",
+      "slot": 20,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "Al Jazeera reports that Israeli strikes killed three people in Gaza on the same day a children's hospital's generator failed. The outlet's report is one account of a continuing conflict.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "video_file": "cards/20261225-011045-gaza-strikes-kill-three-hospital-generat.mp4",
+      "video_url": "https://sauravpoudel10.github.io/404/cards/20261225-011045-gaza-strikes-kill-three-hospital-generat.mp4"
+    },
+    {
+      "id": "20261225-021839-eagles-mckee-starts-thursday-texans",
+      "story_id": "eagles-mckee-starts-thursday-texans",
+      "file": "cards/20261225-021839-eagles-mckee-starts-thursday-texans.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261225-021839-eagles-mckee-starts-thursday-texans.jpg",
+      "created_at": "2026-12-25T02:18:39.131930+00:00",
+      "style": "poster",
+      "slot": 0,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "Tanner McKee will start Thursday against the Texans, and Jalen Carter is cleared to play for the Eagles. Fans are watching how the lineup shapes the game.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      },
+      "video_file": "cards/20261225-021839-eagles-mckee-starts-thursday-texans.mp4",
+      "video_url": "https://sauravpoudel10.github.io/404/cards/20261225-021839-eagles-mckee-starts-thursday-texans.mp4"
+    },
+    {
+      "id": "20261225-033034-quote-warren-buffett-5",
+      "story_id": "quote-warren-buffett-5",
+      "file": "cards/20261225-033034-quote-warren-buffett-5.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261225-033034-quote-warren-buffett-5.jpg",
+      "created_at": "2026-12-25T03:30:34.895183+00:00",
+      "style": "quote",
+      "slot": 1,
+      "image": {
+        "source": "wikimedia",
+        "note": ""
+      },
+      "caption": "\u201cYou only find out who is swimming naked when the tide goes out.\u201d\n\nWarren Buffett, Former Chairman and CEO of Berkshire Hathaway\n\nSource: 2001 Chairman's Letter, Berkshire Hathaway\nPhoto: USA International Trade Administration (public domain), cropped",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20261225-044547-crux-funding",
+      "story_id": "crux-funding",
+      "file": "cards/20261225-044547-crux-funding.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261225-044547-crux-funding.jpg",
+      "created_at": "2026-12-25T04:45:47.467403+00:00",
+      "style": "carousel",
+      "slot": 2,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "Crux is a capital platform for clean energy and critical infrastructure, led by cofounder and CEO Alfred Johnson. It raised a $100M Series C co-led by G2 Venture Partners and CalSTRS, bringing total equity funding to $177M. The money helps connect developers with capital providers so viable power projects can get built.\n\nFOUNDERS: Alfred Johnson\n\nINVESTORS: G2 Venture Partners, CalSTRS, Acrew Capital, Andreessen Horowitz, Ardent Venture Partners, Broadhaven Ventures, CIV, Liberty Mutual Strategic Ventures\n\nROUND: Series C\nAMOUNT: $100,000,000",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20261225-044547-crux-funding-2.jpg",
+        "cards/20261225-044547-crux-funding-3.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20261225-044547-crux-funding.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261225-044547-crux-funding-2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261225-044547-crux-funding-3.jpg"
+      ]
+    },
+    {
+      "id": "20261225-060018-ukraine-christmas-truce-holds",
+      "story_id": "ukraine-christmas-truce-holds",
+      "file": "cards/20261225-060018-ukraine-christmas-truce-holds.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261225-060018-ukraine-christmas-truce-holds.jpg",
+      "created_at": "2026-12-25T06:00:18.286091+00:00",
+      "style": "poster",
+      "slot": 3,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "A Christmas ceasefire between Ukraine and Russia is largely holding, though both sides accuse each other of violations. AP reports that a Russian barrage before the truce killed 17 in Ukraine.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20261225-071248-quote-jeff-bezos-2",
+      "story_id": "quote-jeff-bezos-2",
+      "file": "cards/20261225-071248-quote-jeff-bezos-2.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261225-071248-quote-jeff-bezos-2.jpg",
+      "created_at": "2026-12-25T07:12:48.363644+00:00",
+      "style": "quote",
+      "slot": 4,
+      "image": {
+        "source": "wikimedia",
+        "note": ""
+      },
+      "caption": "\u201cIf you're good at course correcting, being wrong may be less costly than you think, whereas being slow is going to be expensive for sure.\u201d\n\nJeff Bezos, Founder of Amazon\n\nSource: 2016 Letter to Shareholders, Amazon\nPhoto: SECWAR (public domain), cropped",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "video_file": "cards/20261225-071248-quote-jeff-bezos-2.mp4",
+      "video_url": "https://sauravpoudel10.github.io/404/cards/20261225-071248-quote-jeff-bezos-2.mp4"
+    },
+    {
+      "id": "20261225-081948-sterling-funding",
+      "story_id": "sterling-funding",
+      "file": "cards/20261225-081948-sterling-funding.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261225-081948-sterling-funding.jpg",
+      "created_at": "2026-12-25T08:19:48.175393+00:00",
+      "style": "carousel",
+      "slot": 5,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "Sterling is an AI investing platform based in San Francisco and New York. The company announced a $30 million funding round co-led by Lightspeed and Ribbit Capital, with participation from DRW and Motive Partners. The money will widen data and research coverage, add inference compute, and grow its team.\n\nFOUNDERS: Alek Safarov\n\nINVESTORS: Lightspeed, Ribbit Capital, DRW, Motive Partners\n\nAMOUNT: $30,000,000",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20261225-081948-sterling-funding-2.jpg",
+        "cards/20261225-081948-sterling-funding-3.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20261225-081948-sterling-funding.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261225-081948-sterling-funding-2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261225-081948-sterling-funding-3.jpg"
+      ]
+    },
+    {
+      "id": "20261225-092521-shakira-puerto-rico-tourism-28m",
+      "story_id": "shakira-puerto-rico-tourism-28m",
+      "file": "cards/20261225-092521-shakira-puerto-rico-tourism-28m.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261225-092521-shakira-puerto-rico-tourism-28m.jpg",
+      "created_at": "2026-12-25T09:25:21.512784+00:00",
+      "style": "classic",
+      "slot": 6,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "Shakira's concert numbers are drawing searches, and Puerto Rico's tourism agency has formalized a $28 million request to promote the island. Details come from the headlines and remain limited.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20261225-103703-quote-elon-musk-4",
+      "story_id": "quote-elon-musk-4",
+      "file": "cards/20261225-103703-quote-elon-musk-4.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261225-103703-quote-elon-musk-4.jpg",
+      "created_at": "2026-12-25T10:37:03.386856+00:00",
+      "style": "quote",
+      "slot": 7,
+      "image": {
+        "source": "wikimedia",
+        "note": ""
+      },
+      "caption": "\u201cEvery person in your company is a vector. Your progress is determined by the sum of all vectors.\u201d\n\nElon Musk, CEO of Tesla and SpaceX\n\nSource: Quoted by Dharmesh Shah, LinkedIn (2017)\nPhoto: Steve Jurvetson (CC BY 2.0), cropped",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20261225-115135-desert-ant-labs-funding",
+      "story_id": "desert-ant-labs-funding",
+      "file": "cards/20261225-115135-desert-ant-labs-funding.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261225-115135-desert-ant-labs-funding.jpg",
+      "created_at": "2026-12-25T11:51:35.232056+00:00",
+      "style": "carousel",
+      "slot": 8,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "Desert Ant Labs is a European AI lab that raised \u20ac21 million in seed funding. Plural and Relentless co-led the round. The money will support its efficient AI models and software that run on everyday devices instead of in the cloud.\n\nFOUNDERS: Paul Veugen & Laurier Rochon & Fredrik Wallin\n\nINVESTORS: Plural, Relentless\n\nROUND: Seed\nAMOUNT: \u20ac21,000,000",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20261225-115135-desert-ant-labs-funding-2.jpg",
+        "cards/20261225-115135-desert-ant-labs-funding-3.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20261225-115135-desert-ant-labs-funding.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261225-115135-desert-ant-labs-funding-2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261225-115135-desert-ant-labs-funding-3.jpg"
+      ]
+    },
+    {
+      "id": "20261225-130600-tamir-nimrodi-idf-probe-airstrike",
+      "story_id": "tamir-nimrodi-idf-probe-airstrike",
+      "file": "cards/20261225-130600-tamir-nimrodi-idf-probe-airstrike.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261225-130600-tamir-nimrodi-idf-probe-airstrike.jpg",
+      "created_at": "2026-12-25T13:06:00.562899+00:00",
+      "style": "feature",
+      "slot": 9,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "An IDF probe reports that hostage Tamir Nimrodi was likely killed in an Israeli airstrike in Gaza two days after being abducted on Oct. 7. The findings were reported by several Israeli and international outlets.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "video_file": "cards/20261225-130600-tamir-nimrodi-idf-probe-airstrike.mp4",
+      "video_url": "https://sauravpoudel10.github.io/404/cards/20261225-130600-tamir-nimrodi-idf-probe-airstrike.mp4"
+    },
+    {
+      "id": "20261225-140909-quote-albert-einstein-3",
+      "story_id": "quote-albert-einstein-3",
+      "file": "cards/20261225-140909-quote-albert-einstein-3.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261225-140909-quote-albert-einstein-3.jpg",
+      "created_at": "2026-12-25T14:09:09.230625+00:00",
+      "style": "quote",
+      "slot": 10,
+      "image": {
+        "source": "wikimedia",
+        "note": ""
+      },
+      "caption": "\u201cWisdom is not a product of schooling but of the lifelong attempt to acquire it.\u201d\n\nAlbert Einstein, Theoretical Physicist\n\nSource: Letter (24 March 1954)\nPhoto: Oren Jack Turner (public domain), cropped",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "video_file": "cards/20261225-140909-quote-albert-einstein-3.mp4",
+      "video_url": "https://sauravpoudel10.github.io/404/cards/20261225-140909-quote-albert-einstein-3.mp4"
+    },
+    {
+      "id": "20261225-151426-obin-funding",
+      "story_id": "obin-funding",
+      "file": "cards/20261225-151426-obin-funding.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261225-151426-obin-funding.jpg",
+      "created_at": "2026-12-25T15:14:26.419381+00:00",
+      "style": "carousel",
+      "slot": 11,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "Obin is an agentic AI company serving insurers, asset managers and banks. It raised a $28M Series A led by Peak XV, with New York Life Ventures and Motive Partners also participating. The round brings its total funding to $35M.\n\nFOUNDERS: Apoorv Saxena\n\nINVESTORS: Peak XV, New York Life Ventures, Motive Partners\n\nROUND: Series A\nAMOUNT: $28,000,000",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20261225-151426-obin-funding-2.jpg",
+        "cards/20261225-151426-obin-funding-3.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20261225-151426-obin-funding.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261225-151426-obin-funding-2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261225-151426-obin-funding-3.jpg"
+      ]
+    },
+    {
+      "id": "20261225-162129-netflix-thriller-660-million-minutes",
+      "story_id": "netflix-thriller-660-million-minutes",
+      "file": "cards/20261225-162129-netflix-thriller-660-million-minutes.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261225-162129-netflix-thriller-660-million-minutes.jpg",
+      "created_at": "2026-12-25T16:21:29.922222+00:00",
+      "style": "feature",
+      "slot": 12,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "A new Netflix thriller has reached 660 million minutes, making it one of the biggest shows on streaming right now. It is also outpacing Harlan Coben's shows, according to the headlines.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20261225-173322-quote-nelson-mandela-3",
+      "story_id": "quote-nelson-mandela-3",
+      "file": "cards/20261225-173322-quote-nelson-mandela-3.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261225-173322-quote-nelson-mandela-3.jpg",
+      "created_at": "2026-12-25T17:33:22.630697+00:00",
+      "style": "quote",
+      "slot": 13,
+      "image": {
+        "source": "wikimedia",
+        "note": ""
+      },
+      "caption": "\u201cA good head and a good heart are always a formidable combination.\u201d\n\nNelson Mandela, Former President of South Africa\n\nSource: Long Walk to Freedom (1995)\nPhoto: Wikimedia Commons (no known copyright restrictions), cropped",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20261225-184726-bionit-labs-funding",
+      "story_id": "bionit-labs-funding",
+      "file": "cards/20261225-184726-bionit-labs-funding.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261225-184726-bionit-labs-funding.jpg",
+      "created_at": "2026-12-25T18:47:26.149201+00:00",
+      "style": "carousel",
+      "slot": 14,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "BionIT Labs is a bionic hand developer based in Soleto, Italy. It raised \u20ac6.7 million through a convertible SAFE as part of its Series A round. The money will fund its expansion into robotics, next-generation prosthetics and international sales.\n\nFOUNDERS: Giovanni Zappatore\n\nINVESTORS: CDP Venture Capital, Simest, Sefea Impact, Fondo per la Ricerca e l'Innovazione, Fondazione Tech and Biomedical, Eureka! Venture SGR, RIF-T\n\nROUND: Series A\nAMOUNT: \u20ac6,700,000\n\nHQ: Soleto, Italy",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20261225-184726-bionit-labs-funding-2.jpg",
+        "cards/20261225-184726-bionit-labs-funding-3.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20261225-184726-bionit-labs-funding.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261225-184726-bionit-labs-funding-2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261225-184726-bionit-labs-funding-3.jpg"
+      ]
+    },
+    {
+      "id": "20261225-195253-iran-vows-us-ai-infrastructure-threat",
+      "story_id": "iran-vows-us-ai-infrastructure-threat",
+      "file": "cards/20261225-195253-iran-vows-us-ai-infrastructure-threat.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261225-195253-iran-vows-us-ai-infrastructure-threat.jpg",
+      "created_at": "2026-12-25T19:52:53.790454+00:00",
+      "style": "classic",
+      "slot": 15,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "Fox News reports Iran has vowed to destroy US AI infrastructure if the war resumes. The threat puts datacenters on the list of potential targets.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "video_file": "cards/20261225-195253-iran-vows-us-ai-infrastructure-threat.mp4",
+      "video_url": "https://sauravpoudel10.github.io/404/cards/20261225-195253-iran-vows-us-ai-infrastructure-threat.mp4"
+    },
+    {
+      "id": "20261225-205509-quote-thomas-edison-3",
+      "story_id": "quote-thomas-edison-3",
+      "file": "cards/20261225-205509-quote-thomas-edison-3.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261225-205509-quote-thomas-edison-3.jpg",
+      "created_at": "2026-12-25T20:55:09.539194+00:00",
+      "style": "quote",
+      "slot": 16,
+      "image": {
+        "source": "wikimedia",
+        "note": ""
+      },
+      "caption": "\u201cWe don't know a millionth of one percent about anything.\u201d\n\nThomas Edison, Inventor and Businessman\n\nSource: Golden Book (April 1931)\nPhoto: Louis Bachrach, Bachrach Studios, restored by Michel Vuijlsteke (public domain), cropped",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "video_file": "cards/20261225-205509-quote-thomas-edison-3.mp4",
+      "video_url": "https://sauravpoudel10.github.io/404/cards/20261225-205509-quote-thomas-edison-3.mp4"
+    },
+    {
+      "id": "20261225-220122-axis-funding",
+      "story_id": "axis-funding",
+      "file": "cards/20261225-220122-axis-funding.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261225-220122-axis-funding.jpg",
+      "created_at": "2026-12-25T22:01:22.628500+00:00",
+      "style": "carousel",
+      "slot": 17,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "Axis is an Egypt-based fintech founded in 2021 by Jacques Marco and Ahmed Ragab. It raised $34.5 million in a Series A round led by the European Bank for Reconstruction and Development (EBRD), with Al Mada Ventures and SANAD Fund for MSME also backing it. The money will fund its technology, a merchant payment launch in early 2027, and expansion to 50 branches by the end of 2027.\n\nFOUNDERS: Jacques Marco & Ahmed Ragab\n\nINVESTORS: European Bank for Reconstruction and Development (EBRD), Al Mada Ventures, SANAD Fund for MSME, Endeavor Catalyst, Raba\n\nROUND: Series A\nAMOUNT: $34,500,000\n\nHQ: Egypt",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20261225-220122-axis-funding-2.jpg",
+        "cards/20261225-220122-axis-funding-3.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20261225-220122-axis-funding.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261225-220122-axis-funding-2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261225-220122-axis-funding-3.jpg"
+      ]
+    },
+    {
+      "id": "20261225-230605-australia-v-new-zealand-third-test-mcg",
+      "story_id": "australia-v-new-zealand-third-test-mcg",
+      "file": "cards/20261225-230605-australia-v-new-zealand-third-test-mcg.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261225-230605-australia-v-new-zealand-third-test-mcg.jpg",
+      "created_at": "2026-12-25T23:06:05.063661+00:00",
+      "style": "poster",
+      "slot": 18,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "The third men's Test between Australia and New Zealand has started at the MCG, with live coverage of day one. Searches for the match are climbing as fans follow the series.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20261226-000818-quote-michael-jordan-1",
+      "story_id": "quote-michael-jordan-1",
+      "file": "cards/20261226-000818-quote-michael-jordan-1.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261226-000818-quote-michael-jordan-1.jpg",
+      "created_at": "2026-12-26T00:08:18.997481+00:00",
+      "style": "quote",
+      "slot": 19,
+      "image": {
+        "source": "wikimedia",
+        "note": ""
+      },
+      "caption": "\u201cI can accept failure. Everyone fails at something. But I can't accept not trying.\u201d\n\nMichael Jordan, Six-Time NBA Champion\n\nSource: I Can't Accept Not Trying (1994)\nPhoto: Zach Catanzareti Photo (CC BY 2.0), cropped",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20261226-012251-trump-weighs-military-action-cuba",
+      "story_id": "trump-weighs-military-action-cuba",
+      "file": "cards/20261226-012251-trump-weighs-military-action-cuba.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261226-012251-trump-weighs-military-action-cuba.jpg",
+      "created_at": "2026-12-26T01:22:51.859717+00:00",
+      "style": "poster",
+      "slot": 20,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "Cuba is holding air-raid drills and school exercises while Trump says he will decide on possible US military action within weeks. The decision is now expected in the coming weeks.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "video_file": "cards/20261226-012251-trump-weighs-military-action-cuba.mp4",
+      "video_url": "https://sauravpoudel10.github.io/404/cards/20261226-012251-trump-weighs-military-action-cuba.mp4"
+    },
+    {
+      "id": "20261226-023809-jason-myers-1000-points-57-yard-fg",
+      "story_id": "jason-myers-1000-points-57-yard-fg",
+      "file": "cards/20261226-023809-jason-myers-1000-points-57-yard-fg.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261226-023809-jason-myers-1000-points-57-yard-fg.jpg",
+      "created_at": "2026-12-26T02:38:09.328274+00:00",
+      "style": "poster",
+      "slot": 0,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "Seattle kicker Jason Myers passed 1,000 career points with a 57-yard field goal against the Rams. It was a milestone kick in a key Week 16 matchup.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      },
+      "video_file": "cards/20261226-023809-jason-myers-1000-points-57-yard-fg.mp4",
+      "video_url": "https://sauravpoudel10.github.io/404/cards/20261226-023809-jason-myers-1000-points-57-yard-fg.mp4"
+    },
+    {
+      "id": "20261226-034014-quote-tim-cook-2",
+      "story_id": "quote-tim-cook-2",
+      "file": "cards/20261226-034014-quote-tim-cook-2.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261226-034014-quote-tim-cook-2.jpg",
+      "created_at": "2026-12-26T03:40:14.561434+00:00",
+      "style": "quote",
+      "slot": 1,
+      "image": {
+        "source": "wikimedia",
+        "note": ""
+      },
+      "caption": "\u201cOur base philosophy is to never fear cannibalization.\u201d\n\nTim Cook, Executive Chairman of Apple\n\nSource: Apple earnings call (January 2013)\nPhoto: Austin Community College (CC BY 2.0), cropped",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20261226-045437-elephantech-funding",
+      "story_id": "elephantech-funding",
+      "file": "cards/20261226-045437-elephantech-funding.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261226-045437-elephantech-funding.jpg",
+      "created_at": "2026-12-26T04:54:37.238062+00:00",
+      "style": "carousel",
+      "slot": 2,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "Elephantech is a Tokyo-based developer of nanomaterials and manufacturing equipment for advanced semiconductor packaging. The company closed its Series F at JPY 11 billion, about $68 million. GLOBIS Capital Partners led the second close, and the money supports its work on AI server hardware.\n\nINVESTORS: GLOBIS Capital Partners\n\nROUND: Series F\nAMOUNT: $11,000,000,000\n\nHQ: Tokyo, Japan",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20261226-045437-elephantech-funding-2.jpg",
+        "cards/20261226-045437-elephantech-funding-3.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20261226-045437-elephantech-funding.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261226-045437-elephantech-funding-2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261226-045437-elephantech-funding-3.jpg"
+      ]
+    },
+    {
+      "id": "20261226-055930-kyiv-residential-buildings-damaged-since",
+      "story_id": "kyiv-residential-buildings-damaged-since-2022",
+      "file": "cards/20261226-055930-kyiv-residential-buildings-damaged-since.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261226-055930-kyiv-residential-buildings-damaged-since.jpg",
+      "created_at": "2026-12-26T05:59:30.829659+00:00",
+      "style": "poster",
+      "slot": 3,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "A UNITED24 Media report says Russia's full-scale war has damaged nearly 5,000 residential buildings in Kyiv since 2022. The figure is one measure of how the fighting has reached everyday city life.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20261226-070218-quote-henry-ford-1",
+      "story_id": "quote-henry-ford-1",
+      "file": "cards/20261226-070218-quote-henry-ford-1.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261226-070218-quote-henry-ford-1.jpg",
+      "created_at": "2026-12-26T07:02:18.372791+00:00",
+      "style": "quote",
+      "slot": 4,
+      "image": {
+        "source": "wikimedia",
+        "note": ""
+      },
+      "caption": "\u201cFailure is only the opportunity to more intelligently begin again.\u201d\n\nHenry Ford, Founder of Ford Motor Company\n\nSource: My Life and Work (1922)\nPhoto: Fred Hartsook (public domain), cropped",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "video_file": "cards/20261226-070218-quote-henry-ford-1.mp4",
+      "video_url": "https://sauravpoudel10.github.io/404/cards/20261226-070218-quote-henry-ford-1.mp4"
+    },
+    {
+      "id": "20261226-080737-revyl-funding",
+      "story_id": "revyl-funding",
+      "file": "cards/20261226-080737-revyl-funding.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261226-080737-revyl-funding.jpg",
+      "created_at": "2026-12-26T08:07:37.152039+00:00",
+      "style": "carousel",
+      "slot": 5,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "Revyl is a San Francisco, California company building verification infrastructure for cloud AI agents. It raised $9.5M in a seed round led by a group including Felicis, General Catalyst and Y Combinator. The money will expand its cloud verification infrastructure and speed up product development.\n\nINVESTORS: Felicis, General Catalyst, Y Combinator\n\nROUND: Seed\nAMOUNT: $9,500,000\n\nHQ: San Francisco, California",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20261226-080737-revyl-funding-2.jpg",
+        "cards/20261226-080737-revyl-funding-3.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20261226-080737-revyl-funding.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261226-080737-revyl-funding-2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261226-080737-revyl-funding-3.jpg"
+      ]
+    },
+    {
+      "id": "20261226-092153-sa-vs-eng-second-test-centurion-day-one",
+      "story_id": "sa-vs-eng-second-test-centurion-day-one",
+      "file": "cards/20261226-092153-sa-vs-eng-second-test-centurion-day-one.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261226-092153-sa-vs-eng-second-test-centurion-day-one.jpg",
+      "created_at": "2026-12-26T09:21:53.578763+00:00",
+      "style": "classic",
+      "slot": 6,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "South Africa have won the toss and opted to bat in the second Test against England at Centurion. The hosts have made three changes to their side.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20261226-103350-quote-richard-feynman-3",
+      "story_id": "quote-richard-feynman-3",
+      "file": "cards/20261226-103350-quote-richard-feynman-3.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261226-103350-quote-richard-feynman-3.jpg",
+      "created_at": "2026-12-26T10:33:50.710402+00:00",
+      "style": "quote",
+      "slot": 7,
+      "image": {
+        "source": "wikimedia",
+        "note": ""
+      },
+      "caption": "\u201cEverything is interesting if you go into it deeply enough.\u201d\n\nRichard Feynman, Nobel Prize-Winning Physicist\n\nSource: Omni interview (1979)\nPhoto: Wikimedia Commons (public domain), cropped",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20261226-113817-oasys-now-funding",
+      "story_id": "oasys-now-funding",
+      "file": "cards/20261226-113817-oasys-now-funding.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261226-113817-oasys-now-funding.jpg",
+      "created_at": "2026-12-26T11:38:17.663316+00:00",
+      "style": "carousel",
+      "slot": 8,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "OASYS NOW is a health tech company based in Delft, Netherlands. It raised \u20ac3 million in a seed round led by Royalis Investments and InnovationQuarter Capital. The money will help the team grow to meet demand from hospitals and research organisations.\n\nFOUNDERS: Nima Salami & Sara Okhuijsen\n\nINVESTORS: Royalis Investments, InnovationQuarter Capital, General Catalyst, TenNine VC, Ludo Baauw, Carmen van Vilsteren, Joanna Invests, AtVenture\n\nROUND: Seed\nAMOUNT: \u20ac3,000,000\n\nHQ: Delft, Netherlands",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20261226-113817-oasys-now-funding-2.jpg",
+        "cards/20261226-113817-oasys-now-funding-3.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20261226-113817-oasys-now-funding.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261226-113817-oasys-now-funding-2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261226-113817-oasys-now-funding-3.jpg"
+      ]
+    },
+    {
+      "id": "20261226-124232-gaza-four-killed-israeli-attacks-anadolu",
+      "story_id": "gaza-four-killed-israeli-attacks-anadolu",
+      "file": "cards/20261226-124232-gaza-four-killed-israeli-attacks-anadolu.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261226-124232-gaza-four-killed-israeli-attacks-anadolu.jpg",
+      "created_at": "2026-12-26T12:42:32.521278+00:00",
+      "style": "feature",
+      "slot": 9,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "Anadolu Ajans\u0131 reports four Palestinians killed in Israeli attacks across Gaza, a figure other outlets also report. The strikes add to a continuing toll in the territory.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "video_file": "cards/20261226-124232-gaza-four-killed-israeli-attacks-anadolu.mp4",
+      "video_url": "https://sauravpoudel10.github.io/404/cards/20261226-124232-gaza-four-killed-israeli-attacks-anadolu.mp4"
+    },
+    {
+      "id": "20261226-134551-quote-larry-ellison-1",
+      "story_id": "quote-larry-ellison-1",
+      "file": "cards/20261226-134551-quote-larry-ellison-1.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261226-134551-quote-larry-ellison-1.jpg",
+      "created_at": "2026-12-26T13:45:51.761415+00:00",
+      "style": "quote",
+      "slot": 10,
+      "image": {
+        "source": "wikimedia",
+        "note": ""
+      },
+      "caption": "\u201cWhen people start saying you're crazy, you just might be on to the most important innovation of your life.\u201d\n\nLarry Ellison, Co-founder of Oracle\n\nSource: University of Southern California commencement (2016)\nPhoto: Oracle PR Hartmann Studios (CC BY 2.0), cropped",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "video_file": "cards/20261226-134551-quote-larry-ellison-1.mp4",
+      "video_url": "https://sauravpoudel10.github.io/404/cards/20261226-134551-quote-larry-ellison-1.mp4"
+    }
+  ],
+  "history": [
+    {
+      "story_id": "alabama-cincinnati-gasparilla-bowl-roster",
+      "seen_at": "2026-12-18T20:03:54.374465+00:00"
+    },
+    {
+      "story_id": "ukraine-kerch-bridge-strike-ceasefire",
+      "seen_at": "2026-12-18T21:20:20.858615+00:00"
+    },
+    {
+      "story_id": "databricks-4b-round-236b-valuation",
+      "seen_at": "2026-12-18T22:34:42.821961+00:00"
+    },
+    {
+      "story_id": "us-life-expectancy-record-79",
+      "seen_at": "2026-12-18T23:49:37.284911+00:00"
+    },
+    {
+      "story_id": "us-arms-sale-israel-7b-bypasses-congress",
+      "seen_at": "2026-12-19T01:08:47.298672+00:00"
+    },
+    {
+      "story_id": "49ers-chargers-record-rout",
+      "seen_at": "2026-12-19T02:23:31.649098+00:00"
+    },
+    {
+      "story_id": "anthropic-stock-2-trillion-record",
+      "seen_at": "2026-12-19T03:38:46.957686+00:00"
+    },
+    {
+      "story_id": "israel-syria-un-post-strike-peacekeepers",
+      "seen_at": "2026-12-19T04:53:56.994222+00:00"
+    },
+    {
+      "story_id": "luigi-mangione-sentenced-35-years",
+      "seen_at": "2026-12-19T06:11:00.354596+00:00"
+    },
+    {
+      "story_id": "crux-100m-series-c",
+      "seen_at": "2026-12-19T07:24:47.864092+00:00"
+    },
+    {
+      "story_id": "ind-vs-sl-3rd-odi-ahmedabad",
+      "seen_at": "2026-12-19T08:38:27.777545+00:00"
+    },
+    {
+      "story_id": "romania-black-sea-ship-drone-strikes",
+      "seen_at": "2026-12-19T09:52:46.496132+00:00"
+    },
+    {
+      "story_id": "nvidia-12-percent-lutnick-rally",
+      "seen_at": "2026-12-19T11:08:51.351173+00:00"
+    },
+    {
+      "story_id": "us-net-migration-negative-17-states-shrinking",
+      "seen_at": "2026-12-19T12:22:28.164399+00:00"
+    },
+    {
+      "story_id": "iran-hormuz-tanker-attacks-200-ships",
+      "seen_at": "2026-12-19T13:37:04.535810+00:00"
+    },
+    {
+      "story_id": "pslf-forgiveness-credit-may-be-lost",
+      "seen_at": "2026-12-19T14:53:11.074703+00:00"
+    },
+    {
+      "story_id": "lionsbot-84m-cleaning-robot-raise",
+      "seen_at": "2026-12-19T16:07:45.327523+00:00"
+    },
+    {
+      "story_id": "trump-kim-jong-un-meeting-troops-south-korea",
+      "seen_at": "2026-12-19T17:23:51.045335+00:00"
+    },
+    {
+      "story_id": "avengers-doomsday-180m-opening-day-record",
+      "seen_at": "2026-12-19T18:38:31.844437+00:00"
+    },
+    {
+      "story_id": "us-caribbean-boat-strike-fourth-in-17-days",
+      "seen_at": "2026-12-19T19:53:52.688475+00:00"
+    },
+    {
+      "story_id": "texas-tech-castellanos-cfp-court-ruling",
+      "seen_at": "2026-12-19T21:06:46.019327+00:00"
+    },
+    {
+      "story_id": "russia-hidden-draft-100k-monthly-losses-2027",
+      "seen_at": "2026-12-19T22:21:05.252196+00:00"
+    },
+    {
+      "story_id": "artly-8-8m-coffee-robot-raise",
+      "seen_at": "2026-12-19T23:31:44.461612+00:00"
+    },
+    {
+      "story_id": "somali-refugees-deportation-4000",
+      "seen_at": "2026-12-20T00:46:36.548482+00:00"
+    },
+    {
+      "story_id": "us-pacific-boat-strike-three-survivors-rescued",
+      "seen_at": "2026-12-20T01:57:05.799587+00:00"
+    },
+    {
+      "story_id": "ciara-russell-wilson-19-acre-home",
+      "seen_at": "2026-12-20T03:14:30.322314+00:00"
+    },
+    {
+      "story_id": "newcleo-nuclear-stock-61-percent-day",
+      "seen_at": "2026-12-20T04:29:28.738141+00:00"
+    },
+    {
+      "story_id": "israel-west-bank-large-scale-operation",
+      "seen_at": "2026-12-20T05:45:09.829365+00:00"
+    },
+    {
+      "story_id": "ohio-supreme-court-upholds-youth-gender-care-ban",
+      "seen_at": "2026-12-20T06:59:24.982403+00:00"
+    },
+    {
+      "story_id": "kello-3-71m-peak-xv-raise",
+      "seen_at": "2026-12-20T08:15:04.300093+00:00"
+    },
+    {
+      "story_id": "iowa-tennessee-cfp-25-24",
+      "seen_at": "2026-12-20T09:31:30.319183+00:00"
+    },
+    {
+      "story_id": "ukraine-st-petersburg-oil-terminal-1000-drones",
+      "seen_at": "2026-12-20T10:46:05.903089+00:00"
+    },
+    {
+      "story_id": "sk-hynix-us-ipo-falls-10-percent",
+      "seen_at": "2026-12-20T12:01:54.164747+00:00"
+    },
+    {
+      "story_id": "stone-countertop-lung-disease-41-dead",
+      "seen_at": "2026-12-20T13:17:37.474142+00:00"
+    },
+    {
+      "story_id": "houthi-jeddah-gas-company-drone-strike",
+      "seen_at": "2026-12-20T14:32:43.760892+00:00"
+    },
+    {
+      "story_id": "al-nassr-al-kholood-saudi-super-cup",
+      "seen_at": "2026-12-20T15:50:16.989453+00:00"
+    },
+    {
+      "story_id": "skillmatics-rs600-crore-raise",
+      "seen_at": "2026-12-20T17:04:28.311147+00:00"
+    },
+    {
+      "story_id": "senate-confirms-100-trump-nominees-2026",
+      "seen_at": "2026-12-20T18:19:33.954938+00:00"
+    },
+    {
+      "story_id": "titans-colts-cam-ward-17th-td-14-0",
+      "seen_at": "2026-12-20T19:30:39.663948+00:00"
+    },
+    {
+      "story_id": "mali-military-strike-10-civilians",
+      "seen_at": "2026-12-20T20:44:50.998193+00:00"
+    },
+    {
+      "story_id": "nfl-week-15-jaguars-panthers-clinch-3-eliminated",
+      "seen_at": "2026-12-20T22:00:11.443982+00:00"
+    },
+    {
+      "story_id": "ukraine-eu-9-85-billion-aid-zelensky",
+      "seen_at": "2026-12-20T23:16:03.636961+00:00"
+    },
+    {
+      "story_id": "savitar-45m-rmb-capitalworks-raise",
+      "seen_at": "2026-12-21T00:30:28.343729+00:00"
+    },
+    {
+      "story_id": "us-annual-defense-bill-fails-first-time",
+      "seen_at": "2026-12-21T01:45:23.159903+00:00"
+    },
+    {
+      "story_id": "ukraine-ballistic-missile-moscow-claim",
+      "seen_at": "2026-12-21T02:57:06.310890+00:00"
+    },
+    {
+      "story_id": "beyonce-948-collector-box-vinyl-fans",
+      "seen_at": "2026-12-21T04:12:21.867123+00:00"
+    },
+    {
+      "story_id": "tesla-stock-jumps-13-percent-week",
+      "seen_at": "2026-12-21T05:26:37.185074+00:00"
+    },
+    {
+      "story_id": "crimea-kerch-bridge-rail-strikes",
+      "seen_at": "2026-12-21T06:42:30.421305+00:00"
+    },
+    {
+      "story_id": "oklahoma-sues-doj-epstein-files-law",
+      "seen_at": "2026-12-21T07:57:53.011478+00:00"
+    },
+    {
+      "story_id": "desert-ant-labs-23m-seed-on-device-ai",
+      "seen_at": "2026-12-21T09:16:17.874342+00:00"
+    },
+    {
+      "story_id": "vance-turning-point-hecklers-booed",
+      "seen_at": "2026-12-21T10:31:09.874532+00:00"
+    },
+    {
+      "story_id": "israel-hamas-disarm-ultimatum-90-days",
+      "seen_at": "2026-12-21T11:45:42.542919+00:00"
+    },
+    {
+      "story_id": "dell-stock-up-181-percent-10x-forward-earnings",
+      "seen_at": "2026-12-21T13:01:17.715360+00:00"
+    },
+    {
+      "story_id": "sea-tac-snow-ice-500-flight-cancellations",
+      "seen_at": "2026-12-21T14:16:00.576287+00:00"
+    },
+    {
+      "story_id": "russia-zaporizhzhia-strikes-fivefold-ukraine-military",
+      "seen_at": "2026-12-21T15:30:40.684296+00:00"
+    },
+    {
+      "story_id": "trump-accounts-1000-gift-kids",
+      "seen_at": "2026-12-21T16:44:38.874371+00:00"
+    },
+    {
+      "story_id": "catharos-68m-direct-air-capture-raise",
+      "seen_at": "2026-12-21T17:58:15.647477+00:00"
+    },
+    {
+      "story_id": "trump-taxpayer-billions-private-companies",
+      "seen_at": "2026-12-21T19:15:56.699920+00:00"
+    },
+    {
+      "story_id": "spacex-starship-fuel-leak-halts-countdown",
+      "seen_at": "2026-12-21T20:30:57.235382+00:00"
+    },
+    {
+      "story_id": "iraq-car-attack-four-killed-us-forces",
+      "seen_at": "2026-12-21T21:44:36.999338+00:00"
+    },
+    {
+      "story_id": "richard-portnow-death-sopranos-79",
+      "seen_at": "2026-12-21T22:59:31.952744+00:00"
+    },
+    {
+      "story_id": "gaza-strikes-kill-seven-health-officials",
+      "seen_at": "2026-12-22T00:16:47.807891+00:00"
+    },
+    {
+      "story_id": "sterling-30m-ai-investing-raise",
+      "seen_at": "2026-12-22T01:36:58.404262+00:00"
+    },
+    {
+      "story_id": "us-house-chips-export-control-bill-to-trump",
+      "seen_at": "2026-12-22T02:51:57.849345+00:00"
+    },
+    {
+      "story_id": "russia-oil-output-23-year-low-drones",
+      "seen_at": "2026-12-22T04:06:41.868204+00:00"
+    },
+    {
+      "story_id": "pacers-132-124-clippers-dec-20",
+      "seen_at": "2026-12-22T05:21:42.338650+00:00"
+    },
+    {
+      "story_id": "viking-therapeutics-stock-plunges-21-percent",
+      "seen_at": "2026-12-22T06:38:34.290454+00:00"
+    },
+    {
+      "story_id": "us-cuba-military-threats-escalate",
+      "seen_at": "2026-12-22T07:52:09.250917+00:00"
+    },
+    {
+      "story_id": "us-winter-storm-power-outages-christmas",
+      "seen_at": "2026-12-22T09:06:20.478756+00:00"
+    },
+    {
+      "story_id": "pickle-73m-ai-assistant-raise",
+      "seen_at": "2026-12-22T10:21:41.032860+00:00"
+    },
+    {
+      "story_id": "six-flags-x2-coaster-regulators-14-4-percent-drop",
+      "seen_at": "2026-12-22T11:36:41.380029+00:00"
+    },
+    {
+      "story_id": "kyiv-claims-100-sq-km-donbas-reclaimed",
+      "seen_at": "2026-12-22T12:50:15.620584+00:00"
+    },
+    {
+      "story_id": "amgen-stock-up-45-percent-passes-average-target",
+      "seen_at": "2026-12-22T14:06:04.644680+00:00"
+    },
+    {
+      "story_id": "buffalo-market-shooter-hate-crime-conviction",
+      "seen_at": "2026-12-22T15:20:15.595811+00:00"
+    },
+    {
+      "story_id": "iran-blames-us-iraq-drone-strike-three-iranians",
+      "seen_at": "2026-12-22T16:28:58.818904+00:00"
+    },
+    {
+      "story_id": "nolan-wells-autopsy-petition",
+      "seen_at": "2026-12-22T17:41:21.601644+00:00"
+    },
+    {
+      "story_id": "elixrbio-15m-seed-gray-hair",
+      "seen_at": "2026-12-22T18:53:25.530274+00:00"
+    },
+    {
+      "story_id": "california-mountain-snow-100-cars-trapped",
+      "seen_at": "2026-12-22T20:06:01.949473+00:00"
+    },
+    {
+      "story_id": "joe-buck-aikman-hall-of-fame-jab",
+      "seen_at": "2026-12-22T21:16:25.427661+00:00"
+    },
+    {
+      "story_id": "ukraine-russia-no-sign-holiday-ceasefires",
+      "seen_at": "2026-12-22T22:29:02.798862+00:00"
+    },
+    {
+      "story_id": "turkey-van-5-4-magnitude-quake",
+      "seen_at": "2026-12-22T23:42:16.942421+00:00"
+    },
+    {
+      "story_id": "iran-refers-uae-un-security-council-strikes-claim",
+      "seen_at": "2026-12-23T00:55:54.054014+00:00"
+    },
+    {
+      "story_id": "metafin-16m-clean-energy-raise",
+      "seen_at": "2026-12-23T02:06:25.417412+00:00"
+    },
+    {
+      "story_id": "sheng-thao-convicted-bribery-oakland",
+      "seen_at": "2026-12-23T03:18:58.539052+00:00"
+    },
+    {
+      "story_id": "eisenkot-trump-first-talks-iran-gaza",
+      "seen_at": "2026-12-23T04:31:28.063909+00:00"
+    },
+    {
+      "story_id": "will-smith-apple-tv-sci-fi-redemption",
+      "seen_at": "2026-12-23T05:43:59.368048+00:00"
+    },
+    {
+      "story_id": "alphabet-stock-up-10-5-percent-gemini-helium",
+      "seen_at": "2026-12-23T06:57:36.614479+00:00"
+    },
+    {
+      "story_id": "taliban-pakistan-air-strike-12-killed",
+      "seen_at": "2026-12-23T08:09:52.060152+00:00"
+    },
+    {
+      "story_id": "judge-blocks-title-x-grant-conditions",
+      "seen_at": "2026-12-23T09:18:27.941407+00:00"
+    },
+    {
+      "story_id": "aetherquist-14m-seed-ai-chips",
+      "seen_at": "2026-12-23T10:31:01.962863+00:00"
+    },
+    {
+      "story_id": "clint-eastwood-dies-96",
+      "seen_at": "2026-12-23T11:43:12.841896+00:00"
+    },
+    {
+      "story_id": "thailand-seeks-russia-help-tracing-39-thais",
+      "seen_at": "2026-12-23T12:55:10.078997+00:00"
+    },
+    {
+      "story_id": "taiwan-semiconductor-down-25-percent-3-months",
+      "seen_at": "2026-12-23T14:08:38.939219+00:00"
+    },
+    {
+      "story_id": "us-bans-chinese-cars-15-years",
+      "seen_at": "2026-12-23T15:22:08.808784+00:00"
+    },
+    {
+      "story_id": "iran-attacks-ships-off-iraq-baghdad-objects",
+      "seen_at": "2026-12-23T16:38:47.533078+00:00"
+    },
+    {
+      "story_id": "steelers-fire-mike-mccarthy-phil-remark",
+      "seen_at": "2026-12-23T17:51:52.620362+00:00"
+    },
+    {
+      "story_id": "bounce-27m-sofina-eicher-raise",
+      "seen_at": "2026-12-23T19:04:03.595416+00:00"
+    },
+    {
+      "story_id": "flock-cameras-mapped-130000",
+      "seen_at": "2026-12-23T20:16:51.509406+00:00"
+    },
+    {
+      "story_id": "eagles-saquon-barkley-injured-reserve",
+      "seen_at": "2026-12-23T21:32:03.385837+00:00"
+    },
+    {
+      "story_id": "trump-no-immediate-iran-military-plan",
+      "seen_at": "2026-12-23T22:44:01.278958+00:00"
+    },
+    {
+      "story_id": "76ers-lebron-james-ruled-out-rockets",
+      "seen_at": "2026-12-23T23:56:28.250647+00:00"
+    },
+    {
+      "story_id": "imf-ukraine-debt-1-6-billion-funding",
+      "seen_at": "2026-12-24T01:09:29.034013+00:00"
+    },
+    {
+      "story_id": "palo-alto-terra-550m-acquisition",
+      "seen_at": "2026-12-24T02:24:21.029623+00:00"
+    },
+    {
+      "story_id": "trump-sidelines-36000-truckers-english-proficiency",
+      "seen_at": "2026-12-24T03:37:23.109743+00:00"
+    },
+    {
+      "story_id": "gaza-international-force-february",
+      "seen_at": "2026-12-24T04:50:15.243004+00:00"
+    },
+    {
+      "story_id": "mavericks-beat-warriors-128-118-dec-22",
+      "seen_at": "2026-12-24T06:02:07.757563+00:00"
+    },
+    {
+      "story_id": "dell-stock-186-percent-ytd-rally",
+      "seen_at": "2026-12-24T08:27:01.528520+00:00"
+    },
+    {
+      "story_id": "russia-strikes-icrc-kyiv-office-before-ceasefire",
+      "seen_at": "2026-12-24T09:39:19.951890+00:00"
+    },
+    {
+      "story_id": "texas-warehouse-collapse-3-workers-killed",
+      "seen_at": "2026-12-24T10:51:22.547406+00:00"
+    },
+    {
+      "story_id": "good-protein-c128m-alt-protein-round",
+      "seen_at": "2026-12-24T12:07:27.173191+00:00"
+    },
+    {
+      "story_id": "gonzalez-fined-mahomes-hit",
+      "seen_at": "2026-12-24T13:23:03.254019+00:00"
+    },
+    {
+      "story_id": "ukraine-allies-48-hour-truce-january",
+      "seen_at": "2026-12-24T14:38:19.131459+00:00"
+    },
+    {
+      "story_id": "dutch-court-bans-meta-glasses-sales",
+      "seen_at": "2026-12-24T15:55:01.511079+00:00"
+    },
+    {
+      "story_id": "quote-sam-altman-5",
+      "seen_at": "2026-12-24T17:06:37.213322+00:00"
+    },
+    {
+      "story_id": "cyera-funding",
+      "seen_at": "2026-12-24T18:20:40.489943+00:00"
+    },
+    {
+      "story_id": "netanyahu-iran-strike-plans-shelved",
+      "seen_at": "2026-12-24T19:26:48.490566+00:00"
+    },
+    {
+      "story_id": "quote-paul-graham-6",
+      "seen_at": "2026-12-24T20:29:04.571222+00:00"
+    },
+    {
+      "story_id": "earendil-funding",
+      "seen_at": "2026-12-24T21:40:35.680391+00:00"
+    },
+    {
+      "story_id": "brooklyn-subway-assault-death-ruled-homicide",
+      "seen_at": "2026-12-24T22:44:41.589035+00:00"
+    },
+    {
+      "story_id": "quote-steve-jobs-5",
+      "seen_at": "2026-12-24T23:56:39.462181+00:00"
+    },
+    {
+      "story_id": "gaza-strikes-kill-three-hospital-generator",
+      "seen_at": "2026-12-25T01:10:45.022199+00:00"
+    },
+    {
+      "story_id": "eagles-mckee-starts-thursday-texans",
+      "seen_at": "2026-12-25T02:18:39.131930+00:00"
+    },
+    {
+      "story_id": "quote-warren-buffett-5",
+      "seen_at": "2026-12-25T03:30:34.895183+00:00"
+    },
+    {
+      "story_id": "crux-funding",
+      "seen_at": "2026-12-25T04:45:47.467403+00:00"
+    },
+    {
+      "story_id": "ukraine-christmas-truce-holds",
+      "seen_at": "2026-12-25T06:00:18.286091+00:00"
+    },
+    {
+      "story_id": "quote-jeff-bezos-2",
+      "seen_at": "2026-12-25T07:12:48.363644+00:00"
+    },
+    {
+      "story_id": "sterling-funding",
+      "seen_at": "2026-12-25T08:19:48.175393+00:00"
+    },
+    {
+      "story_id": "shakira-puerto-rico-tourism-28m",
+      "seen_at": "2026-12-25T09:25:21.512784+00:00"
+    },
+    {
+      "story_id": "quote-elon-musk-4",
+      "seen_at": "2026-12-25T10:37:03.386856+00:00"
+    },
+    {
+      "story_id": "desert-ant-labs-funding",
+      "seen_at": "2026-12-25T11:51:35.232056+00:00"
+    },
+    {
+      "story_id": "tamir-nimrodi-idf-probe-airstrike",
+      "seen_at": "2026-12-25T13:06:00.562899+00:00"
+    },
+    {
+      "story_id": "quote-albert-einstein-3",
+      "seen_at": "2026-12-25T14:09:09.230625+00:00"
+    },
+    {
+      "story_id": "obin-funding",
+      "seen_at": "2026-12-25T15:14:26.419381+00:00"
+    },
+    {
+      "story_id": "netflix-thriller-660-million-minutes",
+      "seen_at": "2026-12-25T16:21:29.922222+00:00"
+    },
+    {
+      "story_id": "quote-nelson-mandela-3",
+      "seen_at": "2026-12-25T17:33:22.630697+00:00"
+    },
+    {
+      "story_id": "bionit-labs-funding",
+      "seen_at": "2026-12-25T18:47:26.149201+00:00"
+    },
+    {
+      "story_id": "iran-vows-us-ai-infrastructure-threat",
+      "seen_at": "2026-12-25T19:52:53.790454+00:00"
+    },
+    {
+      "story_id": "quote-thomas-edison-3",
+      "seen_at": "2026-12-25T20:55:09.539194+00:00"
+    },
+    {
+      "story_id": "axis-funding",
+      "seen_at": "2026-12-25T22:01:22.628500+00:00"
+    },
+    {
+      "story_id": "australia-v-new-zealand-third-test-mcg",
+      "seen_at": "2026-12-25T23:06:05.063661+00:00"
+    },
+    {
+      "story_id": "quote-michael-jordan-1",
+      "seen_at": "2026-12-26T00:08:18.997481+00:00"
+    },
+    {
+      "story_id": "trump-weighs-military-action-cuba",
+      "seen_at": "2026-12-26T01:22:51.859717+00:00"
+    },
+    {
+      "story_id": "jason-myers-1000-points-57-yard-fg",
+      "seen_at": "2026-12-26T02:38:09.328274+00:00"
+    },
+    {
+      "story_id": "quote-tim-cook-2",
+      "seen_at": "2026-12-26T03:40:14.561434+00:00"
+    },
+    {
+      "story_id": "elephantech-funding",
+      "seen_at": "2026-12-26T04:54:37.238062+00:00"
+    },
+    {
+      "story_id": "kyiv-residential-buildings-damaged-since-2022",
+      "seen_at": "2026-12-26T05:59:30.829659+00:00"
+    },
+    {
+      "story_id": "quote-henry-ford-1",
+      "seen_at": "2026-12-26T07:02:18.372791+00:00"
+    },
+    {
+      "story_id": "revyl-funding",
+      "seen_at": "2026-12-26T08:07:37.152039+00:00"
+    },
+    {
+      "story_id": "sa-vs-eng-second-test-centurion-day-one",
+      "seen_at": "2026-12-26T09:21:53.578763+00:00"
+    },
+    {
+      "story_id": "quote-richard-feynman-3",
+      "seen_at": "2026-12-26T10:33:50.710402+00:00"
+    },
+    {
+      "story_id": "oasys-now-funding",
+      "seen_at": "2026-12-26T11:38:17.663316+00:00"
+    },
+    {
+      "story_id": "gaza-four-killed-israeli-attacks-anadolu",
+      "seen_at": "2026-12-26T12:42:32.521278+00:00"
+    },
+    {
+      "story_id": "quote-larry-ellison-1",
+      "seen_at": "2026-12-26T13:45:51.761415+00:00"
+    }
+  ],
+  "updated_at": "2026-12-26T13:47:27.887363+00:00"
+}
