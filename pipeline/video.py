@@ -12,6 +12,7 @@ this behaves identically on Windows and on the Actions runner.
 """
 
 import io
+import json
 import random
 import subprocess
 import tempfile
@@ -28,24 +29,21 @@ FPS = 30
 BLUR_RADIUS = 45
 BACKDROP_DIM = 0.55   # darken the backdrop so the card stays dominant
 
-# Drop royalty-free tracks in audio/ and a random one is used per Reel.
-# With the folder empty the Reel gets a silent track instead -- Instagram has
-# historically rejected videos with no audio stream at all, so there is
-# always an audio stream, it just may be silence.
+# The music is a small library of excerpts, each filed under a mood in
+# audio/library.json. Every quote in the bank names the mood it wants, so a
+# line about courage gets something epic and a joke gets something light.
+# The excerpts were cut to start on a strong beat and levelled beforehand
+# (tools/make_music.py), so nothing here has to guess at a good moment.
 #
 # Use only music you are licensed for. Instagram's own catalogue is NOT
 # reachable through the publishing API, and a commercial track baked into
-# the file gets the Reel auto-muted or pulled by Content ID. Meta Sound
-# Collection is free and licensed for business accounts.
+# the file gets the Reel auto-muted or pulled by Content ID. These are all
+# CC BY 4.0, which requires the credit that `credit()` returns.
 AUDIO_DIR = config.ROOT / "audio"
-AUDIO_EXTS = (".mp3", ".m4a", ".aac", ".wav", ".ogg", ".flac")
-# Tracks are levelled per file rather than by a fixed gain. The library
-# spans -8 to -16 LUFS; one multiplier would either flatten the loud ones
-# into the limiter or leave the quiet ones inaudible.
-MUSIC_TARGET_LUFS = -9.0    # platforms normalise to about -14 anyway
-MUSIC_CEILING = 0.89        # ~-1dBFS: leaves room for inter-sample peaks after AAC
-MAX_BOOST_DB = 12.0         # don't dredge up noise from a very quiet file
-FADE = 0.6
+LIBRARY = AUDIO_DIR / "library.json"
+DEFAULT_MOOD = "driving"
+FADE_IN = 0.03       # the excerpt opens on a hit; only take the click off it
+FADE_OUT = 1.1
 
 
 def build_frame(card_jpeg: bytes) -> Image.Image:
@@ -67,43 +65,42 @@ def build_frame(card_jpeg: bytes) -> Image.Image:
     return backdrop
 
 
-def pick_track() -> Path | None:
-    """A random licensed track, or None to fall back to silence."""
-    if not AUDIO_DIR.is_dir():
+def pick_track(mood: str | None = None, history: list[dict] = ()) -> dict | None:
+    """The track for this mood that has been quiet the longest.
+
+    `history` is the manifest's list; a Reel's entry carries the `track` it
+    used. None means there is no library, and the Reel gets silence.
+    """
+    try:
+        tracks = json.loads(LIBRARY.read_text(encoding="utf-8"))["tracks"]
+    except (OSError, ValueError, KeyError):
         return None
-    tracks = sorted(p for p in AUDIO_DIR.iterdir()
-                    if p.is_file() and p.suffix.lower() in AUDIO_EXTS)
-    return random.choice(tracks) if tracks else None
+    tracks = [t for t in tracks if (AUDIO_DIR / t["file"]).is_file()]
+    fits = ([t for t in tracks if t["mood"] == (mood or DEFAULT_MOOD)]
+            or [t for t in tracks if t["mood"] == DEFAULT_MOOD] or tracks)
+    if not fits:
+        return None
+    used: dict[str, str] = {}
+    for h in history:
+        if h.get("track"):
+            used[h["track"]] = max(used.get(h["track"], ""), h["seen_at"])
+    random.shuffle(fits)
+    return min(fits, key=lambda t: used.get(t["file"], ""))
 
 
-def _probe(track: Path) -> tuple[float, float]:
-    """Return (integrated LUFS, duration seconds) for a track."""
-    proc = subprocess.run(
-        [imageio_ffmpeg.get_ffmpeg_exe(), "-i", str(track),
-         "-af", "ebur128=framelog=verbose", "-f", "null", "-"],
-        capture_output=True, text=True,
-    )
-    lufs, duration = -14.0, 0.0
-    for line in proc.stderr.splitlines():
-        line = line.strip()
-        if line.startswith("I:") and "LUFS" in line:
-            try:
-                lufs = float(line.split()[1])
-            except (IndexError, ValueError):
-                pass
-        elif "Duration:" in line:
-            try:
-                h, m, sec = line.split("Duration:")[1].split(",")[0].strip().split(":")
-                duration = int(h) * 3600 + int(m) * 60 + float(sec)
-            except (IndexError, ValueError):
-                pass
-    return lufs, duration
+def credit(track: dict, site: bool = True) -> str:
+    """The attribution line the licence asks for.
+
+    `site` adds where the track is from. Leave it off on X, which reads a
+    bare domain as a link and bills the post thirteen times over.
+    """
+    where = " (incompetech.com)" if site else ""
+    return f"Music: \u201c{track['title']}\u201d by {track['artist']}{where}, {track['license']}, excerpt"
 
 
-def render_reel(card_jpeg: bytes) -> bytes:
+def render_reel(card_jpeg: bytes, track: dict | None = None) -> bytes:
     """Return an H.264 MP4 of the card, ready for Instagram Reels."""
     frame = build_frame(card_jpeg)
-    track = pick_track()
 
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
@@ -114,29 +111,15 @@ def render_reel(card_jpeg: bytes) -> bytes:
                "-loop", "1", "-framerate", str(FPS), "-i", str(still)]
 
         if track is not None:
-            lufs, duration = _probe(track)
-            gain_db = max(-12.0, min(MAX_BOOST_DB, MUSIC_TARGET_LUFS - lufs))
-
-            # Most of these run minutes long, so always starting at 0:00 would
-            # mean every Reel used the same intro. Start somewhere random and
-            # the same song gives a different 7 seconds each time.
-            offset = 0.0
-            if duration > DURATION + 12:
-                offset = random.uniform(4.0, duration - DURATION - 4.0)
-
-            print(f"  music: {track.name} @ {lufs:.1f} LUFS "
-                  f"{gain_db:+.1f}dB from {offset:.0f}s")
-
-            cmd += ["-ss", f"{offset:.2f}",
-                    "-stream_loop", "-1", "-i", str(track),
-                    "-af", (f"volume={gain_db:.2f}dB,"
-                            f"alimiter=limit={MUSIC_CEILING}:level=disabled,"
-                            f"afade=t=in:st=0:d={FADE},"
-                            f"afade=t=out:st={DURATION - FADE}:d={FADE}"),
-                    # loudnorm resamples to 96kHz and the bundled beds are
-                    # mono; pin both to what the platforms expect.
-                    "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2"]
+            print(f"  music: {track['title']} ({track['mood']})")
+            cmd += ["-i", str(AUDIO_DIR / track["file"]),
+                    "-af", (f"afade=t=in:st=0:d={FADE_IN},"
+                            f"afade=t=out:st={DURATION - FADE_OUT}:d={FADE_OUT},"
+                            "apad"),
+                    "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2"]
         else:
+            # Instagram has historically rejected videos with no audio stream
+            # at all, so there is always one; it just may be silence.
             cmd += ["-f", "lavfi",
                     "-i", "anullsrc=channel_layout=stereo:sample_rate=48000",
                     "-c:a", "aac", "-b:a", "64k", "-ar", "48000", "-ac", "2"]

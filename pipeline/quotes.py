@@ -13,7 +13,8 @@ So a quote card costs nothing to make: no text call, no image call.
 
 To add quotes, append to bank.json. `text` must be verbatim, `highlight` is
 the phrase inside it that gets set in green, and `source` is where it is
-from. Ids must stay unique, because the id is what stops a repeat.
+from. `mood` picks the music when the quote goes out as a Reel; it is one of
+the moods in audio/library.json. Ids must stay unique, because the id is what stops a repeat.
 """
 
 import base64
@@ -65,7 +66,7 @@ def pick(history: list[dict], bank: dict | None = None) -> dict:
     """The next quote: unused, from whoever has been quiet the longest.
 
     `history` is the manifest's list of {story_id, seen_at}, which remembers
-    14 days. If everything in the bank has run inside that window, the quote
+    quotes for 120 days. If everything in the bank has run inside that window, the quote
     that ran longest ago goes again rather than the slot being lost.
     """
     bank = bank or load_bank()
@@ -113,6 +114,7 @@ def content_for(quote: dict, bank: dict | None = None) -> dict:
         "quote": quote,
         "person": person,
         "photo": photo["file"],
+        "mood": quote.get("mood"),
     }
 
 

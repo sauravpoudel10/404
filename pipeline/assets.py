@@ -31,6 +31,9 @@ from . import config
 MANIFEST = "manifest.json"
 CARDS_DIR = "cards"
 HISTORY_DAYS = 14
+# Quotes come from a fixed bank that takes a month to get through, so they are
+# remembered for longer or the early ones would come round again mid-bank.
+QUOTE_HISTORY_DAYS = 120
 
 # The gh-pages branch REPLACES whatever Pages served before, so the site's
 # existing static files have to be carried onto it on every rebuild. Losing
@@ -128,11 +131,12 @@ def _prune(repo: Path, manifest: dict) -> dict:
 
     # story_ids outlive their images: the dedupe window should be longer than
     # the hosting window, or the pipeline starts repeating stories after 48h.
-    hist_cutoff = now - timedelta(days=HISTORY_DAYS)
-    manifest["history"] = [
-        h for h in manifest["history"]
-        if datetime.fromisoformat(h["seen_at"]) >= hist_cutoff
-    ]
+    def remembered(h: dict) -> bool:
+        days = (QUOTE_HISTORY_DAYS if h["story_id"].startswith("quote-")
+                else HISTORY_DAYS)
+        return datetime.fromisoformat(h["seen_at"]) >= now - timedelta(days=days)
+
+    manifest["history"] = [h for h in manifest["history"] if remembered(h)]
     return manifest
 
 
@@ -166,7 +170,7 @@ def publish_card(jpeg: bytes, content: dict, mp4: bytes | None = None,
                  style: str = "", slot: int | None = None,
                  image: dict | None = None,
                  slides: list[bytes] | None = None,
-                 extra: bool = False) -> dict:
+                 extra: bool = False, track: str | None = None) -> dict:
     """Upload one card (and optionally its Reel), expire stale ones.
 
     For a carousel, `jpeg` is the cover and `slides` the slides after it;
@@ -212,9 +216,10 @@ def publish_card(jpeg: bytes, content: dict, mp4: bytes | None = None,
             card["slides"] = [card["url"]] + [
                 f"{config.PUBLIC_BASE_URL}/{r}" for r in card["slide_files"]]
         manifest["cards"].append(card)
-        manifest["history"].append(
-            {"story_id": content["story_id"], "seen_at": stamp.isoformat()}
-        )
+        entry = {"story_id": content["story_id"], "seen_at": stamp.isoformat()}
+        if track:
+            entry["track"] = track
+        manifest["history"].append(entry)
         manifest["updated_at"] = stamp.isoformat()
 
         _copy_static(repo)

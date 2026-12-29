@@ -1,0 +1,484 @@
+{
+ "tracks": [
+  {
+   "file": "epic-take-a-chance.m4a",
+   "title": "Take a Chance",
+   "artist": "Kevin MacLeod",
+   "mood": "epic",
+   "license": "CC BY 4.0",
+   "start": 4.41
+  },
+  {
+   "file": "epic-heroic-age.m4a",
+   "title": "Heroic Age",
+   "artist": "Kevin MacLeod",
+   "mood": "epic",
+   "license": "CC BY 4.0",
+   "start": 71.84
+  },
+  {
+   "file": "epic-our-story-begins.m4a",
+   "title": "Our Story Begins",
+   "artist": "Kevin MacLeod",
+   "mood": "epic",
+   "license": "CC BY 4.0",
+   "start": 11.29
+  },
+  {
+   "file": "epic-five-armies.m4a",
+   "title": "Five Armies",
+   "artist": "Kevin MacLeod",
+   "mood": "epic",
+   "license": "CC BY 4.0",
+   "start": 113.15
+  },
+  {
+   "file": "epic-clenched-teeth.m4a",
+   "title": "Clenched Teeth",
+   "artist": "Kevin MacLeod",
+   "mood": "epic",
+   "license": "CC BY 4.0",
+   "start": 53.11
+  },
+  {
+   "file": "epic-hero-down.m4a",
+   "title": "Hero Down",
+   "artist": "Kevin MacLeod",
+   "mood": "epic",
+   "license": "CC BY 4.0",
+   "start": 3.25
+  },
+  {
+   "file": "epic-for-the-fallen.m4a",
+   "title": "For the Fallen",
+   "artist": "Kevin MacLeod",
+   "mood": "epic",
+   "license": "CC BY 4.0",
+   "start": 73.59
+  },
+  {
+   "file": "epic-americana.m4a",
+   "title": "Americana",
+   "artist": "Kevin MacLeod",
+   "mood": "epic",
+   "license": "CC BY 4.0",
+   "start": 117.12
+  },
+  {
+   "file": "epic-crusade.m4a",
+   "title": "Crusade",
+   "artist": "Kevin MacLeod",
+   "mood": "epic",
+   "license": "CC BY 4.0",
+   "start": 138.62
+  },
+  {
+   "file": "epic-fanfare-for-space.m4a",
+   "title": "Fanfare for Space",
+   "artist": "Kevin MacLeod",
+   "mood": "epic",
+   "license": "CC BY 4.0",
+   "start": 39.89
+  },
+  {
+   "file": "epic-constancy-part-two.m4a",
+   "title": "Constancy Part Two",
+   "artist": "Kevin MacLeod",
+   "mood": "epic",
+   "license": "CC BY 4.0",
+   "start": 47.76
+  },
+  {
+   "file": "epic-magistar.m4a",
+   "title": "Magistar",
+   "artist": "Kevin MacLeod",
+   "mood": "epic",
+   "license": "CC BY 4.0",
+   "start": 73.45
+  },
+  {
+   "file": "uplifting-inspired.m4a",
+   "title": "Inspired",
+   "artist": "Kevin MacLeod",
+   "mood": "uplifting",
+   "license": "CC BY 4.0",
+   "start": 207.98
+  },
+  {
+   "file": "uplifting-reunited.m4a",
+   "title": "Reunited",
+   "artist": "Kevin MacLeod",
+   "mood": "uplifting",
+   "license": "CC BY 4.0",
+   "start": 37.22
+  },
+  {
+   "file": "uplifting-fretless.m4a",
+   "title": "Fretless",
+   "artist": "Kevin MacLeod",
+   "mood": "uplifting",
+   "license": "CC BY 4.0",
+   "start": 230.37
+  },
+  {
+   "file": "uplifting-nonstop.m4a",
+   "title": "Nonstop",
+   "artist": "Kevin MacLeod",
+   "mood": "uplifting",
+   "license": "CC BY 4.0",
+   "start": 119.98
+  },
+  {
+   "file": "uplifting-adding-the-sun.m4a",
+   "title": "Adding the Sun",
+   "artist": "Kevin MacLeod",
+   "mood": "uplifting",
+   "license": "CC BY 4.0",
+   "start": 85.27
+  },
+  {
+   "file": "uplifting-nowhere-land.m4a",
+   "title": "Nowhere Land",
+   "artist": "Kevin MacLeod",
+   "mood": "uplifting",
+   "license": "CC BY 4.0",
+   "start": 116.45
+  },
+  {
+   "file": "uplifting-angel-share.m4a",
+   "title": "Angel Share",
+   "artist": "Kevin MacLeod",
+   "mood": "uplifting",
+   "license": "CC BY 4.0",
+   "start": 101.64
+  },
+  {
+   "file": "uplifting-life-of-riley.m4a",
+   "title": "Life of Riley",
+   "artist": "Kevin MacLeod",
+   "mood": "uplifting",
+   "license": "CC BY 4.0",
+   "start": 205.71
+  },
+  {
+   "file": "uplifting-odyssey.m4a",
+   "title": "Odyssey",
+   "artist": "Kevin MacLeod",
+   "mood": "uplifting",
+   "license": "CC BY 4.0",
+   "start": 224.96
+  },
+  {
+   "file": "uplifting-neon-laser-horizon.m4a",
+   "title": "Neon Laser Horizon",
+   "artist": "Kevin MacLeod",
+   "mood": "uplifting",
+   "license": "CC BY 4.0",
+   "start": 74.21
+  },
+  {
+   "file": "driving-brain-dance.m4a",
+   "title": "Brain Dance",
+   "artist": "Kevin MacLeod",
+   "mood": "driving",
+   "license": "CC BY 4.0",
+   "start": 8.17
+  },
+  {
+   "file": "driving-voltaic.m4a",
+   "title": "Voltaic",
+   "artist": "Kevin MacLeod",
+   "mood": "driving",
+   "license": "CC BY 4.0",
+   "start": 15.95
+  },
+  {
+   "file": "driving-pyro-flow.m4a",
+   "title": "Pyro Flow",
+   "artist": "Kevin MacLeod",
+   "mood": "driving",
+   "license": "CC BY 4.0",
+   "start": 114.24
+  },
+  {
+   "file": "driving-beauty-flow.m4a",
+   "title": "Beauty Flow",
+   "artist": "Kevin MacLeod",
+   "mood": "driving",
+   "license": "CC BY 4.0",
+   "start": 123.86
+  },
+  {
+   "file": "driving-delightful-d.m4a",
+   "title": "Delightful D",
+   "artist": "Kevin MacLeod",
+   "mood": "driving",
+   "license": "CC BY 4.0",
+   "start": 152.16
+  },
+  {
+   "file": "driving-thinking-out-loud.m4a",
+   "title": "Thinking Out Loud",
+   "artist": "Kevin MacLeod",
+   "mood": "driving",
+   "license": "CC BY 4.0",
+   "start": 113.43
+  },
+  {
+   "file": "driving-deep-haze.m4a",
+   "title": "Deep Haze",
+   "artist": "Kevin MacLeod",
+   "mood": "driving",
+   "license": "CC BY 4.0",
+   "start": 47.97
+  },
+  {
+   "file": "driving-realizer.m4a",
+   "title": "Realizer",
+   "artist": "Kevin MacLeod",
+   "mood": "driving",
+   "license": "CC BY 4.0",
+   "start": 60.81
+  },
+  {
+   "file": "driving-neo-western.m4a",
+   "title": "Neo Western",
+   "artist": "Kevin MacLeod",
+   "mood": "driving",
+   "license": "CC BY 4.0",
+   "start": 56.4
+  },
+  {
+   "file": "calm-dream-culture.m4a",
+   "title": "Dream Culture",
+   "artist": "Kevin MacLeod",
+   "mood": "calm",
+   "license": "CC BY 4.0",
+   "start": 46.26
+  },
+  {
+   "file": "calm-gymnopedie-no-1.m4a",
+   "title": "Gymnopedie No. 1",
+   "artist": "Kevin MacLeod",
+   "mood": "calm",
+   "license": "CC BY 4.0",
+   "start": 169.07
+  },
+  {
+   "file": "calm-study-and-relax.m4a",
+   "title": "Study And Relax",
+   "artist": "Kevin MacLeod",
+   "mood": "calm",
+   "license": "CC BY 4.0",
+   "start": 158.71
+  },
+  {
+   "file": "calm-late-night-radio.m4a",
+   "title": "Late Night Radio",
+   "artist": "Kevin MacLeod",
+   "mood": "calm",
+   "license": "CC BY 4.0",
+   "start": 222.68
+  },
+  {
+   "file": "calm-perspectives.m4a",
+   "title": "Perspectives",
+   "artist": "Kevin MacLeod",
+   "mood": "calm",
+   "license": "CC BY 4.0",
+   "start": 367.97
+  },
+  {
+   "file": "calm-limit-70.m4a",
+   "title": "Limit 70",
+   "artist": "Kevin MacLeod",
+   "mood": "calm",
+   "license": "CC BY 4.0",
+   "start": 64.83
+  },
+  {
+   "file": "calm-crinoline-dreams.m4a",
+   "title": "Crinoline Dreams",
+   "artist": "Kevin MacLeod",
+   "mood": "calm",
+   "license": "CC BY 4.0",
+   "start": 68.18
+  },
+  {
+   "file": "reflective-bittersweet.m4a",
+   "title": "Bittersweet",
+   "artist": "Kevin MacLeod",
+   "mood": "reflective",
+   "license": "CC BY 4.0",
+   "start": 63.72
+  },
+  {
+   "file": "reflective-danse-morialta.m4a",
+   "title": "Danse Morialta",
+   "artist": "Kevin MacLeod",
+   "mood": "reflective",
+   "license": "CC BY 4.0",
+   "start": 158.29
+  },
+  {
+   "file": "reflective-rains-will-fall.m4a",
+   "title": "Rains Will Fall",
+   "artist": "Kevin MacLeod",
+   "mood": "reflective",
+   "license": "CC BY 4.0",
+   "start": 21.13
+  },
+  {
+   "file": "reflective-immersed.m4a",
+   "title": "Immersed",
+   "artist": "Kevin MacLeod",
+   "mood": "reflective",
+   "license": "CC BY 4.0",
+   "start": 139.21
+  },
+  {
+   "file": "reflective-promises-to-keep.m4a",
+   "title": "Promises to Keep",
+   "artist": "Kevin MacLeod",
+   "mood": "reflective",
+   "license": "CC BY 4.0",
+   "start": 46.88
+  },
+  {
+   "file": "reflective-dreams-become-real.m4a",
+   "title": "Dreams Become Real",
+   "artist": "Kevin MacLeod",
+   "mood": "reflective",
+   "license": "CC BY 4.0",
+   "start": 115.61
+  },
+  {
+   "file": "reflective-disquiet.m4a",
+   "title": "Disquiet",
+   "artist": "Kevin MacLeod",
+   "mood": "reflective",
+   "license": "CC BY 4.0",
+   "start": 84.08
+  },
+  {
+   "file": "reflective-on-the-shore.m4a",
+   "title": "On the Shore",
+   "artist": "Kevin MacLeod",
+   "mood": "reflective",
+   "license": "CC BY 4.0",
+   "start": 12.24
+  },
+  {
+   "file": "wonder-floating-cities.m4a",
+   "title": "Floating Cities",
+   "artist": "Kevin MacLeod",
+   "mood": "wonder",
+   "license": "CC BY 4.0",
+   "start": 144.48
+  },
+  {
+   "file": "wonder-aquarium.m4a",
+   "title": "Aquarium",
+   "artist": "Kevin MacLeod",
+   "mood": "wonder",
+   "license": "CC BY 4.0",
+   "start": 117.12
+  },
+  {
+   "file": "wonder-universal.m4a",
+   "title": "Universal",
+   "artist": "Kevin MacLeod",
+   "mood": "wonder",
+   "license": "CC BY 4.0",
+   "start": 115.85
+  },
+  {
+   "file": "wonder-enchanted-journey.m4a",
+   "title": "Enchanted Journey",
+   "artist": "Kevin MacLeod",
+   "mood": "wonder",
+   "license": "CC BY 4.0",
+   "start": 81.32
+  },
+  {
+   "file": "wonder-ether-vox.m4a",
+   "title": "Ether Vox",
+   "artist": "Kevin MacLeod",
+   "mood": "wonder",
+   "license": "CC BY 4.0",
+   "start": 117.73
+  },
+  {
+   "file": "wonder-soaring.m4a",
+   "title": "Soaring",
+   "artist": "Kevin MacLeod",
+   "mood": "wonder",
+   "license": "CC BY 4.0",
+   "start": 64.44
+  },
+  {
+   "file": "wonder-ascending-the-vale.m4a",
+   "title": "Ascending the Vale",
+   "artist": "Kevin MacLeod",
+   "mood": "wonder",
+   "license": "CC BY 4.0",
+   "start": 35.97
+  },
+  {
+   "file": "playful-wagon-wheel.m4a",
+   "title": "Wagon Wheel",
+   "artist": "Kevin MacLeod",
+   "mood": "playful",
+   "license": "CC BY 4.0",
+   "start": 124.81
+  },
+  {
+   "file": "playful-hyperfun.m4a",
+   "title": "Hyperfun",
+   "artist": "Kevin MacLeod",
+   "mood": "playful",
+   "license": "CC BY 4.0",
+   "start": 19.18
+  },
+  {
+   "file": "playful-quirky-dog.m4a",
+   "title": "Quirky Dog",
+   "artist": "Kevin MacLeod",
+   "mood": "playful",
+   "license": "CC BY 4.0",
+   "start": 113.29
+  },
+  {
+   "file": "playful-vivacity.m4a",
+   "title": "Vivacity",
+   "artist": "Kevin MacLeod",
+   "mood": "playful",
+   "license": "CC BY 4.0",
+   "start": 182.07
+  },
+  {
+   "file": "playful-funky-chunk.m4a",
+   "title": "Funky Chunk",
+   "artist": "Kevin MacLeod",
+   "mood": "playful",
+   "license": "CC BY 4.0",
+   "start": 164.31
+  },
+  {
+   "file": "playful-two-finger-johnny.m4a",
+   "title": "Two Finger Johnny",
+   "artist": "Kevin MacLeod",
+   "mood": "playful",
+   "license": "CC BY 4.0",
+   "start": 119.19
+  },
+  {
+   "file": "playful-sneaky-snitch.m4a",
+   "title": "Sneaky Snitch",
+   "artist": "Kevin MacLeod",
+   "mood": "playful",
+   "license": "CC BY 4.0",
+   "start": 49.97
+  }
+ ]
+}

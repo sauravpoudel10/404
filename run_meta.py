@@ -105,7 +105,7 @@ def next_slot(cards_by_time) -> tuple[int, str, bool]:
     return (index,) + SLOT_PATTERN[index]
 
 
-def build_card(slot, style, slot_reel, seen, args):
+def build_card(slot, style, slot_reel, seen, args, history=()):
     """Write, render and host a single card. Returns what main() posts."""
     as_reel = slot_reel if args.mode == "auto" else args.mode == "reel"
     print(f"→ slot {slot}/{len(SLOT_PATTERN)}: {style} card, "
@@ -129,12 +129,15 @@ def build_card(slot, style, slot_reel, seen, args):
     mp4 = None
     if as_reel:
         print("→ rendering reel (1080x1920 MP4)")
-        mp4 = video.render_reel(jpeg)
+        track = video.pick_track(content.get("mood"), history)
+        mp4 = video.render_reel(jpeg, track)
+        content["track"] = track
         print(f"  {len(mp4) / 1024:.0f} KB MP4")
 
     print("→ publishing to GitHub Pages")
     card = assets.publish_card(jpeg, content, mp4=mp4, style=style, slot=slot,
-                               image=image_status)
+                               image=image_status,
+                               track=(content.get("track") or {}).get("file"))
     print(f"  {card['url']}")
     if mp4:
         print(f"  {card['video_url']}")
@@ -152,11 +155,14 @@ def build_quote(slot, as_reel, history):
     mp4 = None
     if as_reel:
         print("→ rendering reel (1080x1920 MP4)")
-        mp4 = video.render_reel(jpeg)
+        track = video.pick_track(content["mood"], history)
+        mp4 = video.render_reel(jpeg, track)
+        content["track"] = track
 
     print("→ publishing to GitHub Pages")
     card = assets.publish_card(jpeg, content, mp4=mp4, style="quote", slot=slot,
-                               image={"source": "wikimedia", "note": ""})
+                               image={"source": "wikimedia", "note": ""},
+                               track=(content.get("track") or {}).get("file"))
     print(f"  {card['url']}")
     return card, content, jpeg, mp4
 
@@ -278,7 +284,7 @@ def main():
         card, content, jpeg, mp4 = build_quote(slot, as_reel, history)
     else:
         card, content, jpeg, mp4, as_reel = build_card(
-            slot, style, slot_reel, seen, args)
+            slot, style, slot_reel, seen, args, history)
 
     # Instagram fetches these URLs itself, so they have to be genuinely
     # reachable before we hand them over -- the push returning is not the
@@ -299,6 +305,13 @@ def main():
     # science carousels alone carry a short tag line, on Instagram and Facebook only.
     caption = text.sanitize(content["caption"])
     tagged = "\n\n".join(p for p in (caption, content.get("hashtags")) if p)
+    # A Reel's music is CC BY, so the Reel's own caption has to credit it.
+    # Facebook gets the still, which has no music.
+    track = content.get("track") if mp4 else None
+    reel_caption = x_reel_caption = caption
+    if track:
+        reel_caption += "\n\n" + video.credit(track)
+        x_reel_caption += "\n\n" + video.credit(track, site=False)
     posted, failures = {}, []
 
     # Instagram and X both alternate image/video by slot; Facebook always
@@ -314,11 +327,11 @@ def main():
     else:
         targets = [
             ("instagram",
-             (lambda: meta.post_instagram_reel(card["video_url"], caption)) if as_reel
+             (lambda: meta.post_instagram_reel(card["video_url"], reel_caption)) if as_reel
              else (lambda: meta.post_instagram(card["url"], caption))),
             ("facebook", lambda: meta.post_facebook(card["url"], caption)),
             ("x",
-             (lambda: x.post_card(caption, mp4=mp4)) if as_reel
+             (lambda: x.post_card(x_reel_caption, mp4=mp4)) if as_reel
              else (lambda: x.post_card(caption, jpeg=jpeg))),
         ]
 

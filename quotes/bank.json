@@ -587,6 +587,240 @@
      "lic": "CC BY 2.0"
     }
    ]
+  },
+  "winston-churchill": {
+   "name": "Winston Churchill",
+   "title": "Prime Minister of the United Kingdom",
+   "photos": [
+    {
+     "file": "winston-churchill-1.jpg",
+     "credit": "United Nations Information Office, New York (public domain)",
+     "commons": "Sir Winston S Churchill.jpg",
+     "lic": "Public domain"
+    }
+   ]
+  },
+  "abraham-lincoln": {
+   "name": "Abraham Lincoln",
+   "title": "16th President of the United States",
+   "photos": [
+    {
+     "file": "abraham-lincoln-1.jpg",
+     "credit": "Alexander Gardner (public domain)",
+     "commons": "Abraham Lincoln O-77 matte collodion print.jpg",
+     "lic": "Public domain"
+    },
+    {
+     "file": "abraham-lincoln-2.jpg",
+     "credit": "Mathew Benjamin Brady (public domain)",
+     "commons": "Abraham Lincoln 1860.jpg",
+     "lic": "Public domain"
+    }
+   ]
+  },
+  "mahatma-gandhi": {
+   "name": "Mahatma Gandhi",
+   "title": "Leader of India's Independence Movement",
+   "photos": [
+    {
+     "file": "mahatma-gandhi-1.jpg",
+     "credit": "Elliott & Fry (public domain)",
+     "commons": "Mahatma-Gandhi, studio, 1931.jpg",
+     "lic": "Public domain"
+    }
+   ]
+  },
+  "frederick-douglass": {
+   "name": "Frederick Douglass",
+   "title": "Abolitionist and Author",
+   "photos": [
+    {
+     "file": "frederick-douglass-1.jpg",
+     "credit": "George Kendall Warren (public domain)",
+     "commons": "Frederick Douglass (circa 1879) (cropped).jpg",
+     "lic": "Public domain"
+    },
+    {
+     "file": "frederick-douglass-2.jpg",
+     "credit": "Samuel J. Miller (CC0)",
+     "commons": "1996.433 - Frederick Douglass.jpg",
+     "lic": "CC0"
+    }
+   ]
+  },
+  "helen-keller": {
+   "name": "Helen Keller",
+   "title": "Author and Activist",
+   "photos": [
+    {
+     "file": "helen-keller-1.jpg",
+     "credit": "Wikimedia Commons (public domain)",
+     "commons": "Helen Keller (circa 1904).jpg",
+     "lic": "Public domain"
+    },
+    {
+     "file": "helen-keller-2.jpg",
+     "credit": "Los Angeles Times, restored by Rhododendrites (public domain)",
+     "commons": "Helen Keller circa 1920 - restored.jpg",
+     "lic": "Public domain"
+    }
+   ]
+  },
+  "amelia-earhart": {
+   "name": "Amelia Earhart",
+   "title": "Aviation Pioneer",
+   "photos": [
+    {
+     "file": "amelia-earhart-1.jpg",
+     "credit": "Wide World Photos (public domain)",
+     "commons": "Amelia Earhart, 1928.jpg",
+     "lic": "Public domain"
+    }
+   ]
+  },
+  "john-f-kennedy": {
+   "name": "John F. Kennedy",
+   "title": "35th President of the United States",
+   "photos": [
+    {
+     "file": "john-f-kennedy-1.jpg",
+     "credit": "Cecil W. Stoughton (public domain)",
+     "commons": "John F. Kennedy, White House color photo portrait.jpg",
+     "lic": "Public domain"
+    }
+   ]
+  },
+  "stephen-hawking": {
+   "name": "Stephen Hawking",
+   "title": "Theoretical Physicist",
+   "photos": [
+    {
+     "file": "stephen-hawking-1.jpg",
+     "credit": "NASA, colorized (public domain)",
+     "commons": "Stephen Hawking.StarChild colorized.jpg",
+     "lic": "Public domain"
+    }
+   ]
+  },
+  "carl-sagan": {
+   "name": "Carl Sagan",
+   "title": "Astronomer and Author",
+   "photos": [
+    {
+     "file": "carl-sagan-1.jpg",
+     "credit": "NASA/JPL-Caltech (public domain)",
+     "commons": "P-13734B Carl Sagan.jpg",
+     "lic": "Public domain"
+    }
+   ]
+  },
+  "neil-armstrong": {
+   "name": "Neil Armstrong",
+   "title": "First Person to Walk on the Moon",
+   "photos": [
+    {
+     "file": "neil-armstrong-1.jpg",
+     "credit": "NASA (public domain)",
+     "commons": "Neil Armstrong pose.jpg",
+     "lic": "Public domain"
+    },
+    {
+     "file": "neil-armstrong-2.jpg",
+     "credit": "NASA / Buzz Aldrin (public domain)",
+     "commons": "Neil Armstrong.jpg",
+     "lic": "Public domain"
+    }
+   ]
+  },
+  "mark-twain": {
+   "name": "Mark Twain",
+   "title": "Author and Humorist",
+   "photos": [
+    {
+     "file": "mark-twain-1.jpg",
+     "credit": "Napoleon Sarony (public domain)",
+     "commons": "Mark Twain Sarony.jpg",
+     "lic": "Public domain"
+    },
+    {
+     "file": "mark-twain-2.jpg",
+     "credit": "A. F. Bradley (public domain)",
+     "commons": "Mark Twain 1907.jpg",
+     "lic": "Public domain"
+    }
+   ]
+  },
+  "booker-t-washington": {
+   "name": "Booker T. Washington",
+   "title": "Educator and Author",
+   "photos": [
+    {
+     "file": "booker-t-washington-1.jpg",
+     "credit": "Harris & Ewing (public domain)",
+     "commons": "Booker T Washington retouched flattened-crop.jpg",
+     "lic": "Public domain"
+    },
+    {
+     "file": "booker-t-washington-2.jpg",
+     "credit": "Frances Benjamin Johnston (public domain)",
+     "commons": "Booker T. Washington by Francis Benjamin Johnston, c. 1895.jpg",
+     "lic": "Public domain"
+    }
+   ]
+  },
+  "ralph-waldo-emerson": {
+   "name": "Ralph Waldo Emerson",
+   "title": "Essayist and Philosopher",
+   "photos": [
+    {
+     "file": "ralph-waldo-emerson-1.jpg",
+     "credit": "Josiah Johnson Hawes (public domain)",
+     "commons": "Ralph Waldo Emerson by Josiah Johnson Hawes 1857.jpg",
+     "lic": "Public domain"
+    }
+   ]
+  },
+  "charles-darwin": {
+   "name": "Charles Darwin",
+   "title": "Naturalist",
+   "photos": [
+    {
+     "file": "charles-darwin-1.jpg",
+     "credit": "Herbert Rose Barraud (public domain)",
+     "commons": "Charles Darwin photograph by Herbert Rose Barraud, 1881 2.jpg",
+     "lic": "Public domain"
+    },
+    {
+     "file": "charles-darwin-2.jpg",
+     "credit": "Henry Maull and John Fox (public domain)",
+     "commons": "Charles Darwin seated crop.jpg",
+     "lic": "Public domain"
+    }
+   ]
+  },
+  "dwight-d-eisenhower": {
+   "name": "Dwight D. Eisenhower",
+   "title": "34th President of the United States",
+   "photos": [
+    {
+     "file": "dwight-d-eisenhower-1.jpg",
+     "credit": "White House (public domain)",
+     "commons": "Dwight D. Eisenhower, official photo portrait, May 29, 1959.jpg",
+     "lic": "Public domain"
+    }
+   ]
+  },
+  "franklin-d-roosevelt": {
+   "name": "Franklin D. Roosevelt",
+   "title": "32nd President of the United States",
+   "photos": [
+    {
+     "file": "franklin-d-roosevelt-1.jpg",
+     "credit": "Elias Goldensky (public domain)",
+     "commons": "FDR in 1933.jpg",
+     "lic": "Public domain"
+    }
+   ]
   }
  },
  "quotes": [
@@ -596,7 +830,8 @@
    "text": "Extreme people get extreme results.",
    "highlight": "extreme results",
    "source": "How To Be Successful, blog (2019)",
-   "photo": 0
+   "photo": 0,
+   "mood": "driving"
   },
   {
    "id": "sam-altman-2",
@@ -604,7 +839,8 @@
    "text": "Focus is a force multiplier on work.",
    "highlight": "force multiplier",
    "source": "How To Be Successful, blog (2019)",
-   "photo": 1
+   "photo": 1,
+   "mood": "driving"
   },
   {
    "id": "sam-altman-3",
@@ -612,7 +848,8 @@
    "text": "Most people overestimate risk and underestimate reward.",
    "highlight": "underestimate reward",
    "source": "How To Be Successful, blog (2019)",
-   "photo": 2
+   "photo": 2,
+   "mood": "uplifting"
   },
   {
    "id": "sam-altman-4",
@@ -620,7 +857,8 @@
    "text": "You get truly rich by owning things that increase rapidly in value.",
    "highlight": "owning things",
    "source": "How To Be Successful, blog (2019)",
-   "photo": 0
+   "photo": 0,
+   "mood": "driving"
   },
   {
    "id": "sam-altman-5",
@@ -628,7 +866,8 @@
    "text": "It is much more important to work on the right thing than it is to work many hours.",
    "highlight": "the right thing",
    "source": "How To Be Successful, blog (2019)",
-   "photo": 1
+   "photo": 1,
+   "mood": "driving"
   },
   {
    "id": "sam-altman-6",
@@ -636,7 +875,8 @@
    "text": "Things in life are rarely as risky as they seem.",
    "highlight": "rarely as risky",
    "source": "The Days Are Long But The Decades Are Short, blog (2015)",
-   "photo": 2
+   "photo": 2,
+   "mood": "uplifting"
   },
   {
    "id": "sam-altman-7",
@@ -644,7 +884,8 @@
    "text": "Growth and momentum are the keys to great execution.",
    "highlight": "Growth and momentum",
    "source": "Startup Playbook (2015)",
-   "photo": 0
+   "photo": 0,
+   "mood": "driving"
   },
   {
    "id": "sam-altman-8",
@@ -652,7 +893,8 @@
    "text": "Trust the exponential. Flat looking backwards, vertical looking forwards.",
    "highlight": "vertical looking forwards",
    "source": "Post on Twitter (December 2022)",
-   "photo": 1
+   "photo": 1,
+   "mood": "wonder"
   },
   {
    "id": "steve-jobs-1",
@@ -660,7 +902,8 @@
    "text": "It's more fun to be a pirate than to join the Navy.",
    "highlight": "pirate",
    "source": "Apple retreat (1982), quoted by John Sculley",
-   "photo": 0
+   "photo": 0,
+   "mood": "playful"
   },
   {
    "id": "steve-jobs-2",
@@ -668,7 +911,8 @@
    "text": "A lot of times, people don't know what they want until you show it to them.",
    "highlight": "until you show it to them",
    "source": "BusinessWeek (25 May 1998)",
-   "photo": 1
+   "photo": 1,
+   "mood": "uplifting"
   },
   {
    "id": "steve-jobs-3",
@@ -676,7 +920,8 @@
    "text": "It's not just what it looks like and feels like. Design is how it works.",
    "highlight": "how it works",
    "source": "The New York Times (30 November 2003)",
-   "photo": 2
+   "photo": 2,
+   "mood": "calm"
   },
   {
    "id": "steve-jobs-4",
@@ -684,7 +929,8 @@
    "text": "Your time is limited, so don't waste it living someone else's life.",
    "highlight": "time is limited",
    "source": "Stanford commencement address (2005)",
-   "photo": 0
+   "photo": 0,
+   "mood": "epic"
   },
   {
    "id": "steve-jobs-5",
@@ -692,7 +938,8 @@
    "text": "I would trade all of my technology for an afternoon with Socrates.",
    "highlight": "an afternoon with Socrates",
    "source": "Newsweek (29 October 2001)",
-   "photo": 1
+   "photo": 1,
+   "mood": "wonder"
   },
   {
    "id": "steve-jobs-6",
@@ -700,7 +947,8 @@
    "text": "We hire people to tell us what to do.",
    "highlight": "tell us what to do",
    "source": "Fresh Air, NPR (1996)",
-   "photo": 2
+   "photo": 2,
+   "mood": "driving"
   },
   {
    "id": "elon-musk-1",
@@ -708,7 +956,8 @@
    "text": "When something is important enough, you do it even if the odds are not in your favor.",
    "highlight": "important enough",
    "source": "60 Minutes (18 March 2012)",
-   "photo": 0
+   "photo": 0,
+   "mood": "epic"
   },
   {
    "id": "elon-musk-2",
@@ -716,7 +965,8 @@
    "text": "I would like to die on Mars; just not on impact.",
    "highlight": "die on Mars",
    "source": "Vance, \"Elon Musk, the 21st Century Industrialist\" (2012)",
-   "photo": 1
+   "photo": 1,
+   "mood": "playful"
   },
   {
    "id": "elon-musk-3",
@@ -724,7 +974,8 @@
    "text": "Possibly, the most common error of a smart engineer is to optimize something that should not exist.",
    "highlight": "should not exist",
    "source": "Starbase tour with Tim Dodd (2021)",
-   "photo": 2
+   "photo": 2,
+   "mood": "driving"
   },
   {
    "id": "elon-musk-4",
@@ -732,7 +983,8 @@
    "text": "Every person in your company is a vector. Your progress is determined by the sum of all vectors.",
    "highlight": "the sum of all vectors",
    "source": "Quoted by Dharmesh Shah, LinkedIn (2017)",
-   "photo": 0
+   "photo": 0,
+   "mood": "driving"
   },
   {
    "id": "jeff-bezos-1",
@@ -740,7 +992,8 @@
    "text": "Day 2 is stasis. Followed by irrelevance.",
    "highlight": "Day 2 is stasis",
    "source": "2016 Letter to Shareholders, Amazon",
-   "photo": 0
+   "photo": 0,
+   "mood": "driving"
   },
   {
    "id": "jeff-bezos-2",
@@ -748,7 +1001,8 @@
    "text": "If you're good at course correcting, being wrong may be less costly than you think, whereas being slow is going to be expensive for sure.",
    "highlight": "being slow",
    "source": "2016 Letter to Shareholders, Amazon",
-   "photo": 1
+   "photo": 1,
+   "mood": "driving"
   },
   {
    "id": "jeff-bezos-3",
@@ -756,7 +1010,8 @@
    "text": "If you absolutely can't tolerate critics, then don't do anything new or interesting.",
    "highlight": "new or interesting",
    "source": "Code Conference (2016)",
-   "photo": 2
+   "photo": 2,
+   "mood": "driving"
   },
   {
    "id": "jeff-bezos-4",
@@ -764,7 +1019,8 @@
    "text": "Your margin is my opportunity.",
    "highlight": "my opportunity",
    "source": "Quoted in Forbes",
-   "photo": 0
+   "photo": 0,
+   "mood": "driving"
   },
   {
    "id": "jeff-bezos-5",
@@ -772,7 +1028,8 @@
    "text": "If you have a really good idea, stick to it, but be flexible on how you get there.",
    "highlight": "stick to it",
    "source": "Quoted in The New Yorker (October 2019)",
-   "photo": 1
+   "photo": 1,
+   "mood": "uplifting"
   },
   {
    "id": "bill-gates-1",
@@ -780,7 +1037,8 @@
    "text": "Your most unhappy customers are your greatest source of learning.",
    "highlight": "unhappy customers",
    "source": "Business @ the Speed of Thought (1999)",
-   "photo": 0
+   "photo": 0,
+   "mood": "uplifting"
   },
   {
    "id": "bill-gates-2",
@@ -788,7 +1046,8 @@
    "text": "Success is a lousy teacher. It seduces smart people into thinking they can't lose.",
    "highlight": "lousy teacher",
    "source": "The Road Ahead (1995)",
-   "photo": 0
+   "photo": 0,
+   "mood": "driving"
   },
   {
    "id": "warren-buffett-1",
@@ -796,7 +1055,8 @@
    "text": "It's far better to buy a wonderful company at a fair price than a fair company at a wonderful price.",
    "highlight": "wonderful company at a fair price",
    "source": "1989 Letter to Shareholders, Berkshire Hathaway",
-   "photo": 0
+   "photo": 0,
+   "mood": "calm"
   },
   {
    "id": "warren-buffett-2",
@@ -804,7 +1064,8 @@
    "text": "We simply attempt to be fearful when others are greedy and to be greedy only when others are fearful.",
    "highlight": "fearful when others are greedy",
    "source": "1986 Letter to Shareholders, Berkshire Hathaway",
-   "photo": 0
+   "photo": 0,
+   "mood": "driving"
   },
   {
    "id": "warren-buffett-3",
@@ -812,7 +1073,8 @@
    "text": "It takes 20 years to build a reputation and five minutes to ruin it.",
    "highlight": "five minutes to ruin it",
    "source": "Quoted in Corporate Survival (2005)",
-   "photo": 0
+   "photo": 0,
+   "mood": "reflective"
   },
   {
    "id": "warren-buffett-4",
@@ -820,7 +1082,8 @@
    "text": "Someone's sitting in the shade today because someone planted a tree a long time ago.",
    "highlight": "planted a tree",
    "source": "Statement of January 1991, quoted in Of Permanent Value",
-   "photo": 0
+   "photo": 0,
+   "mood": "calm"
   },
   {
    "id": "warren-buffett-5",
@@ -828,7 +1091,8 @@
    "text": "You only find out who is swimming naked when the tide goes out.",
    "highlight": "when the tide goes out",
    "source": "2001 Chairman's Letter, Berkshire Hathaway",
-   "photo": 0
+   "photo": 0,
+   "mood": "playful"
   },
   {
    "id": "warren-buffett-6",
@@ -836,7 +1100,8 @@
    "text": "We don't get paid for activity, just for being right.",
    "highlight": "just for being right",
    "source": "Berkshire Hathaway annual meeting (1998)",
-   "photo": 0
+   "photo": 0,
+   "mood": "driving"
   },
   {
    "id": "charlie-munger-1",
@@ -844,7 +1109,8 @@
    "text": "You fix what can be fixed, and what can't be fixed you endure.",
    "highlight": "you endure",
    "source": "Daily Journal annual meeting (February 2021)",
-   "photo": 0
+   "photo": 0,
+   "mood": "calm"
   },
   {
    "id": "charlie-munger-2",
@@ -852,7 +1118,8 @@
    "text": "We don't want to make our money selling things that are bad for people.",
    "highlight": "bad for people",
    "source": "Berkshire Hathaway annual meeting (May 2021)",
-   "photo": 0
+   "photo": 0,
+   "mood": "reflective"
   },
   {
    "id": "mark-zuckerberg-1",
@@ -860,7 +1127,8 @@
    "text": "The idea of a single eureka moment is a dangerous lie.",
    "highlight": "dangerous lie",
    "source": "Harvard commencement speech (2017)",
-   "photo": 0
+   "photo": 0,
+   "mood": "uplifting"
   },
   {
    "id": "mark-zuckerberg-2",
@@ -868,7 +1136,8 @@
    "text": "Change starts local. Even global changes start small.",
    "highlight": "start small",
    "source": "Harvard commencement speech (2017)",
-   "photo": 1
+   "photo": 1,
+   "mood": "uplifting"
   },
   {
    "id": "jensen-huang-1",
@@ -876,7 +1145,8 @@
    "text": "Everyone is a programmer now. You just have to say something to the computer.",
    "highlight": "Everyone is a programmer",
    "source": "Computex, Taipei (May 2023)",
-   "photo": 0
+   "photo": 0,
+   "mood": "uplifting"
   },
   {
    "id": "satya-nadella-1",
@@ -884,7 +1154,8 @@
    "text": "We need to ask ourselves not only what computers can do, but what computers should do.",
    "highlight": "what computers should do",
    "source": "Microsoft Build (May 2018)",
-   "photo": 0
+   "photo": 0,
+   "mood": "reflective"
   },
   {
    "id": "tim-cook-1",
@@ -892,7 +1163,8 @@
    "text": "Don't just accept the world you inherit today. Don't just accept the status quo.",
    "highlight": "the status quo",
    "source": "Duke University commencement (2018)",
-   "photo": 0
+   "photo": 0,
+   "mood": "epic"
   },
   {
    "id": "tim-cook-2",
@@ -900,7 +1172,8 @@
    "text": "Our base philosophy is to never fear cannibalization.",
    "highlight": "never fear cannibalization",
    "source": "Apple earnings call (January 2013)",
-   "photo": 0
+   "photo": 0,
+   "mood": "driving"
   },
   {
    "id": "tim-cook-3",
@@ -908,7 +1181,8 @@
    "text": "No big challenge has ever been solved, and no lasting improvement has ever been achieved, unless people dare to try something different.",
    "highlight": "dare to try something different",
    "source": "Duke University commencement (2018)",
-   "photo": 0
+   "photo": 0,
+   "mood": "epic"
   },
   {
    "id": "paul-graham-1",
@@ -916,7 +1190,8 @@
    "text": "Live in the future, then build what's missing.",
    "highlight": "build what's missing",
    "source": "How to Get Startup Ideas (2012)",
-   "photo": 0
+   "photo": 0,
+   "mood": "wonder"
   },
   {
    "id": "paul-graham-2",
@@ -924,7 +1199,8 @@
    "text": "The way to get startup ideas is not to try to think of startup ideas.",
    "highlight": "not to try",
    "source": "How to Get Startup Ideas (2012)",
-   "photo": 0
+   "photo": 0,
+   "mood": "wonder"
   },
   {
    "id": "paul-graham-3",
@@ -932,7 +1208,8 @@
    "text": "A startup is a company designed to grow fast.",
    "highlight": "designed to grow fast",
    "source": "Startup = Growth (2012)",
-   "photo": 0
+   "photo": 0,
+   "mood": "driving"
   },
   {
    "id": "paul-graham-4",
@@ -940,7 +1217,8 @@
    "text": "It's better to make a few people really happy than to make a lot of people semi-happy.",
    "highlight": "a few people really happy",
    "source": "Startups in 13 Sentences (2009)",
-   "photo": 0
+   "photo": 0,
+   "mood": "uplifting"
   },
   {
    "id": "paul-graham-5",
@@ -948,7 +1226,8 @@
    "text": "If you can just avoid dying, you get rich.",
    "highlight": "avoid dying",
    "source": "How Not to Die (2007)",
-   "photo": 0
+   "photo": 0,
+   "mood": "playful"
   },
   {
    "id": "paul-graham-6",
@@ -956,7 +1235,8 @@
    "text": "Curiosity is the best guide.",
    "highlight": "Curiosity",
    "source": "How to Do Great Work (2023)",
-   "photo": 0
+   "photo": 0,
+   "mood": "wonder"
   },
   {
    "id": "paul-graham-7",
@@ -964,7 +1244,8 @@
    "text": "Startups take off because the founders make them take off.",
    "highlight": "the founders",
    "source": "Do Things that Don't Scale (2013)",
-   "photo": 0
+   "photo": 0,
+   "mood": "driving"
   },
   {
    "id": "marc-andreessen-1",
@@ -972,7 +1253,8 @@
    "text": "Software is eating the world.",
    "highlight": "eating the world",
    "source": "The Wall Street Journal (August 2011)",
-   "photo": 0
+   "photo": 0,
+   "mood": "driving"
   },
   {
    "id": "oprah-winfrey-1",
@@ -980,7 +1262,8 @@
    "text": "What other people label or might try to call failure, I have learned is just God's way of pointing you in a new direction.",
    "highlight": "a new direction",
    "source": "Howard University commencement (2007)",
-   "photo": 0
+   "photo": 0,
+   "mood": "uplifting"
   },
   {
    "id": "oprah-winfrey-2",
@@ -988,7 +1271,8 @@
    "text": "Things will get better when we make them better.",
    "highlight": "when we make them better",
    "source": "Entertainment Tonight interview",
-   "photo": 0
+   "photo": 0,
+   "mood": "uplifting"
   },
   {
    "id": "walt-disney-1",
@@ -996,7 +1280,8 @@
    "text": "I could never convince the financiers that Disneyland was feasible, because dreams offer too little collateral.",
    "highlight": "dreams",
    "source": "Quoted in The Stuff Americans Are Made Of (1996)",
-   "photo": 0
+   "photo": 0,
+   "mood": "wonder"
   },
   {
    "id": "henry-ford-1",
@@ -1004,7 +1289,8 @@
    "text": "Failure is only the opportunity to more intelligently begin again.",
    "highlight": "begin again",
    "source": "My Life and Work (1922)",
-   "photo": 0
+   "photo": 0,
+   "mood": "uplifting"
   },
   {
    "id": "henry-ford-2",
@@ -1012,7 +1298,8 @@
    "text": "Nothing is particularly hard if you subdivide it into small jobs.",
    "highlight": "small jobs",
    "source": "Industrial Management (October 1927)",
-   "photo": 1
+   "photo": 1,
+   "mood": "driving"
   },
   {
    "id": "henry-ford-3",
@@ -1020,7 +1307,8 @@
    "text": "Thinking is the hardest work there is, which is the probable reason why so few engage in it.",
    "highlight": "the hardest work there is",
    "source": "The Forum (April 1928)",
-   "photo": 0
+   "photo": 0,
+   "mood": "driving"
   },
   {
    "id": "richard-branson-1",
@@ -1028,7 +1316,8 @@
    "text": "One thing is certain in business. You and everyone around you will make mistakes.",
    "highlight": "make mistakes",
    "source": "Virgin blog, \"Learning from mistakes\"",
-   "photo": 0
+   "photo": 0,
+   "mood": "uplifting"
   },
   {
    "id": "richard-branson-2",
@@ -1036,7 +1325,8 @@
    "text": "A good PR story is infinitely more effective than a front page ad.",
    "highlight": "infinitely more effective",
    "source": "Virgin blog",
-   "photo": 0
+   "photo": 0,
+   "mood": "driving"
   },
   {
    "id": "jack-ma-1",
@@ -1044,7 +1334,8 @@
    "text": "You should learn from your competitor, but never copy. Copy and you die.",
    "highlight": "Copy and you die",
    "source": "International Herald Tribune (5 January 2007)",
-   "photo": 0
+   "photo": 0,
+   "mood": "driving"
   },
   {
    "id": "larry-page-1",
@@ -1052,7 +1343,8 @@
    "text": "When a really great dream shows up, grab it.",
    "highlight": "grab it",
    "source": "University of Michigan commencement (2009)",
-   "photo": 0
+   "photo": 0,
+   "mood": "uplifting"
   },
   {
    "id": "sergey-brin-1",
@@ -1060,7 +1352,8 @@
    "text": "Tough times bring out the best parts of Silicon Valley.",
    "highlight": "Tough times",
    "source": "Los Angeles Times (17 September 2008)",
-   "photo": 0
+   "photo": 0,
+   "mood": "driving"
   },
   {
    "id": "sergey-brin-2",
@@ -1068,7 +1361,8 @@
    "text": "If what you're doing is not seen by some people as science fiction, it's probably not transformative enough.",
    "highlight": "science fiction",
    "source": "TIME (5 August 2013)",
-   "photo": 0
+   "photo": 0,
+   "mood": "wonder"
   },
   {
    "id": "ray-dalio-1",
@@ -1076,7 +1370,8 @@
    "text": "To understand what is coming at you, you need to understand what happened before you.",
    "highlight": "what happened before you",
    "source": "Principles for Dealing with the Changing World Order, video (2022)",
-   "photo": 0
+   "photo": 0,
+   "mood": "reflective"
   },
   {
    "id": "eric-schmidt-1",
@@ -1084,7 +1379,8 @@
    "text": "Playing catch-up with the competition can only ever help you make incremental gains. It will never help you create something new.",
    "highlight": "create something new",
    "source": "Quoted in MacDailyNews (28 August 2014)",
-   "photo": 0
+   "photo": 0,
+   "mood": "driving"
   },
   {
    "id": "andrew-carnegie-1",
@@ -1092,7 +1388,8 @@
    "text": "Put all your eggs in one basket, and then watch that basket.",
    "highlight": "watch that basket",
    "source": "Speech, Curry Commercial College, Pittsburgh (1885)",
-   "photo": 0
+   "photo": 0,
+   "mood": "driving"
   },
   {
    "id": "andrew-carnegie-2",
@@ -1100,7 +1397,8 @@
    "text": "The man who dies thus rich dies disgraced.",
    "highlight": "dies disgraced",
    "source": "Wealth (1889)",
-   "photo": 0
+   "photo": 0,
+   "mood": "reflective"
   },
   {
    "id": "john-d-rockefeller-1",
@@ -1108,7 +1406,8 @@
    "text": "I do not think that there is any other quality so essential to success of any kind as the quality of perseverance.",
    "highlight": "perseverance",
    "source": "How They Succeeded (1901)",
-   "photo": 0
+   "photo": 0,
+   "mood": "driving"
   },
   {
    "id": "john-d-rockefeller-2",
@@ -1116,7 +1415,8 @@
    "text": "I know of nothing more despicable and pathetic than a man who devotes all the hours of the waking day to the making of money for money's sake.",
    "highlight": "money for money's sake",
    "source": "Random Reminiscences of Men and Events (1909)",
-   "photo": 1
+   "photo": 1,
+   "mood": "reflective"
   },
   {
    "id": "thomas-edison-1",
@@ -1124,7 +1424,8 @@
    "text": "Genius is one percent inspiration, ninety-nine percent perspiration.",
    "highlight": "ninety-nine percent perspiration",
    "source": "Spoken statement, claimed by Edison in a 1927 letter",
-   "photo": 0
+   "photo": 0,
+   "mood": "driving"
   },
   {
    "id": "thomas-edison-2",
@@ -1132,7 +1433,8 @@
    "text": "Show me a thoroughly satisfied man — and I will show you a failure.",
    "highlight": "thoroughly satisfied",
    "source": "The Diary and Sundry Observations of Thomas Alva Edison (1948)",
-   "photo": 0
+   "photo": 0,
+   "mood": "driving"
   },
   {
    "id": "thomas-edison-3",
@@ -1140,7 +1442,8 @@
    "text": "We don't know a millionth of one percent about anything.",
    "highlight": "a millionth of one percent",
    "source": "Golden Book (April 1931)",
-   "photo": 0
+   "photo": 0,
+   "mood": "wonder"
   },
   {
    "id": "michael-jordan-1",
@@ -1148,7 +1451,8 @@
    "text": "I can accept failure. Everyone fails at something. But I can't accept not trying.",
    "highlight": "not trying",
    "source": "I Can't Accept Not Trying (1994)",
-   "photo": 0
+   "photo": 0,
+   "mood": "epic"
   },
   {
    "id": "michael-jordan-2",
@@ -1156,7 +1460,8 @@
    "text": "I've failed over and over and over again in my life. And that is why I succeed.",
    "highlight": "that is why I succeed",
    "source": "Nike commercial \"Failure\" (1997)",
-   "photo": 1
+   "photo": 1,
+   "mood": "epic"
   },
   {
    "id": "michael-jordan-3",
@@ -1164,7 +1469,8 @@
    "text": "Limits, like fears, are often just an illusion.",
    "highlight": "just an illusion",
    "source": "Hall of Fame induction (2009)",
-   "photo": 0
+   "photo": 0,
+   "mood": "epic"
   },
   {
    "id": "muhammad-ali-1",
@@ -1172,7 +1478,8 @@
    "text": "The man who views the world at 50 the same as he did at 20 has wasted 30 years of his life.",
    "highlight": "wasted 30 years",
    "source": "Playboy interview (November 1975)",
-   "photo": 0
+   "photo": 0,
+   "mood": "reflective"
   },
   {
    "id": "muhammad-ali-2",
@@ -1180,7 +1487,8 @@
    "text": "Suffer now, and live the rest of your life as a champion.",
    "highlight": "Suffer now",
    "source": "Quoted by Pete Axthelm and Peter Bonventre, Newsweek",
-   "photo": 0
+   "photo": 0,
+   "mood": "epic"
   },
   {
    "id": "albert-einstein-1",
@@ -1188,7 +1496,8 @@
    "text": "Life is like riding a bicycle. To keep your balance you must keep moving.",
    "highlight": "keep moving",
    "source": "Letter to his son Eduard (5 February 1930), translated",
-   "photo": 0
+   "photo": 0,
+   "mood": "uplifting"
   },
   {
    "id": "albert-einstein-2",
@@ -1196,7 +1505,8 @@
    "text": "Try to become not a man of success, but try rather to become a man of value.",
    "highlight": "a man of value",
    "source": "LIFE magazine (2 May 1955)",
-   "photo": 1
+   "photo": 1,
+   "mood": "calm"
   },
   {
    "id": "albert-einstein-3",
@@ -1204,7 +1514,8 @@
    "text": "Wisdom is not a product of schooling but of the lifelong attempt to acquire it.",
    "highlight": "the lifelong attempt",
    "source": "Letter (24 March 1954)",
-   "photo": 0
+   "photo": 0,
+   "mood": "calm"
   },
   {
    "id": "albert-einstein-4",
@@ -1212,7 +1523,8 @@
    "text": "Perfection of means and confusion of goals seem—in my opinion—to characterize our age.",
    "highlight": "confusion of goals",
    "source": "The Common Language of Science, broadcast (1941)",
-   "photo": 1
+   "photo": 1,
+   "mood": "reflective"
   },
   {
    "id": "nelson-mandela-1",
@@ -1220,7 +1532,8 @@
    "text": "I learned that courage was not the absence of fear, but the triumph over it.",
    "highlight": "the triumph over it",
    "source": "Long Walk to Freedom (1995)",
-   "photo": 0
+   "photo": 0,
+   "mood": "epic"
   },
   {
    "id": "nelson-mandela-2",
@@ -1228,7 +1541,8 @@
    "text": "It is what we make out of what we have, not what we are given, that separates one person from another.",
    "highlight": "what we make out of what we have",
    "source": "Long Walk to Freedom (1995)",
-   "photo": 0
+   "photo": 0,
+   "mood": "epic"
   },
   {
    "id": "nelson-mandela-3",
@@ -1236,7 +1550,8 @@
    "text": "A good head and a good heart are always a formidable combination.",
    "highlight": "a formidable combination",
    "source": "Long Walk to Freedom (1995)",
-   "photo": 0
+   "photo": 0,
+   "mood": "calm"
   },
   {
    "id": "theodore-roosevelt-1",
@@ -1244,7 +1559,8 @@
    "text": "The only man who makes no mistakes is the man who never does anything.",
    "highlight": "never does anything",
    "source": "Quoted by Jacob Riis in Theodore Roosevelt, the Citizen (1904)",
-   "photo": 0
+   "photo": 0,
+   "mood": "epic"
   },
   {
    "id": "theodore-roosevelt-2",
@@ -1252,7 +1568,8 @@
    "text": "The greatest doer must also be a great dreamer.",
    "highlight": "a great dreamer",
    "source": "Berkeley, California (1911)",
-   "photo": 1
+   "photo": 1,
+   "mood": "epic"
   },
   {
    "id": "marie-curie-1",
@@ -1260,7 +1577,8 @@
    "text": "One never notices what has been done; one can only see what remains to be done.",
    "highlight": "what remains to be done",
    "source": "Letter to her brother (1894), translated",
-   "photo": 0
+   "photo": 0,
+   "mood": "reflective"
   },
   {
    "id": "marie-curie-2",
@@ -1268,7 +1586,8 @@
    "text": "We must have perseverance and above all confidence in ourselves.",
    "highlight": "confidence in ourselves",
    "source": "Quoted in Madame Curie by Eve Curie (1937), translated",
-   "photo": 0
+   "photo": 0,
+   "mood": "uplifting"
   },
   {
    "id": "linus-torvalds-1",
@@ -1276,7 +1595,8 @@
    "text": "Talk is cheap. Show me the code.",
    "highlight": "Show me the code",
    "source": "Linux kernel mailing list (25 August 2000)",
-   "photo": 0
+   "photo": 0,
+   "mood": "driving"
   },
   {
    "id": "grace-hopper-1",
@@ -1284,7 +1604,8 @@
    "text": "You manage things, you lead people.",
    "highlight": "you lead people",
    "source": "The Wit and Wisdom of Grace Hopper (1987)",
-   "photo": 0
+   "photo": 0,
+   "mood": "driving"
   },
   {
    "id": "grace-hopper-2",
@@ -1292,7 +1613,8 @@
    "text": "Humans are allergic to change. They love to say, \"We've always done it this way.\"",
    "highlight": "allergic to change",
    "source": "The Wit and Wisdom of Grace Hopper (1987)",
-   "photo": 0
+   "photo": 0,
+   "mood": "playful"
   },
   {
    "id": "larry-ellison-1",
@@ -1300,7 +1622,8 @@
    "text": "When people start saying you're crazy, you just might be on to the most important innovation of your life.",
    "highlight": "you're crazy",
    "source": "University of Southern California commencement (2016)",
-   "photo": 0
+   "photo": 0,
+   "mood": "driving"
   },
   {
    "id": "larry-ellison-2",
@@ -1308,7 +1631,8 @@
    "text": "I had all the disadvantages necessary for success.",
    "highlight": "all the disadvantages",
    "source": "Fox Business interview (2018)",
-   "photo": 1
+   "photo": 1,
+   "mood": "uplifting"
   },
   {
    "id": "richard-feynman-1",
@@ -1316,7 +1640,8 @@
    "text": "The first principle is that you must not fool yourself — and you are the easiest person to fool.",
    "highlight": "you must not fool yourself",
    "source": "Cargo Cult Science, Caltech (1974)",
-   "photo": 0
+   "photo": 0,
+   "mood": "wonder"
   },
   {
    "id": "richard-feynman-2",
@@ -1324,7 +1649,8 @@
    "text": "What I cannot create, I do not understand.",
    "highlight": "I do not understand",
    "source": "Written on his blackboard (1988)",
-   "photo": 0
+   "photo": 0,
+   "mood": "wonder"
   },
   {
    "id": "richard-feynman-3",
@@ -1332,7 +1658,8 @@
    "text": "Everything is interesting if you go into it deeply enough.",
    "highlight": "deeply enough",
    "source": "Omni interview (1979)",
-   "photo": 0
+   "photo": 0,
+   "mood": "wonder"
   },
   {
    "id": "benjamin-franklin-1",
@@ -1340,7 +1667,8 @@
    "text": "Well done is better than well said.",
    "highlight": "Well done",
    "source": "Poor Richard's Almanack (1737)",
-   "photo": 0
+   "photo": 0,
+   "mood": "driving"
   },
   {
    "id": "michael-dell-1",
@@ -1348,7 +1676,8 @@
    "text": "Try never to be the smartest person in the room.",
    "highlight": "smartest person in the room",
    "source": "University of Texas at Austin commencement (2003)",
-   "photo": 0
+   "photo": 0,
+   "mood": "uplifting"
   },
   {
    "id": "michael-dell-2",
@@ -1356,7 +1685,8 @@
    "text": "You don't have to be a genius or a visionary or even a college graduate to be successful. You just need a framework and a dream.",
    "highlight": "a framework and a dream",
    "source": "Quoted in Entrepreneur (2012)",
-   "photo": 0
+   "photo": 0,
+   "mood": "uplifting"
   },
   {
    "id": "nikola-tesla-1",
@@ -1364,7 +1694,8 @@
    "text": "The present is theirs; the future, for which I really worked, is mine.",
    "highlight": "the future",
    "source": "Quoted in \"A Visit to Nikola Tesla\", Politika (April 1927)",
-   "photo": 0
+   "photo": 0,
+   "mood": "epic"
   },
   {
    "id": "maya-angelou-1",
@@ -1372,7 +1703,8 @@
    "text": "You may not control all the events that happen to you, but you can decide not to be reduced by them.",
    "highlight": "not to be reduced",
    "source": "Letter to My Daughter (2008)",
-   "photo": 0
+   "photo": 0,
+   "mood": "epic"
   },
   {
    "id": "maya-angelou-2",
@@ -1380,7 +1712,8 @@
    "text": "Develop enough courage so that you can stand up for yourself and then stand up for somebody else.",
    "highlight": "stand up for somebody else",
    "source": "Rainbow in the Cloud (2014)",
-   "photo": 0
+   "photo": 0,
+   "mood": "epic"
   },
   {
    "id": "arnold-schwarzenegger-1",
@@ -1388,7 +1721,8 @@
    "text": "You can't climb the ladder of success with your hands in your pockets.",
    "highlight": "hands in your pockets",
    "source": "University of Southern California commencement (2009)",
-   "photo": 0
+   "photo": 0,
+   "mood": "driving"
   },
   {
    "id": "arnold-schwarzenegger-2",
@@ -1396,7 +1730,8 @@
    "text": "Never complain if you don't have a better solution.",
    "highlight": "a better solution",
    "source": "Interview with Guenther Ziesel (2017)",
-   "photo": 1
+   "photo": 1,
+   "mood": "driving"
   },
   {
    "id": "eleanor-roosevelt-1",
@@ -1404,7 +1739,8 @@
    "text": "Example is the best lesson there is.",
    "highlight": "Example",
    "source": "Tomorrow Is Now (1963)",
-   "photo": 0
+   "photo": 0,
+   "mood": "calm"
   },
   {
    "id": "eleanor-roosevelt-2",
@@ -1412,7 +1748,908 @@
    "text": "It is not fair to ask of others what you are unwilling to do yourself.",
    "highlight": "not fair",
    "source": "My Day (15 June 1946)",
-   "photo": 0
+   "photo": 0,
+   "mood": "calm"
+  },
+  {
+   "id": "winston-churchill-1",
+   "person": "winston-churchill",
+   "text": "To improve is to change, so to be perfect is to have changed often.",
+   "highlight": "to have changed often",
+   "source": "House of Commons debate (23 June 1925)",
+   "photo": 0,
+   "mood": "driving"
+  },
+  {
+   "id": "winston-churchill-2",
+   "person": "winston-churchill",
+   "text": "It is better to be making the news than taking it; to be an actor rather than a critic.",
+   "highlight": "an actor rather than a critic",
+   "source": "The Story of the Malakand Field Force (1898)",
+   "photo": 0,
+   "mood": "driving"
+  },
+  {
+   "id": "winston-churchill-3",
+   "person": "winston-churchill",
+   "text": "I never \"worry\" about action, but only about inaction.",
+   "highlight": "inaction",
+   "source": "Quoted in Churchill by Himself (2008)",
+   "photo": 0,
+   "mood": "driving"
+  },
+  {
+   "id": "winston-churchill-4",
+   "person": "winston-churchill",
+   "text": "The problems of victory are more agreeable than those of defeat, but they are no less difficult.",
+   "highlight": "no less difficult",
+   "source": "House of Commons (11 November 1942)",
+   "photo": 0,
+   "mood": "epic"
+  },
+  {
+   "id": "winston-churchill-5",
+   "person": "winston-churchill",
+   "text": "The maxim Nothing avails but perfection may be spelt shorter: ‘Paralysis.’",
+   "highlight": "‘Paralysis.’",
+   "source": "Note to General Ismay (6 December 1942)",
+   "photo": 0,
+   "mood": "driving"
+  },
+  {
+   "id": "winston-churchill-6",
+   "person": "winston-churchill",
+   "text": "The price of greatness is responsibility.",
+   "highlight": "responsibility",
+   "source": "Speech at Harvard University (6 September 1943)",
+   "photo": 0,
+   "mood": "epic"
+  },
+  {
+   "id": "winston-churchill-7",
+   "person": "winston-churchill",
+   "text": "Never give in except to convictions of honour and good sense.",
+   "highlight": "never give in",
+   "source": "Speech at Harrow School (29 October 1941)",
+   "photo": 0,
+   "mood": "epic"
+  },
+  {
+   "id": "abraham-lincoln-1",
+   "person": "abraham-lincoln",
+   "text": "Determine that the thing can and shall be done, and then we shall find the way.",
+   "highlight": "we shall find the way",
+   "source": "House of Representatives (20 June 1848)",
+   "photo": 0,
+   "mood": "epic"
+  },
+  {
+   "id": "abraham-lincoln-2",
+   "person": "abraham-lincoln",
+   "text": "The better part of one's life consists of his friendships.",
+   "highlight": "his friendships",
+   "source": "Letter to Joseph Gillespie (13 July 1849)",
+   "photo": 1,
+   "mood": "calm"
+  },
+  {
+   "id": "abraham-lincoln-3",
+   "person": "abraham-lincoln",
+   "text": "Truth is generally the best vindication against slander.",
+   "highlight": "Truth",
+   "source": "Letter to Edwin Stanton (14 July 1864)",
+   "photo": 0,
+   "mood": "reflective"
+  },
+  {
+   "id": "abraham-lincoln-4",
+   "person": "abraham-lincoln",
+   "text": "A house divided against itself cannot stand.",
+   "highlight": "cannot stand",
+   "source": "House Divided speech (16 June 1858)",
+   "photo": 1,
+   "mood": "epic"
+  },
+  {
+   "id": "mahatma-gandhi-1",
+   "person": "mahatma-gandhi",
+   "text": "There are many causes that I am prepared to die for but no causes that I am prepared to kill for.",
+   "highlight": "no causes that I am prepared to kill for",
+   "source": "Young India (15 November 1920)",
+   "photo": 0,
+   "mood": "reflective"
+  },
+  {
+   "id": "mahatma-gandhi-2",
+   "person": "mahatma-gandhi",
+   "text": "It has always been easier to destroy than to create.",
+   "highlight": "to create",
+   "source": "Young India (8 September 1921)",
+   "photo": 0,
+   "mood": "reflective"
+  },
+  {
+   "id": "mahatma-gandhi-3",
+   "person": "mahatma-gandhi",
+   "text": "The weak can never forgive. Forgiveness is the attribute of the strong.",
+   "highlight": "the attribute of the strong",
+   "source": "Young India (2 April 1931)",
+   "photo": 0,
+   "mood": "reflective"
+  },
+  {
+   "id": "mahatma-gandhi-4",
+   "person": "mahatma-gandhi",
+   "text": "A man is but the product of his thoughts. What he thinks, he becomes.",
+   "highlight": "he becomes",
+   "source": "Ethical Religion (1922)",
+   "photo": 0,
+   "mood": "calm"
+  },
+  {
+   "id": "mahatma-gandhi-5",
+   "person": "mahatma-gandhi",
+   "text": "Truth never damages a cause that is just.",
+   "highlight": "Truth",
+   "source": "Harijan (10 November 1946)",
+   "photo": 0,
+   "mood": "calm"
+  },
+  {
+   "id": "mahatma-gandhi-6",
+   "person": "mahatma-gandhi",
+   "text": "You may never know what results come of your actions. But if you do nothing, there will be no result.",
+   "highlight": "if you do nothing",
+   "source": "Speech at a prayer meeting, New Delhi (1947)",
+   "photo": 0,
+   "mood": "uplifting"
+  },
+  {
+   "id": "frederick-douglass-1",
+   "person": "frederick-douglass",
+   "text": "I would unite with anybody to do right; and with nobody to do wrong.",
+   "highlight": "to do right",
+   "source": "The Anti-Slavery Movement lecture (1855)",
+   "photo": 0,
+   "mood": "epic"
+  },
+  {
+   "id": "frederick-douglass-2",
+   "person": "frederick-douglass",
+   "text": "No man can put a chain about the ankle of his fellow man without at last finding the other end fastened about his own neck.",
+   "highlight": "his own neck",
+   "source": "Civil Rights Mass Meeting, Washington (22 October 1883)",
+   "photo": 1,
+   "mood": "reflective"
+  },
+  {
+   "id": "frederick-douglass-3",
+   "person": "frederick-douglass",
+   "text": "You have seen how a man was made a slave; you shall see how a slave was made a man.",
+   "highlight": "a slave was made a man",
+   "source": "Narrative of the Life of Frederick Douglass (1845)",
+   "photo": 0,
+   "mood": "epic"
+  },
+  {
+   "id": "frederick-douglass-4",
+   "person": "frederick-douglass",
+   "text": "To suppress free speech is a double wrong. It violates the rights of the hearer as well as those of the speaker.",
+   "highlight": "a double wrong",
+   "source": "A Plea for Free Speech in Boston (1860)",
+   "photo": 1,
+   "mood": "reflective"
+  },
+  {
+   "id": "helen-keller-1",
+   "person": "helen-keller",
+   "text": "One can never consent to creep when one feels an impulse to soar.",
+   "highlight": "an impulse to soar",
+   "source": "Address in Philadelphia (8 July 1896)",
+   "photo": 0,
+   "mood": "uplifting"
+  },
+  {
+   "id": "helen-keller-2",
+   "person": "helen-keller",
+   "text": "Avoiding danger is no safer in the long run than outright exposure. The fearful are caught as often as the bold.",
+   "highlight": "as often as the bold",
+   "source": "Let Us Have Faith (1940)",
+   "photo": 1,
+   "mood": "epic"
+  },
+  {
+   "id": "helen-keller-3",
+   "person": "helen-keller",
+   "text": "Alone we can do so little. Together we can do so much.",
+   "highlight": "Together we can do so much",
+   "source": "Quoted in Helen and Teacher (1980)",
+   "photo": 0,
+   "mood": "uplifting"
+  },
+  {
+   "id": "helen-keller-4",
+   "person": "helen-keller",
+   "text": "Optimism is the faith that leads to achievement; nothing can be done without hope.",
+   "highlight": "the faith that leads to achievement",
+   "source": "Optimism (1903)",
+   "photo": 1,
+   "mood": "uplifting"
+  },
+  {
+   "id": "helen-keller-5",
+   "person": "helen-keller",
+   "text": "A happy life consists not in the absence, but in the mastery of hardships.",
+   "highlight": "the mastery of hardships",
+   "source": "The Simplest Way to Be Happy (1933)",
+   "photo": 0,
+   "mood": "calm"
+  },
+  {
+   "id": "helen-keller-6",
+   "person": "helen-keller",
+   "text": "The simplest way to be happy is to do good.",
+   "highlight": "to do good",
+   "source": "The Simplest Way to Be Happy (1933)",
+   "photo": 1,
+   "mood": "calm"
+  },
+  {
+   "id": "amelia-earhart-1",
+   "person": "amelia-earhart",
+   "text": "Preparation, I have often said, is rightly two-thirds of any venture.",
+   "highlight": "two-thirds of any venture",
+   "source": "Last Flight (1937)",
+   "photo": 0,
+   "mood": "driving"
+  },
+  {
+   "id": "john-f-kennedy-1",
+   "person": "john-f-kennedy",
+   "text": "We must use time as a tool, not as a couch.",
+   "highlight": "time as a tool",
+   "source": "Address in New York City (5 December 1961)",
+   "photo": 0,
+   "mood": "driving"
+  },
+  {
+   "id": "john-f-kennedy-2",
+   "person": "john-f-kennedy",
+   "text": "A man may die, nations may rise and fall, but an idea lives on. Ideas have endurance without death.",
+   "highlight": "an idea lives on",
+   "source": "Remarks for the USIA transmitter opening (8 February 1963)",
+   "photo": 0,
+   "mood": "epic"
+  },
+  {
+   "id": "john-f-kennedy-3",
+   "person": "john-f-kennedy",
+   "text": "Things don't just happen, they are made to happen.",
+   "highlight": "made to happen",
+   "source": "Speech in Little Rock, Arkansas (3 October 1963)",
+   "photo": 0,
+   "mood": "driving"
+  },
+  {
+   "id": "john-f-kennedy-4",
+   "person": "john-f-kennedy",
+   "text": "A nation reveals itself not only by the men it produces but also by the men it honors, the men it remembers.",
+   "highlight": "the men it remembers",
+   "source": "Remarks at Amherst College (26 October 1963)",
+   "photo": 0,
+   "mood": "reflective"
+  },
+  {
+   "id": "john-f-kennedy-5",
+   "person": "john-f-kennedy",
+   "text": "My call is not to those who believe they belong to the past. My call is to those who believe in the future.",
+   "highlight": "believe in the future",
+   "source": "Speech in Seattle (6 September 1960)",
+   "photo": 0,
+   "mood": "uplifting"
+  },
+  {
+   "id": "john-f-kennedy-6",
+   "person": "john-f-kennedy",
+   "text": "We choose to go to the moon in this decade and do the other things, not because they are easy, but because they are hard.",
+   "highlight": "because they are hard",
+   "source": "Rice University speech (12 September 1962)",
+   "photo": 0,
+   "mood": "epic"
+  },
+  {
+   "id": "stephen-hawking-1",
+   "person": "stephen-hawking",
+   "text": "My goal is simple. It is a complete understanding of the universe, why it is as it is and why it exists at all.",
+   "highlight": "a complete understanding of the universe",
+   "source": "Stephen Hawking's Universe (1985)",
+   "photo": 0,
+   "mood": "wonder"
+  },
+  {
+   "id": "stephen-hawking-2",
+   "person": "stephen-hawking",
+   "text": "My expectations were reduced to zero when I was 21. Everything since then has been a bonus.",
+   "highlight": "a bonus",
+   "source": "The New York Times (12 December 2004)",
+   "photo": 0,
+   "mood": "uplifting"
+  },
+  {
+   "id": "stephen-hawking-3",
+   "person": "stephen-hawking",
+   "text": "Life would be tragic if it weren't funny.",
+   "highlight": "funny",
+   "source": "The New York Times (12 December 2004)",
+   "photo": 0,
+   "mood": "playful"
+  },
+  {
+   "id": "carl-sagan-1",
+   "person": "carl-sagan",
+   "text": "Absence of evidence is not evidence of absence.",
+   "highlight": "not evidence of absence",
+   "source": "The Dragons of Eden (1977)",
+   "photo": 0,
+   "mood": "wonder"
+  },
+  {
+   "id": "carl-sagan-2",
+   "person": "carl-sagan",
+   "text": "Imagination will often carry us to worlds that never were. But without it we go nowhere.",
+   "highlight": "without it we go nowhere",
+   "source": "Cosmos (1980)",
+   "photo": 0,
+   "mood": "wonder"
+  },
+  {
+   "id": "carl-sagan-3",
+   "person": "carl-sagan",
+   "text": "If you wish to make an apple pie from scratch, you must first invent the universe.",
+   "highlight": "invent the universe",
+   "source": "Cosmos (1980)",
+   "photo": 0,
+   "mood": "wonder"
+  },
+  {
+   "id": "carl-sagan-4",
+   "person": "carl-sagan",
+   "text": "If we crave some cosmic purpose, then let us find ourselves a worthy goal.",
+   "highlight": "a worthy goal",
+   "source": "Pale Blue Dot (1994)",
+   "photo": 0,
+   "mood": "wonder"
+  },
+  {
+   "id": "carl-sagan-5",
+   "person": "carl-sagan",
+   "text": "Every new set of discoveries raises a host of questions which we were never before wise enough even to ask.",
+   "highlight": "wise enough even to ask",
+   "source": "Broca's Brain (1979)",
+   "photo": 0,
+   "mood": "wonder"
+  },
+  {
+   "id": "neil-armstrong-1",
+   "person": "neil-armstrong",
+   "text": "That's one small step for (a) man, one giant leap for mankind.",
+   "highlight": "one giant leap for mankind",
+   "source": "First words on the Moon (20 July 1969)",
+   "photo": 0,
+   "mood": "wonder"
+  },
+  {
+   "id": "neil-armstrong-2",
+   "person": "neil-armstrong",
+   "text": "I guess we all like to be recognized not for one piece of fireworks but for the ledger of our daily work.",
+   "highlight": "the ledger of our daily work",
+   "source": "60 Minutes interview (2005)",
+   "photo": 1,
+   "mood": "calm"
+  },
+  {
+   "id": "mark-twain-1",
+   "person": "mark-twain",
+   "text": "Be respectful to your superiors, if you have any.",
+   "highlight": "if you have any",
+   "source": "Advice to Youth speech, Boston (15 April 1882)",
+   "photo": 0,
+   "mood": "playful"
+  },
+  {
+   "id": "mark-twain-2",
+   "person": "mark-twain",
+   "text": "All you need in this life is ignorance and confidence, and then Success is sure.",
+   "highlight": "ignorance and confidence",
+   "source": "Letter to Cordelia Welsh Foote (2 December 1887)",
+   "photo": 1,
+   "mood": "playful"
+  },
+  {
+   "id": "mark-twain-3",
+   "person": "mark-twain",
+   "text": "If you tell the truth you don't have to remember anything.",
+   "highlight": "tell the truth",
+   "source": "Mark Twain's Notebook (1894)",
+   "photo": 0,
+   "mood": "playful"
+  },
+  {
+   "id": "mark-twain-4",
+   "person": "mark-twain",
+   "text": "Always do right. This will gratify some people, and astonish the rest.",
+   "highlight": "astonish the rest",
+   "source": "To the Young People's Society, Brooklyn (16 February 1901)",
+   "photo": 1,
+   "mood": "playful"
+  },
+  {
+   "id": "mark-twain-5",
+   "person": "mark-twain",
+   "text": "Thunder is good, thunder is impressive; but it is lightning that does the work.",
+   "highlight": "lightning that does the work",
+   "source": "Letter (1908)",
+   "photo": 0,
+   "mood": "epic"
+  },
+  {
+   "id": "booker-t-washington-1",
+   "person": "booker-t-washington",
+   "text": "The world cares very little what you or I know, but it does care a great deal about what you or I do.",
+   "highlight": "what you or I do",
+   "source": "Address in Boston (30 July 1903)",
+   "photo": 0,
+   "mood": "driving"
+  },
+  {
+   "id": "booker-t-washington-2",
+   "person": "booker-t-washington",
+   "text": "Nothing ever comes to me, that is worth having, except as the result of hard work.",
+   "highlight": "hard work",
+   "source": "Up From Slavery (1901)",
+   "photo": 1,
+   "mood": "driving"
+  },
+  {
+   "id": "booker-t-washington-3",
+   "person": "booker-t-washington",
+   "text": "The best way to lift one's self up is to help someone else.",
+   "highlight": "help someone else",
+   "source": "The Story of My Life and Work (1900)",
+   "photo": 0,
+   "mood": "uplifting"
+  },
+  {
+   "id": "booker-t-washington-4",
+   "person": "booker-t-washington",
+   "text": "Few things can help an individual more than to place responsibility on him, and to let him know that you trust him.",
+   "highlight": "you trust him",
+   "source": "Up From Slavery (1901)",
+   "photo": 1,
+   "mood": "uplifting"
+  },
+  {
+   "id": "ralph-waldo-emerson-1",
+   "person": "ralph-waldo-emerson",
+   "text": "We are always getting ready to live, but never living.",
+   "highlight": "never living",
+   "source": "Journals (12 April 1834)",
+   "photo": 0,
+   "mood": "reflective"
+  },
+  {
+   "id": "ralph-waldo-emerson-2",
+   "person": "ralph-waldo-emerson",
+   "text": "All the great speakers were bad speakers at first.",
+   "highlight": "bad speakers at first",
+   "source": "The Conduct of Life (1860)",
+   "photo": 0,
+   "mood": "uplifting"
+  },
+  {
+   "id": "ralph-waldo-emerson-3",
+   "person": "ralph-waldo-emerson",
+   "text": "Money often costs too much.",
+   "highlight": "costs too much",
+   "source": "The Conduct of Life (1860)",
+   "photo": 0,
+   "mood": "calm"
+  },
+  {
+   "id": "ralph-waldo-emerson-4",
+   "person": "ralph-waldo-emerson",
+   "text": "Our chief want in life is somebody who shall make us do what we can.",
+   "highlight": "make us do what we can",
+   "source": "The Conduct of Life (1860)",
+   "photo": 0,
+   "mood": "uplifting"
+  },
+  {
+   "id": "charles-darwin-1",
+   "person": "charles-darwin",
+   "text": "A man who dares to waste one hour of time has not discovered the value of life.",
+   "highlight": "the value of life",
+   "source": "Letter to Susan Darwin (4 August 1836)",
+   "photo": 0,
+   "mood": "reflective"
+  },
+  {
+   "id": "charles-darwin-2",
+   "person": "charles-darwin",
+   "text": "I love fools' experiments. I am always making them.",
+   "highlight": "fools' experiments",
+   "source": "Recalled by E. Ray Lankester",
+   "photo": 1,
+   "mood": "playful"
+  },
+  {
+   "id": "dwight-d-eisenhower-1",
+   "person": "dwight-d-eisenhower",
+   "text": "What counts is not necessarily the size of the dog in the fight — it's the size of the fight in the dog.",
+   "highlight": "the size of the fight in the dog",
+   "source": "Remarks in Washington (31 January 1958)",
+   "photo": 0,
+   "mood": "epic"
+  },
+  {
+   "id": "franklin-d-roosevelt-1",
+   "person": "franklin-d-roosevelt",
+   "text": "Happiness lies not in the mere possession of money; it lies in the joy of achievement, in the thrill of creative effort.",
+   "highlight": "the joy of achievement",
+   "source": "First Inaugural Address (1933)",
+   "photo": 0,
+   "mood": "uplifting"
+  },
+  {
+   "id": "franklin-d-roosevelt-2",
+   "person": "franklin-d-roosevelt",
+   "text": "Repetition does not transform a lie into a truth.",
+   "highlight": "a lie into a truth",
+   "source": "Radio address (26 October 1939)",
+   "photo": 0,
+   "mood": "reflective"
+  },
+  {
+   "id": "steve-jobs-7",
+   "person": "steve-jobs",
+   "text": "Do you want to spend the rest of your life selling sugared water or do you want a chance to change the world?",
+   "highlight": "change the world",
+   "source": "To John Sculley, quoted in Odyssey (1987)",
+   "photo": 0,
+   "mood": "epic"
+  },
+  {
+   "id": "steve-jobs-8",
+   "person": "steve-jobs",
+   "text": "Sometimes when you innovate, you make mistakes. It is best to admit them quickly, and get on with improving your other innovations.",
+   "highlight": "admit them quickly",
+   "source": "Quoted in The Journey Is the Reward (1988)",
+   "photo": 1,
+   "mood": "driving"
+  },
+  {
+   "id": "steve-jobs-9",
+   "person": "steve-jobs",
+   "text": "What a computer is to me is it's the most remarkable tool that we have ever come up with. It's the equivalent of a bicycle for our minds.",
+   "highlight": "a bicycle for our minds",
+   "source": "Memory and Imagination (1991)",
+   "photo": 2,
+   "mood": "wonder"
+  },
+  {
+   "id": "steve-jobs-10",
+   "person": "steve-jobs",
+   "text": "We used to dream about this stuff. Now we get to build it. It's pretty great.",
+   "highlight": "Now we get to build it",
+   "source": "Apple WWDC keynote (June 2004)",
+   "photo": 0,
+   "mood": "uplifting"
+  },
+  {
+   "id": "elon-musk-5",
+   "person": "elon-musk",
+   "text": "All designs are wrong, it's just a matter of how wrong.",
+   "highlight": "a matter of how wrong",
+   "source": "Starbase tour with Tim Dodd (30 July 2021)",
+   "photo": 1,
+   "mood": "driving"
+  },
+  {
+   "id": "bill-gates-3",
+   "person": "bill-gates",
+   "text": "People will say a lot of things about me when I die, but I am determined that \"he died rich\" will not be one of them.",
+   "highlight": "\"he died rich\"",
+   "source": "Gates Notes (8 May 2025)",
+   "photo": 0,
+   "mood": "reflective"
+  },
+  {
+   "id": "warren-buffett-7",
+   "person": "warren-buffett",
+   "text": "Our favorite holding period is forever.",
+   "highlight": "forever",
+   "source": "1988 Chairman's Letter",
+   "photo": 0,
+   "mood": "calm"
+  },
+  {
+   "id": "warren-buffett-8",
+   "person": "warren-buffett",
+   "text": "We've done better by avoiding dragons than by slaying them.",
+   "highlight": "avoiding dragons",
+   "source": "Quoted in My Warren Buffett Bible (2015)",
+   "photo": 0,
+   "mood": "playful"
+  },
+  {
+   "id": "warren-buffett-9",
+   "person": "warren-buffett",
+   "text": "Criticize by category — praise by name.",
+   "highlight": "praise by name",
+   "source": "CNBC interview (25 February 2019)",
+   "photo": 0,
+   "mood": "calm"
+  },
+  {
+   "id": "warren-buffett-10",
+   "person": "warren-buffett",
+   "text": "Risk comes from not knowing what you are doing.",
+   "highlight": "not knowing what you are doing",
+   "source": "Quoted in My Warren Buffett Bible (2015)",
+   "photo": 0,
+   "mood": "driving"
+  },
+  {
+   "id": "warren-buffett-11",
+   "person": "warren-buffett",
+   "text": "You only have to do a very few things right in your life so long as you don't do too many things wrong.",
+   "highlight": "a very few things right",
+   "source": "Quoted in My Warren Buffett Bible (2015)",
+   "photo": 0,
+   "mood": "calm"
+  },
+  {
+   "id": "charlie-munger-3",
+   "person": "charlie-munger",
+   "text": "Show me the incentive and I will show you the outcome.",
+   "highlight": "Show me the incentive",
+   "source": "Attributed, via Wikiquote",
+   "photo": 0,
+   "mood": "driving"
+  },
+  {
+   "id": "satya-nadella-2",
+   "person": "satya-nadella",
+   "text": "My successes are built on learning from failures.",
+   "highlight": "learning from failures",
+   "source": "Quoted by BGR (29 December 2015)",
+   "photo": 0,
+   "mood": "uplifting"
+  },
+  {
+   "id": "muhammad-ali-3",
+   "person": "muhammad-ali",
+   "text": "Age is whatever you think it is. You are as old as you think you are.",
+   "highlight": "whatever you think it is",
+   "source": "Quoted in Jet magazine (August 1992)",
+   "photo": 0,
+   "mood": "playful"
+  },
+  {
+   "id": "albert-einstein-5",
+   "person": "albert-einstein",
+   "text": "Only a life lived for others is a life worthwhile.",
+   "highlight": "lived for others",
+   "source": "The New York Times (20 June 1932)",
+   "photo": 0,
+   "mood": "calm"
+  },
+  {
+   "id": "albert-einstein-6",
+   "person": "albert-einstein",
+   "text": "Do not worry about your difficulties in Mathematics. I can assure you mine are still greater.",
+   "highlight": "mine are still greater",
+   "source": "Letter to Barbara Lee Wilson (7 January 1943)",
+   "photo": 1,
+   "mood": "playful"
+  },
+  {
+   "id": "albert-einstein-7",
+   "person": "albert-einstein",
+   "text": "Only daring speculation can lead us further and not accumulation of facts.",
+   "highlight": "daring speculation",
+   "source": "Letter to Michele Besso (8 October 1952)",
+   "photo": 0,
+   "mood": "wonder"
+  },
+  {
+   "id": "albert-einstein-8",
+   "person": "albert-einstein",
+   "text": "Never do anything against conscience even if the state demands it.",
+   "highlight": "conscience",
+   "source": "Quoted in Albert Einstein: Philosopher-Scientist (1949)",
+   "photo": 1,
+   "mood": "reflective"
+  },
+  {
+   "id": "nelson-mandela-4",
+   "person": "nelson-mandela",
+   "text": "There is nothing like returning to a place that remains unchanged to find the ways in which you yourself have altered.",
+   "highlight": "you yourself have altered",
+   "source": "Long Walk to Freedom",
+   "photo": 0,
+   "mood": "reflective"
+  },
+  {
+   "id": "nelson-mandela-5",
+   "person": "nelson-mandela",
+   "text": "If you want to make peace with your enemy, you have to work with your enemy. Then he becomes your partner.",
+   "highlight": "he becomes your partner",
+   "source": "Long Walk to Freedom",
+   "photo": 0,
+   "mood": "calm"
+  },
+  {
+   "id": "nelson-mandela-6",
+   "person": "nelson-mandela",
+   "text": "To be free is not merely to cast off one’s chains, but to live in a way that respects and enhances the freedom of others.",
+   "highlight": "the freedom of others",
+   "source": "Long Walk to Freedom",
+   "photo": 0,
+   "mood": "epic"
+  },
+  {
+   "id": "nelson-mandela-7",
+   "person": "nelson-mandela",
+   "text": "Any man that tries to rob me of my dignity will lose.",
+   "highlight": "my dignity",
+   "source": "Long Walk to Freedom",
+   "photo": 0,
+   "mood": "epic"
+  },
+  {
+   "id": "theodore-roosevelt-3",
+   "person": "theodore-roosevelt",
+   "text": "I have a perfect horror of words that are not backed up by deeds.",
+   "highlight": "deeds",
+   "source": "Speech at Oyster Bay, New York (7 July 1915)",
+   "photo": 0,
+   "mood": "driving"
+  },
+  {
+   "id": "theodore-roosevelt-4",
+   "person": "theodore-roosevelt",
+   "text": "We cannot avoid meeting great issues. All that we can determine for ourselves is whether we shall meet them well or ill.",
+   "highlight": "well or ill",
+   "source": "The Strenuous Life (1900)",
+   "photo": 1,
+   "mood": "epic"
+  },
+  {
+   "id": "theodore-roosevelt-5",
+   "person": "theodore-roosevelt",
+   "text": "We shall make mistakes; and if we let these mistakes frighten us from our work we shall show ourselves weaklings.",
+   "highlight": "We shall make mistakes",
+   "source": "The Strenuous Life (1900)",
+   "photo": 0,
+   "mood": "epic"
+  },
+  {
+   "id": "marie-curie-3",
+   "person": "marie-curie",
+   "text": "All my life through, the new sights of Nature made me rejoice like a child.",
+   "highlight": "rejoice like a child",
+   "source": "Pierre Curie (1923)",
+   "photo": 0,
+   "mood": "wonder"
+  },
+  {
+   "id": "grace-hopper-3",
+   "person": "grace-hopper",
+   "text": "I've always been more interested in the future than in the past.",
+   "highlight": "the future",
+   "source": "Quoted in Reader's Digest (October 1994)",
+   "photo": 0,
+   "mood": "wonder"
+  },
+  {
+   "id": "richard-feynman-4",
+   "person": "richard-feynman",
+   "text": "The imagination of nature is far, far greater than the imagination of man.",
+   "highlight": "The imagination of nature",
+   "source": "The Value of Science (1955)",
+   "photo": 0,
+   "mood": "wonder"
+  },
+  {
+   "id": "richard-feynman-5",
+   "person": "richard-feynman",
+   "text": "Do not read so much, look about you and think of what you see there.",
+   "highlight": "look about you",
+   "source": "Letter to Ashok Arora (4 January 1967)",
+   "photo": 0,
+   "mood": "calm"
+  },
+  {
+   "id": "richard-feynman-6",
+   "person": "richard-feynman",
+   "text": "The fact that you are not sure means that it is possible that there is another way someday.",
+   "highlight": "another way someday",
+   "source": "The Meaning of It All (1999)",
+   "photo": 0,
+   "mood": "wonder"
+  },
+  {
+   "id": "benjamin-franklin-2",
+   "person": "benjamin-franklin",
+   "text": "If you desire many things, many things will seem but a few.",
+   "highlight": "but a few",
+   "source": "Poor Richard's Almanack (1736)",
+   "photo": 0,
+   "mood": "calm"
+  },
+  {
+   "id": "benjamin-franklin-3",
+   "person": "benjamin-franklin",
+   "text": "There never was a good war or a bad peace.",
+   "highlight": "a bad peace",
+   "source": "Letter to Josiah Quincy (11 September 1783)",
+   "photo": 0,
+   "mood": "reflective"
+  },
+  {
+   "id": "benjamin-franklin-4",
+   "person": "benjamin-franklin",
+   "text": "Love your Enemies, for they tell you your Faults.",
+   "highlight": "your Faults",
+   "source": "Poor Richard's Almanack (1756)",
+   "photo": 0,
+   "mood": "playful"
+  },
+  {
+   "id": "maya-angelou-3",
+   "person": "maya-angelou",
+   "text": "You can’t use up creativity. The more you use, the more you have.",
+   "highlight": "the more you have",
+   "source": "Conversations with Maya Angelou (1989)",
+   "photo": 0,
+   "mood": "uplifting"
+  },
+  {
+   "id": "sam-altman-9",
+   "person": "sam-altman",
+   "text": "The market doesn't care how hard you work—it only cares if you do the right things.",
+   "highlight": "the right things",
+   "source": "Startup Playbook (2015)",
+   "photo": 2,
+   "mood": "driving"
+  },
+  {
+   "id": "sam-altman-10",
+   "person": "sam-altman",
+   "text": "I have never, not once, seen a slow-moving founder be really successful.",
+   "highlight": "slow-moving founder",
+   "source": "Startup Playbook (2015)",
+   "photo": 0,
+   "mood": "driving"
+  },
+  {
+   "id": "paul-graham-8",
+   "person": "paul-graham",
+   "text": "Great things are almost always made in successive versions.",
+   "highlight": "successive versions",
+   "source": "How to Do Great Work (2023)",
+   "photo": 0,
+   "mood": "uplifting"
+  },
+  {
+   "id": "paul-graham-9",
+   "person": "paul-graham",
+   "text": "Work with people you want to become like, because you will.",
+   "highlight": "because you will",
+   "source": "How to Do Great Work (2023)",
+   "photo": 0,
+   "mood": "uplifting"
   }
  ]
 }
