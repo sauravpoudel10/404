@@ -11,7 +11,15 @@
   "Crusade",
   "Fanfare for Space",
   "Constancy Part Two",
-  "Magistar"
+  "Magistar",
+  "Strength of the Titans",
+  "Undaunted",
+  "The Descent",
+  "All This",
+  "Industrial Revolution",
+  "Long Road Ahead",
+  "At Launch",
+  "Hiding Your Reality"
  ],
  "uplifting": [
   "Inspired",
@@ -23,7 +31,14 @@
   "Angel Share",
   "Life of Riley",
   "Odyssey",
-  "Neon Laser Horizon"
+  "Neon Laser Horizon",
+  "Super Power Cool Dude",
+  "Finding Movement",
+  "Porch Swing Days - faster",
+  "Second Coming - no percussion",
+  "Wholesome",
+  "Who Likes to Party",
+  "Procession of the King"
  ],
  "driving": [
   "Brain Dance",
@@ -34,7 +49,13 @@
   "Thinking Out Loud",
   "Deep Haze",
   "Realizer",
-  "Neo Western"
+  "Neo Western",
+  "Twisting",
+  "Outfoxing the Fox",
+  "Loopster",
+  "Impact Allegretto",
+  "Funkorama",
+  "Movement Proposition"
  ],
  "calm": [
   "Dream Culture",
@@ -43,7 +64,12 @@
   "Late Night Radio",
   "Perspectives",
   "Limit 70",
-  "Crinoline Dreams"
+  "Crinoline Dreams",
+  "Energizing",
+  "Sincerely",
+  "Senbazuru",
+  "Water Droplets on the River",
+  "Vibing Over Venus"
  ],
  "reflective": [
   "Bittersweet",
@@ -53,7 +79,11 @@
   "Promises to Keep",
   "Dreams Become Real",
   "Disquiet",
-  "On the Shore"
+  "On the Shore",
+  "Gymnopedie No. 2",
+  "Past Sadness",
+  "Shores of Avalon",
+  "One Sly Move"
  ],
  "wonder": [
   "Floating Cities",
@@ -62,7 +92,13 @@
   "Enchanted Journey",
   "Ether Vox",
   "Soaring",
-  "Ascending the Vale"
+  "Ascending the Vale",
+  "Dream Catcher",
+  "Envision",
+  "Living Voyage",
+  "Unwritten Return",
+  "Impact Lento",
+  "Impact Prelude"
  ],
  "playful": [
   "Wagon Wheel",
@@ -71,6 +107,42 @@
   "Vivacity",
   "Funky Chunk",
   "Two Finger Johnny",
-  "Sneaky Snitch"
+  "Sneaky Snitch",
+  "On My Way",
+  "Rainbows",
+  "Screen Saver"
+ ],
+ "tech": [
+  "Mesmerizing Galaxy",
+  "Ethernight Club",
+  "Newer Wave",
+  "Raving Energy",
+  "Fantasia Fantasia",
+  "Werq",
+  "Getting it Done",
+  "Miami Nights - Extended Theme",
+  "Jerry Five",
+  "Laser Groove",
+  "Chill Wave",
+  "Killing Time",
+  "Cipher",
+  "Galactic Rap",
+  "Space Jazz",
+  "Aerosol of my Love"
+ ],
+ "tense": [
+  "I Can Feel it Coming",
+  "River of Io",
+  "Industrial Cinematic",
+  "Rynos Theme",
+  "Minima",
+  "Invariance",
+  "Constancy Part One",
+  "Decisions",
+  "Rising",
+  "Stay the Course",
+  "Man Down",
+  "Gloom Horizon",
+  "Prelude and Action"
  ]
 }

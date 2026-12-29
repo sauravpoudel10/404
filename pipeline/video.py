@@ -44,6 +44,12 @@ LIBRARY = AUDIO_DIR / "library.json"
 DEFAULT_MOOD = "driving"
 FADE_IN = 0.03       # the excerpt opens on a hit; only take the click off it
 FADE_OUT = 1.1
+CEILING = "alimiter=limit=0.84:level=disabled"   # headroom for the AAC encode
+
+# Carousel slides. Meta offers no way to put music on a picture, so each slide
+# goes up as a still video and Instagram plays it as the reader lands on it.
+SLIDE_SECONDS = 8
+SEGMENTS = 3         # an excerpt is 24s: each slide carries on from the last
 
 
 def build_frame(card_jpeg: bytes) -> Image.Image:
@@ -98,6 +104,38 @@ def credit(track: dict, site: bool = True) -> str:
     return f"Music: \u201c{track['title']}\u201d by {track['artist']}{where}, {track['license']}, excerpt"
 
 
+def render_slides(jpegs: list[bytes], track: dict) -> list[bytes]:
+    """Each slide as an MP4 at its own size, the music running on across them.
+
+    Text has to stay as sharp as the picture version, hence the low CRF.
+    """
+    out = []
+    with tempfile.TemporaryDirectory() as tmp:
+        still, clip = Path(tmp) / "slide.jpg", Path(tmp) / "slide.mp4"
+        for i, jpeg in enumerate(jpegs):
+            still.write_bytes(jpeg)
+            _ffmpeg(["-loop", "1", "-framerate", str(FPS), "-i", str(still),
+                     "-ss", str((i % SEGMENTS) * SLIDE_SECONDS),
+                     "-i", str(AUDIO_DIR / track["file"]),
+                     "-af", (f"afade=t=in:st=0:d={FADE_IN if i == 0 else 0.25},"
+                             f"afade=t=out:st={SLIDE_SECONDS - 0.7}:d=0.7,{CEILING},apad"),
+                     "-t", str(SLIDE_SECONDS),
+                     "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2",
+                     "-vf", "scale=out_color_matrix=bt709", "-colorspace", "bt709",
+                     "-c:v", "libx264", "-preset", "medium", "-crf", "15",
+                     "-tune", "stillimage", "-pix_fmt", "yuv420p",
+                     "-movflags", "+faststart", str(clip)])
+            out.append(clip.read_bytes())
+    return out
+
+
+def _ffmpeg(args: list[str]) -> None:
+    proc = subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", *args],
+                          capture_output=True, text=True)
+    if proc.returncode != 0:
+        raise RuntimeError(f"ffmpeg failed:\n{proc.stderr[-1500:]}")
+
+
 def render_reel(card_jpeg: bytes, track: dict | None = None) -> bytes:
     """Return an H.264 MP4 of the card, ready for Instagram Reels."""
     frame = build_frame(card_jpeg)
@@ -107,15 +145,14 @@ def render_reel(card_jpeg: bytes, track: dict | None = None) -> bytes:
         still, out = tmp / "frame.png", tmp / "reel.mp4"
         frame.save(still)
 
-        cmd = [imageio_ffmpeg.get_ffmpeg_exe(), "-y",
-               "-loop", "1", "-framerate", str(FPS), "-i", str(still)]
+        cmd = ["-loop", "1", "-framerate", str(FPS), "-i", str(still)]
 
         if track is not None:
             print(f"  music: {track['title']} ({track['mood']})")
             cmd += ["-i", str(AUDIO_DIR / track["file"]),
                     "-af", (f"afade=t=in:st=0:d={FADE_IN},"
                             f"afade=t=out:st={DURATION - FADE_OUT}:d={FADE_OUT},"
-                            "apad"),
+                            f"{CEILING},apad"),
                     "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2"]
         else:
             # Instagram has historically rejected videos with no audio stream
@@ -130,7 +167,5 @@ def render_reel(card_jpeg: bytes, track: dict | None = None) -> bytes:
                 "-movflags", "+faststart",      # metadata first, so IG can stream it
                 "-shortest", str(out)]
 
-        proc = subprocess.run(cmd, capture_output=True, text=True)
-        if proc.returncode != 0:
-            raise RuntimeError(f"ffmpeg failed:\n{proc.stderr[-1500:]}")
+        _ffmpeg(cmd)
         return out.read_bytes()

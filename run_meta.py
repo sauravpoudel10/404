@@ -20,8 +20,8 @@ sys.stderr.reconfigure(encoding="utf-8", errors="replace")
 
 from datetime import datetime, timezone  # noqa: E402
 
-from pipeline import (assets, cards, carousel, feeds, meta, quotes,  # noqa: E402
-                      science, text, trends, venture, video, x)
+from pipeline import (assets, cards, carousel, feeds, meta, moods,  # noqa: E402
+                      quotes, science, text, trends, venture, video, x)
 
 # Minimum spacing between posts. The loop checks far more often; this is what
 # actually sets the cadence. 21 a day is one every 68 minutes; 62 because
@@ -30,31 +30,30 @@ MIN_GAP_MINUTES = 62
 
 # One cycle of 21, a day's worth. The beat for each slot (7 quotes, 6 funding,
 # 4 science, 4 trending) is in feeds.ROTATION at the same index. Funding and
-# science slots are carousels. The True slots are Reels on Instagram, four. Style and
-# format are laid out together rather than alternated independently, because
-# independent alternation locks them: every Reel ends up in one design and
-# every feed post in another. Here each design appears in both formats.
+# science slots are carousels. True means a Reel: every single-card post is one,
+# because Meta has no way to attach music to a picture. Carousels get theirs by
+# going up as video slides (see build_music).
 SLOT_PATTERN = [
     ("poster", True),      # 0  trending
-    ("quote", False),      # 1
+    ("quote", True),       # 1
     ("carousel", False),   # 2  powered by aethvra
     ("science", False),    # 3
     ("quote", True),       # 4
     ("carousel", False),   # 5  powered by editsz
-    ("classic", False),    # 6  trending
-    ("quote", False),      # 7
+    ("classic", True),     # 6  trending
+    ("quote", True),       # 7
     ("carousel", False),   # 8  powered by aethvra
     ("science", False),    # 9
     ("quote", True),       # 10
     ("carousel", False),   # 11 powered by editsz
-    ("feature", False),    # 12 trending
-    ("quote", False),      # 13
+    ("feature", True),     # 12 trending
+    ("quote", True),       # 13
     ("carousel", False),   # 14 powered by aethvra
     ("science", False),    # 15
     ("quote", True),       # 16
     ("carousel", False),   # 17 powered by editsz
-    ("poster", False),     # 18 trending
-    ("quote", False),      # 19
+    ("poster", True),      # 18 trending
+    ("quote", True),       # 19
     ("science", False),    # 20
 ]
 assert len(SLOT_PATTERN) == len(feeds.ROTATION)
@@ -129,7 +128,7 @@ def build_card(slot, style, slot_reel, seen, args, history=()):
     mp4 = None
     if as_reel:
         print("→ rendering reel (1080x1920 MP4)")
-        track = video.pick_track(content.get("mood"), history)
+        track = video.pick_track(moods.choose(content, style), history)
         mp4 = video.render_reel(jpeg, track)
         content["track"] = track
         print(f"  {len(mp4) / 1024:.0f} KB MP4")
@@ -167,7 +166,22 @@ def build_quote(slot, as_reel, history):
     return card, content, jpeg, mp4
 
 
-def build_carousel(slot, seen, args, extra=False):
+def build_music(content, slides, style, history):
+    """The slides again as videos with music, or [] to post plain pictures."""
+    try:
+        track = video.pick_track(moods.choose(content, style), history)
+        if not track:
+            return []
+        print(f"→ adding music: {track['title']} ({track['mood']})")
+        clips = video.render_slides(slides, track)
+        content["track"] = track
+        return clips
+    except Exception as e:
+        print(f"  no music on these slides ({type(e).__name__}: {e})")
+        return []
+
+
+def build_carousel(slot, seen, args, extra=False, history=()):
     """Write, render and host a funding carousel.
 
     `extra` marks an on-demand carousel: no powered-by credit (those are
@@ -186,16 +200,18 @@ def build_carousel(slot, seen, args, extra=False):
     image_status = dict(cards.automate.IMAGE_STATUS)
     print(f"  {len(slides)} slides, photo via {image_status['source'] or '?'}")
 
+    content["clips"] = build_music(content, slides, "carousel", history)
     print("→ publishing to GitHub Pages")
     card = assets.publish_card(slides[0], content, style="carousel", slot=slot,
                                image=image_status, slides=slides[1:],
-                               extra=extra)
+                               extra=extra,
+                               track=(content.get("track") or {}).get("file"))
     for url in card["slides"]:
         print(f"  {url}")
     return card, content, slides
 
 
-def build_science(slot, seen, args):
+def build_science(slot, seen, args, history=()):
     """Write, render and host a science explainer. One generated image."""
     print(f"→ slot {slot}/{len(SLOT_PATTERN)}: science explainer")
     content = science.find_story(seen)
@@ -207,9 +223,11 @@ def build_science(slot, seen, args):
     image_status = dict(cards.automate.IMAGE_STATUS)
     print(f"  {len(slides)} slides, photo via {image_status['source'] or '?'}")
 
+    content["clips"] = build_music(content, slides, "science", history)
     print("→ publishing to GitHub Pages")
     card = assets.publish_card(slides[0], content, style="science", slot=slot,
-                               image=image_status, slides=slides[1:])
+                               image=image_status, slides=slides[1:],
+                               track=(content.get("track") or {}).get("file"))
     for url in card["slides"]:
         print(f"  {url}")
     return card, content, slides
@@ -265,19 +283,20 @@ def main():
         n = len(SLOT_PATTERN)
         slot = next(i % n for i in range(slot, slot + n) if feeds.is_venture(i % n))
         style = "carousel"
-        card, content, slides = build_carousel(slot, seen, args, extra=True)
+        card, content, slides = build_carousel(slot, seen, args, extra=True,
+                                               history=history)
         mp4, jpeg, as_reel = None, slides[0], False
     elif style in ("carousel", "science"):
         build = build_carousel if style == "carousel" else build_science
         try:
-            card, content, slides = build(slot, seen, args)
+            card, content, slides = build(slot, seen, args, history=history)
             mp4, jpeg, as_reel = None, slides[0], False
         except Exception as e:
             # The rotation only moves on when something is posted, so a slot
             # that cannot be filled (a holiday week with no news, a dead
             # feed) would stop every post after it. A quote takes its place.
             print(f"  no {style} post ({type(e).__name__}: {e}); posting a quote")
-            style, as_reel = "quote", False
+            style, as_reel = "quote", True
             card, content, jpeg, mp4 = build_quote(slot, as_reel, history)
     elif style == "quote":
         as_reel = slot_reel if args.mode == "auto" else args.mode == "reel"
@@ -305,22 +324,27 @@ def main():
     # science carousels alone carry a short tag line, on Instagram and Facebook only.
     caption = text.sanitize(content["caption"])
     tagged = "\n\n".join(p for p in (caption, content.get("hashtags")) if p)
-    # A Reel's music is CC BY, so the Reel's own caption has to credit it.
-    # Facebook gets the still, which has no music.
-    track = content.get("track") if mp4 else None
+    # The music is CC BY, so whatever carries it has to credit it. Pictures
+    # (Facebook albums, carousels on X) have none and don't.
+    track = content.get("track")
     reel_caption = x_reel_caption = caption
+    music_tagged = tagged
     if track:
         reel_caption += "\n\n" + video.credit(track)
+        music_tagged = "\n\n".join(
+            p for p in (reel_caption, content.get("hashtags")) if p)
         x_reel_caption += "\n\n" + video.credit(track, site=False)
     posted, failures = {}, []
 
-    # Instagram and X both alternate image/video by slot; Facebook always
-    # gets the square image. Meta fetches by URL, X takes raw bytes.
+    # Single cards are Reels everywhere. Carousels carry music on Instagram
+    # only: a Facebook album cannot mix in videos, so it stays pictures.
     if card.get("slides"):
         # X takes four images; on five slides keep the ending, not the detail.
         x_slides = slides if len(slides) <= 4 else slides[:3] + slides[-1:]
         targets = [
-            ("instagram", lambda: meta.post_instagram_carousel(urls, tagged)),
+            ("instagram", lambda: meta.post_instagram_carousel(
+                urls, tagged, videos=content.get("clips"),
+                video_caption=music_tagged)),
             ("facebook", lambda: meta.post_facebook_album(urls, tagged)),
             ("x", lambda: x.post_card(caption, jpegs=x_slides)),
         ]
@@ -329,7 +353,9 @@ def main():
             ("instagram",
              (lambda: meta.post_instagram_reel(card["video_url"], reel_caption)) if as_reel
              else (lambda: meta.post_instagram(card["url"], caption))),
-            ("facebook", lambda: meta.post_facebook(card["url"], caption)),
+            ("facebook",
+             (lambda: meta.post_facebook_reel(mp4, reel_caption, card["url"], caption))
+             if as_reel else (lambda: meta.post_facebook(card["url"], caption))),
             ("x",
              (lambda: x.post_card(x_reel_caption, mp4=mp4)) if as_reel
              else (lambda: x.post_card(caption, jpeg=jpeg))),

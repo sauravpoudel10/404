@@ -1,14 +1,19 @@
 # Reel audio
 
-Seven-second excerpts, each filed under a mood: `epic`, `uplifting`,
-`driving`, `calm`, `reflective`, `wonder`, `playful`. Every quote in
-`quotes/bank.json` names the mood it wants, and `pipeline/video.py` plays the
-track of that mood that has been quiet the longest. A trending Reel uses
-`driving`.
+24-second excerpts, each filed under a mood: `epic`, `uplifting`, `driving`,
+`calm`, `reflective`, `wonder`, `playful`, `tech`, `tense`. Quotes name their
+mood in `quotes/bank.json`; for everything else `pipeline/moods.py` reads the
+finished post and picks one. The track of that mood that has been quiet the
+longest is used.
+
+Meta has no way to attach music to a picture, so single cards go out as Reels
+(the first 7 seconds) and carousel slides as 8-second still videos, the music
+carrying on from slide to slide. Facebook albums and X carousels can't do
+this and stay as pictures.
 
 The music is by Kevin MacLeod (https://incompetech.com), licensed under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes made: cut
-to 7.6 seconds and levelled, then faded in the Reel. The licence requires a
+to 24 seconds and levelled, then faded in the Reel. The licence requires a
 credit, so the Reel's caption carries one automatically. Don't remove it.
 
 ## Changing the music

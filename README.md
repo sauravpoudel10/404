@@ -13,15 +13,14 @@ X mirrors Instagram's format: video on Reel slots, image otherwise. The hourly
 tweets are text-only and come from a pool of 24 built by a single model call
 each day, so 24 posts cost one API call rather than 24.
 
-Instagram alternates format by slot: even-4 hours (00, 04, 08, 12, 16, 20 UTC)
-publish a **Reel**, the rest publish a **feed post** — six of each per day.
-Facebook always gets the square image. Override with `--mode reel|post`.
+Every single card is a **Reel** on Instagram and Facebook. Funding and science
+posts are carousels, whose slides are short videos with music on Instagram.
 
 Reels are video-only, so the square card is composed onto a blurred 1080x1920
 backdrop and encoded to a 7-second H.264 MP4 (`pipeline/video.py`). ffmpeg
 ships with the `imageio-ffmpeg` wheel — nothing to install.
 
-Each Reel plays a short excerpt that matches the mood of its quote, from the
+Each Reel plays a short excerpt that matches its mood, from the
 library in `audio/`, and credits it in the caption. See `audio/README.md` —
 Instagram's own catalogue is not reachable via the API, and commercial music
 baked into the file gets the Reel muted by Content ID.

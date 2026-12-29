@@ -26,7 +26,8 @@ AUDIO = Path(__file__).resolve().parent.parent / "audio"
 FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
 RATE = 22050
 HOP = 512
-LENGTH = 7.6          # a little over the Reel's 7s
+LENGTH = 7.6          # what is scored and levelled: a little over the Reel's 7s
+KEEP = 24.4           # what is saved: three carousel slides' worth
 TARGET_LUFS = -14.0   # what the platforms normalise to
 PEAK_DB = -1.0
 QUIET = {"calm", "reflective", "wonder"}
@@ -66,7 +67,7 @@ def best_start(y: np.ndarray, quiet: bool) -> float:
     # Middle of the road for quiet moods, near the top for the others.
     want = np.percentile(whole, 70 if quiet else 97)
     best, at = -1e9, 0
-    for i in range(s(3), len(whole) - s(4)):
+    for i in range(s(3), min(len(whole) - s(4), n - s(KEEP + 0.5))):
         if flux[i] < 1.0 or flux[i] < flux[max(0, i - 4):i + 5].max():
             continue
         part = db[i:i + span]
@@ -106,10 +107,10 @@ def main():
             out = f"{mood}-{slug(title)}.m4a"
             subprocess.run(
                 [FFMPEG, "-v", "error", "-y", "-ss", f"{start:.3f}", "-t",
-                 str(LENGTH), "-i", str(src), "-map_metadata", "-1", "-vn", "-af",
+                 str(KEEP), "-i", str(src), "-map_metadata", "-1", "-vn", "-af",
                  f"volume={gain:.2f}dB,alimiter=limit={10 ** (PEAK_DB / 20):.3f}"
                  ":level=disabled:attack=3:release=80",
-                 "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2",
+                 "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2",
                  str(AUDIO / out)], check=True)
             tracks.append({"file": out, "title": title, "artist": "Kevin MacLeod",
                            "mood": mood, "license": "CC BY 4.0",

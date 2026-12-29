@@ -139,25 +139,30 @@ def post_facebook(image_url: str, caption: str) -> str:
     return published.get("post_id") or published["id"]
 
 
-def post_instagram_carousel(image_urls: list[str], caption: str) -> str:
-    """Publish 2-10 images as one carousel post.
+def _upload(url: str, data: bytes, token: str) -> None:
+    """Send a video's bytes straight to Meta, so it needs no hosting."""
+    resp = requests.post(url, data=data, timeout=180, headers={
+        "Authorization": f"OAuth {token}", "offset": "0",
+        "file_size": str(len(data))})
+    if resp.status_code != 200 or not resp.json().get("success"):
+        raise RuntimeError(f"Meta video upload failed ({resp.status_code}): "
+                           f"{resp.text[:300]}")
 
-    One container per image (flagged as a carousel item), each polled until
-    Meta has fetched it, then a CAROUSEL container naming them as children,
-    polled again, then published.
-    """
-    token = config.META_TOKEN()
+
+def _carousel_container(items: list, caption: str, token: str) -> str:
+    """A CAROUSEL container ready to publish. Items are URLs or MP4 bytes."""
     ig_user = config.IG_USER_ID()
-
     children = []
-    for url in image_urls:
-        child = _post(f"{ig_user}/media", {
-            "image_url": url,
-            "is_carousel_item": "true",
-            "access_token": token,
-        })["id"]
-        _wait_for_container(child, token)
-        children.append(child)
+    for item in items:
+        data = {"is_carousel_item": "true", "access_token": token}
+        if isinstance(item, bytes):
+            child = _post(f"{ig_user}/media", {
+                **data, "media_type": "VIDEO", "upload_type": "resumable"})
+            _upload(child["uri"], item, token)
+        else:
+            child = _post(f"{ig_user}/media", {**data, "image_url": item})
+        _wait_for_container(child["id"], token, timeout=300)
+        children.append(child["id"])
 
     parent = _post(f"{ig_user}/media", {
         "media_type": "CAROUSEL",
@@ -165,13 +170,60 @@ def post_instagram_carousel(image_urls: list[str], caption: str) -> str:
         "caption": caption,
         "access_token": token,
     })["id"]
-    _wait_for_container(parent, token)
+    _wait_for_container(parent, token, timeout=300)
+    return parent
 
-    published = _post(f"{ig_user}/media_publish", {
+
+def post_instagram_carousel(image_urls: list[str], caption: str,
+                            videos: list[bytes] | None = None,
+                            video_caption: str = "") -> str:
+    """Publish 2-10 slides as one carousel post, with music when it can.
+
+    `videos` are the same slides as MP4s. If Instagram will not take them the
+    pictures go up instead -- but only while nothing has been published, so a
+    failure can never put the same post up twice.
+    """
+    token = config.META_TOKEN()
+    parent = None
+    if videos:
+        try:
+            parent = _carousel_container(videos, video_caption or caption, token)
+        except Exception as e:
+            print(f"  slides with music failed ({e}); posting them as pictures")
+    if parent is None:
+        parent = _carousel_container(image_urls, caption, token)
+
+    published = _post(f"{config.IG_USER_ID()}/media_publish", {
         "creation_id": parent,
         "access_token": token,
     })
     return published["id"]
+
+
+def post_facebook_reel(mp4: bytes, caption: str, image_url: str,
+                       image_caption: str) -> str:
+    """Publish a Reel to the Page, or the picture if the upload fails.
+
+    Start, send the bytes, finish. Only the finish call publishes, so falling
+    back is safe up to that point and not after it.
+    """
+    page = config.FB_PAGE_ID()
+    try:
+        token = _page_token()
+        start = _post(f"{page}/video_reels",
+                      {"upload_phase": "start", "access_token": token})
+        _upload(start["upload_url"], mp4, token)
+    except Exception as e:
+        print(f"  Facebook Reel failed ({e}); posting the picture")
+        return post_facebook(image_url, image_caption)
+    _post(f"{page}/video_reels", {
+        "upload_phase": "finish",
+        "video_id": start["video_id"],
+        "video_state": "PUBLISHED",
+        "description": caption,
+        "access_token": token,
+    })
+    return start["video_id"]
 
 
 def post_facebook_album(image_urls: list[str], caption: str) -> str:
