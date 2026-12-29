@@ -1,8 +1,8 @@
 """Science carousels: one discovery or invention, explained in five slides.
 
 Slide 1 is the only picture: a generated photograph with the title set large
-over it. Slides 2-5 are plain paper pages, one idea each in very large type
-with the key phrase marked in green, so they read at phone size and cost
+over it. Slides 2-5 are the funding slides' black fade with no picture, one
+idea each in very large white type with the key phrase in green, so they read at phone size and cost
 nothing to draw. No powered-by credit appears on these.
 
 The story comes from full-text science feeds. A first call ranks headlines, a
@@ -249,7 +249,7 @@ def find_story(exclude_ids: list[str]) -> dict:
 
 # --- drawing it ----------------------------------------------------------------
 W, H, M = carousel.W, carousel.H, 76
-PAPER, INK, MARK = "#F4F3EE", "#0B0D0C", "#B4EE7C"
+INK, GREEN, GREY = "#0B0D0C", carousel.GREEN, "#A9AFAB"
 SBOLD, STEXT = carousel.SBOLD, carousel.STEXT
 SCENE_RULES = (" Vertical 4:5 photograph, realistic, rich colour, strong light, "
                "calm dark area across the lower third. No people, no faces, no "
@@ -280,12 +280,12 @@ def _cover(c: dict, scene: str | None) -> str:
     body += f'<rect y="{fade:.0f}" width="{W}" height="{H - fade:.0f}" fill="url(#fade)"/>'
     body += carousel._tile_404(M, 70, 96)
     body += (f'<rect x="{M}" y="{chip_y:.0f}" width="{chip_w:.0f}" height="62" '
-             f'rx="31" fill="{MARK}"/><text x="{M + 26}" y="{chip_y + 43:.0f}" '
+             f'rx="31" fill="{GREEN}"/><text x="{M + 26}" y="{chip_y + 43:.0f}" '
              f'font-family="{SBOLD}" font-size="34" letter-spacing="2" '
              f'fill="{INK}">{escape(topic)}</text>')
     for i, line in enumerate(lines):
         body += carousel._line_svg(line, M, first + i * step, size, SBOLD,
-                                   {"green": MARK, "white": "#FFFFFF"})
+                                   {"green": GREEN, "white": "#FFFFFF"})
     body += (f'<text x="{M}" y="1272" font-family="{STEXT}" font-size="38" '
              f'fill="#FFFFFF">Swipe to understand it</text>')
     body += _arrow(W - M, 1260, "#FFFFFF", 72)
@@ -296,46 +296,21 @@ def _cover(c: dict, scene: str | None) -> str:
         '<stop offset="100%" stop-color="#000" stop-opacity="0.94"/></linearGradient>'))
 
 
-def _marker(line, x: float, y: float, size: float) -> str:
-    """The green highlighter stroke behind a line's marked words."""
-    out, at, start = "", x, None
-    space = carousel._w(" ", "slidebold", size)
-    end = x
-    for i, word in enumerate(line):
-        at += space if i else 0
-        for text, colour in word:
-            width = carousel._w(text, "slidebold", size)
-            if colour == "green":
-                start = at if start is None else start
-                end = at + width
-            elif start is not None:
-                out += _stroke(start, end, y, size)
-                start = None
-            at += width
-    return out + (_stroke(start, end, y, size) if start is not None else "")
-
-
-def _stroke(x1: float, x2: float, y: float, size: float) -> str:
-    return (f'<rect x="{x1 - 8:.0f}" y="{y - size * 0.83:.0f}" '
-            f'width="{x2 - x1 + 16:.0f}" height="{size * 1.08:.0f}" rx="8" '
-            f'fill="{MARK}"/>')
-
-
 def _page(c: dict, n: int, total: int) -> str:
     page = c["pages"][n - 2]
-    body = f'<rect width="{W}" height="{H}" fill="{PAPER}"/>'
+    body = f'<rect width="{W}" height="{H}" fill="url(#page)"/>'
     body += (f'<text x="{M}" y="122" font-family="{SBOLD}" font-size="58" '
-             f'letter-spacing="-2" fill="{INK}">404</text>'
+             f'letter-spacing="-2" fill="#FFFFFF">404</text>'
              f'<text x="{W - M}" y="118" text-anchor="end" font-family="{STEXT}" '
-             f'font-size="38" fill="{INK}">{n}/{total}</text>'
-             f'<rect x="{M}" y="160" width="{W - 2 * M}" height="4" fill="{INK}"/>')
+             f'font-size="38" fill="{GREY}">{n}/{total}</text>'
+             f'<rect x="{M}" y="160" width="{W - 2 * M}" height="3" fill="#FFFFFF" fill-opacity="0.28"/>')
 
     h_size, h_lines = carousel._fit(carousel._words(page["heading"], "ink"),
                                     "slidebold", 60, 46, W - 2 * M, 2)
     y = 262
     for i, line in enumerate(h_lines):
         body += carousel._line_svg(line, M, y + i * h_size * 1.1, h_size, SBOLD,
-                                   {"ink": "#5B625D"})
+                                   {"ink": GREY})
     top = y + (len(h_lines) - 1) * h_size * 1.1 + 60
 
     # As large as the page holds, which is the point of these slides.
@@ -348,17 +323,20 @@ def _page(c: dict, n: int, total: int) -> str:
         size -= 2
     for i, line in enumerate(lines):
         base = top + size + i * size * 1.2
-        body += _marker(line, M, base, size)
         body += carousel._line_svg(line, M, base, size, SBOLD,
-                                   {"green": INK, "white": INK})
+                                   {"green": GREEN, "white": "#FFFFFF"})
     if n < total:
-        body += _arrow(W - M, 1262, INK, 72)
+        body += _arrow(W - M, 1262, "#FFFFFF", 72)
     else:
         body += (f'<text x="{M}" y="1272" font-family="{STEXT}" font-size="34" '
-                 f'fill="#5B625D">Source: {escape(c["source"])}</text>'
+                 f'fill="{GREY}">Source: {escape(c["source"])}</text>'
                  f'<text x="{W - M}" y="1272" text-anchor="end" font-family="{STEXT}" '
-                 f'font-size="34" fill="#5B625D">@404notfoundmedi</text>')
-    return carousel._svg(body)
+                 f'font-size="34" fill="{GREY}">@404notfoundmedi</text>')
+    return carousel._svg(body, (
+        '<linearGradient id="page" x1="0" y1="0" x2="0" y2="1">'
+        '<stop offset="0%" stop-color="#2B312D"/>'
+        '<stop offset="45%" stop-color="#101311"/>'
+        '<stop offset="100%" stop-color="#000000"/></linearGradient>'))
 
 
 def render(content: dict, use_batch: bool = True, image=None) -> list[bytes]:
