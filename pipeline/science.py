@@ -1,9 +1,9 @@
 """Science carousels: one discovery or invention, explained in five slides.
 
 Slide 1 is the only picture: a generated photograph with the title set large
-over it. Slides 2-5 are the funding slides' black fade with no picture, one
-idea each in very large white type with the key phrase in green, so they read at phone size and cost
-nothing to draw. No powered-by credit appears on these.
+over it. Slides 2-5 are plain black with no picture, one idea each in very
+large white type with the key phrase in green, so they read at phone size and
+cost nothing to draw. No powered-by credit appears on these.
 
 The story comes from full-text science feeds. A first call ranks headlines, a
 second writes from the whole article, and every figure on the slides has to
@@ -298,12 +298,11 @@ def _cover(c: dict, scene: str | None) -> str:
 
 def _page(c: dict, n: int, total: int) -> str:
     page = c["pages"][n - 2]
-    body = f'<rect width="{W}" height="{H}" fill="url(#page)"/>'
+    body = f'<rect width="{W}" height="{H}" fill="#000000"/>'
     body += (f'<text x="{M}" y="122" font-family="{SBOLD}" font-size="58" '
              f'letter-spacing="-2" fill="#FFFFFF">404</text>'
              f'<text x="{W - M}" y="118" text-anchor="end" font-family="{STEXT}" '
-             f'font-size="38" fill="{GREY}">{n}/{total}</text>'
-             f'<rect x="{M}" y="160" width="{W - 2 * M}" height="3" fill="#FFFFFF" fill-opacity="0.28"/>')
+             f'font-size="38" fill="{GREY}">{n}/{total}</text>')
 
     h_size, h_lines = carousel._fit(carousel._words(page["heading"], "ink"),
                                     "slidebold", 60, 46, W - 2 * M, 2)
@@ -332,11 +331,7 @@ def _page(c: dict, n: int, total: int) -> str:
                  f'fill="{GREY}">Source: {escape(c["source"])}</text>'
                  f'<text x="{W - M}" y="1272" text-anchor="end" font-family="{STEXT}" '
                  f'font-size="34" fill="{GREY}">@404notfoundmedi</text>')
-    return carousel._svg(body, (
-        '<linearGradient id="page" x1="0" y1="0" x2="0" y2="1">'
-        '<stop offset="0%" stop-color="#2B312D"/>'
-        '<stop offset="45%" stop-color="#101311"/>'
-        '<stop offset="100%" stop-color="#000000"/></linearGradient>'))
+    return carousel._svg(body, "")
 
 
 def render(content: dict, use_batch: bool = True, image=None) -> list[bytes]:
