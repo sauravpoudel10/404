@@ -13,7 +13,8 @@ X mirrors Instagram's format: video on Reel slots, image otherwise. The hourly
 tweets are text-only and come from a pool of 24 built by a single model call
 each day, so 24 posts cost one API call rather than 24.
 
-Every Instagram post is a swipe post with music, none are Reels: slides go up
+Three quotes and two trending cards a day are single pictures without music.
+Every other Instagram post is a swipe post with music, none are Reels: slides go up
 as short still videos (`pipeline/video.py`), because Meta cannot attach music
 to a picture. Quotes and trending cards get a text-only second slide, since
 Instagram turns a lone video into a Reel. Facebook gets the pictures. ffmpeg

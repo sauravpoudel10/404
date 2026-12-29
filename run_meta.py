@@ -31,8 +31,8 @@ MIN_GAP_MINUTES = 62
 # One cycle of 21, a day's worth. The beat for each slot (7 quotes, 6 funding,
 # 4 science, 4 trending) is in feeds.ROTATION at the same index. Funding and
 # science slots are carousels. True would mean a Reel; none are. Meta has no way
-# to attach music to a picture and turns any lone video into a Reel, so quotes
-# and trending cards go up as a two-slide post: the card, then a text slide.
+# to attach music to a picture and turns any lone video into a Reel, so the other
+# quotes and trending cards go up as a two-slide post: the card, then a text slide.
 # Every slide is a still video carrying the music (see build_music).
 SLOT_PATTERN = [
     ("poster", False),     # 0  trending
@@ -62,6 +62,11 @@ assert all((st == "carousel") == feeds.is_venture(i)
            and (st == "quote") == feeds.is_quote(i)
            and (st == "science") == feeds.is_science(i)
            for i, (st, _) in enumerate(SLOT_PATTERN))
+
+# Three quotes and two trending cards a day go up as one plain picture, no
+# music and no second slide. None of them are quotes that also go to X.
+SINGLE_SLOTS = {1, 7, 13, 6, 18}
+assert all(SLOT_PATTERN[i][0] not in ("carousel", "science") for i in SINGLE_SLOTS)
 
 # The "powered by" credit on the funding carousels: three each a day.
 CAROUSEL_BRANDS = {2: "aethvra", 5: "editsz", 8: "aethvra",
@@ -133,7 +138,8 @@ def build_card(slot, style, slot_reel, seen, args, history=()):
         mp4 = video.render_reel(jpeg, track)
         content["track"] = track
         print(f"  {len(mp4) / 1024:.0f} KB MP4")
-    slides = [] if as_reel else pair_slides(content, jpeg, style, history)
+    slides = ([] if as_reel or slot in SINGLE_SLOTS
+              else pair_slides(content, jpeg, style, history))
 
     print("→ publishing to GitHub Pages")
     card = assets.publish_card(jpeg, content, mp4=mp4, style=style, slot=slot,
@@ -159,7 +165,8 @@ def build_quote(slot, as_reel, history):
         track = video.pick_track(content["mood"], history)
         mp4 = video.render_reel(jpeg, track)
         content["track"] = track
-    slides = [] if as_reel else pair_slides(content, jpeg, "quote", history)
+    slides = ([] if as_reel or slot in SINGLE_SLOTS
+              else pair_slides(content, jpeg, "quote", history))
 
     print("→ publishing to GitHub Pages")
     card = assets.publish_card(jpeg, content, mp4=mp4, style="quote", slot=slot,
