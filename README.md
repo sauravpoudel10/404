@@ -13,17 +13,16 @@ X mirrors Instagram's format: video on Reel slots, image otherwise. The hourly
 tweets are text-only and come from a pool of 24 built by a single model call
 each day, so 24 posts cost one API call rather than 24.
 
-Every single card is a **Reel** on Instagram and Facebook. Funding and science
-posts are carousels, whose slides are short videos with music on Instagram.
+Every Instagram post is a swipe post with music, none are Reels: slides go up
+as short still videos (`pipeline/video.py`), because Meta cannot attach music
+to a picture. Quotes and trending cards get a text-only second slide, since
+Instagram turns a lone video into a Reel. Facebook gets the pictures. ffmpeg
+ships with the `imageio-ffmpeg` wheel, so there is nothing to install. Force
+the old vertical format with `--mode reel`.
 
-Reels are video-only, so the square card is composed onto a blurred 1080x1920
-backdrop and encoded to a 7-second H.264 MP4 (`pipeline/video.py`). ffmpeg
-ships with the `imageio-ffmpeg` wheel — nothing to install.
-
-Each Reel plays a short excerpt that matches its mood, from the
-library in `audio/`, and credits it in the caption. See `audio/README.md` —
-Instagram's own catalogue is not reachable via the API, and commercial music
-baked into the file gets the Reel muted by Content ID.
+The music matches each post's mood, comes from the library in `audio/`, and is
+credited in the caption. See `audio/README.md`. Commercial music baked into
+the file would get the post muted by Content ID.
 
 TikTok's schedule is commented out in its workflow: an unaudited app can only
 post privately, so a timer just generates failed runs. Re-enable the cron once

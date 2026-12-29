@@ -327,11 +327,19 @@ def _page(c: dict, n: int, total: int) -> str:
     if n < total:
         body += _arrow(W - M, 1262, "#FFFFFF", 72)
     else:
+        note = f"Source: {c['source']}" if c.get("source") else c.get("note", "")
         body += (f'<text x="{M}" y="1272" font-family="{STEXT}" font-size="34" '
-                 f'fill="{GREY}">Source: {escape(c["source"])}</text>'
+                 f'fill="{GREY}">{escape(note)}</text>'
                  f'<text x="{W - M}" y="1272" text-anchor="end" font-family="{STEXT}" '
                  f'font-size="34" fill="{GREY}">@404notfoundmedi</text>')
     return carousel._svg(body, "")
+
+
+def second_slide(heading: str, body: str, highlight: str = "", note: str = "") -> bytes:
+    """A single text page in this style, to follow a quote or trending card."""
+    cards.automate.ensure_fonts()
+    page = {"heading": heading, "text": body, "highlight": highlight}
+    return carousel._jpeg(_page({"pages": [page], "note": note}, 2, 2))
 
 
 def render(content: dict, use_batch: bool = True, image=None) -> list[bytes]:

@@ -29,15 +29,24 @@ def _post(path: str, data: dict) -> dict:
     return payload
 
 
+def _auth(token: str) -> dict:
+    """The token as a header. In the URL it would show up in error messages."""
+    return {"Authorization": f"Bearer {token}"}
+
+
 def _wait_for_container(creation_id: str, token: str, timeout: int = 180) -> None:
     """Block until Meta has fetched the image, or explain why it couldn't."""
     started = time.time()
     while time.time() - started < timeout:
-        resp = requests.get(
-            f"{config.GRAPH_API}/{creation_id}",
-            params={"fields": "status_code,status", "access_token": token},
-            timeout=30,
-        ).json()
+        try:
+            resp = requests.get(
+                f"{config.GRAPH_API}/{creation_id}",
+                params={"fields": "status_code,status"},
+                headers=_auth(token), timeout=30,
+            ).json()
+        except requests.RequestException:
+            time.sleep(5)       # a dropped connection is not a failed upload
+            continue
         status = resp.get("status_code")
         if status == "FINISHED":
             return
@@ -84,8 +93,8 @@ def _page_token() -> str:
     if _page_token_cache is None:
         resp = requests.get(
             f"{config.GRAPH_API}/{config.FB_PAGE_ID()}",
-            params={"fields": "access_token", "access_token": config.META_TOKEN()},
-            timeout=30,
+            params={"fields": "access_token"},
+            headers=_auth(config.META_TOKEN()), timeout=30,
         ).json()
         if "access_token" not in resp:
             raise RuntimeError(

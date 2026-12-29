@@ -6,15 +6,16 @@ mood in `quotes/bank.json`; for everything else `pipeline/moods.py` reads the
 finished post and picks one. The track of that mood that has been quiet the
 longest is used.
 
-Meta has no way to attach music to a picture, so single cards go out as Reels
-(the first 7 seconds) and carousel slides as 8-second still videos, the music
-carrying on from slide to slide. Facebook albums and X carousels can't do
-this and stay as pictures.
+Meta has no way to attach music to a picture, and turns a lone video into a
+Reel. So every Instagram post is a swipe post whose slides are 8-second still
+videos, the music carrying on from slide to slide. Quotes and trending cards
+get a second, text-only slide to make that possible. Facebook posts and X
+carousels stay as pictures.
 
 The music is by Kevin MacLeod (https://incompetech.com), licensed under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes made: cut
-to 24 seconds and levelled, then faded in the Reel. The licence requires a
-credit, so the Reel's caption carries one automatically. Don't remove it.
+to 24 seconds and levelled, then faded. The licence requires a
+credit, so the caption carries one automatically. Don't remove it.
 
 ## Changing the music
 

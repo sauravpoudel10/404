@@ -30,30 +30,31 @@ MIN_GAP_MINUTES = 62
 
 # One cycle of 21, a day's worth. The beat for each slot (7 quotes, 6 funding,
 # 4 science, 4 trending) is in feeds.ROTATION at the same index. Funding and
-# science slots are carousels. True means a Reel: every single-card post is one,
-# because Meta has no way to attach music to a picture. Carousels get theirs by
-# going up as video slides (see build_music).
+# science slots are carousels. True would mean a Reel; none are. Meta has no way
+# to attach music to a picture and turns any lone video into a Reel, so quotes
+# and trending cards go up as a two-slide post: the card, then a text slide.
+# Every slide is a still video carrying the music (see build_music).
 SLOT_PATTERN = [
-    ("poster", True),      # 0  trending
-    ("quote", True),       # 1
+    ("poster", False),     # 0  trending
+    ("quote", False),      # 1
     ("carousel", False),   # 2  powered by aethvra
     ("science", False),    # 3
-    ("quote", True),       # 4
+    ("quote", False),      # 4
     ("carousel", False),   # 5  powered by editsz
-    ("classic", True),     # 6  trending
-    ("quote", True),       # 7
+    ("classic", False),    # 6  trending
+    ("quote", False),      # 7
     ("carousel", False),   # 8  powered by aethvra
     ("science", False),    # 9
-    ("quote", True),       # 10
+    ("quote", False),      # 10
     ("carousel", False),   # 11 powered by editsz
-    ("feature", True),     # 12 trending
-    ("quote", True),       # 13
+    ("feature", False),    # 12 trending
+    ("quote", False),      # 13
     ("carousel", False),   # 14 powered by aethvra
     ("science", False),    # 15
-    ("quote", True),       # 16
+    ("quote", False),      # 16
     ("carousel", False),   # 17 powered by editsz
-    ("poster", True),      # 18 trending
-    ("quote", True),       # 19
+    ("poster", False),     # 18 trending
+    ("quote", False),      # 19
     ("science", False),    # 20
 ]
 assert len(SLOT_PATTERN) == len(feeds.ROTATION)
@@ -132,10 +133,11 @@ def build_card(slot, style, slot_reel, seen, args, history=()):
         mp4 = video.render_reel(jpeg, track)
         content["track"] = track
         print(f"  {len(mp4) / 1024:.0f} KB MP4")
+    slides = [] if as_reel else pair_slides(content, jpeg, style, history)
 
     print("→ publishing to GitHub Pages")
     card = assets.publish_card(jpeg, content, mp4=mp4, style=style, slot=slot,
-                               image=image_status,
+                               image=image_status, slides=slides[1:],
                                track=(content.get("track") or {}).get("file"))
     print(f"  {card['url']}")
     if mp4:
@@ -157,9 +159,11 @@ def build_quote(slot, as_reel, history):
         track = video.pick_track(content["mood"], history)
         mp4 = video.render_reel(jpeg, track)
         content["track"] = track
+    slides = [] if as_reel else pair_slides(content, jpeg, "quote", history)
 
     print("→ publishing to GitHub Pages")
     card = assets.publish_card(jpeg, content, mp4=mp4, style="quote", slot=slot,
+                               slides=slides[1:],
                                image={"source": "wikimedia", "note": ""},
                                track=(content.get("track") or {}).get("file"))
     print(f"  {card['url']}")
@@ -169,7 +173,8 @@ def build_quote(slot, as_reel, history):
 def build_music(content, slides, style, history):
     """The slides again as videos with music, or [] to post plain pictures."""
     try:
-        track = video.pick_track(moods.choose(content, style), history)
+        mood = content.get("mood") or moods.choose(content, style)
+        track = video.pick_track(mood, history)
         if not track:
             return []
         print(f"→ adding music: {track['title']} ({track['mood']})")
@@ -179,6 +184,19 @@ def build_music(content, slides, style, history):
     except Exception as e:
         print(f"  no music on these slides ({type(e).__name__}: {e})")
         return []
+
+
+def pair_slides(content, jpeg, style, history):
+    """The card plus its text slide, for a post with music that isn't a Reel."""
+    if style == "quote":
+        name, source = content["person"]["name"], content["quote"]["source"]
+        second = science.second_slide("Where this quote comes from",
+                                      f"{name}, {source}", name)
+    else:
+        second = science.second_slide("The story", text.sanitize(content["caption"]))
+    slides = [jpeg, second]
+    content["clips"] = build_music(content, slides, style, history)
+    return slides if content["clips"] else []
 
 
 def build_carousel(slot, seen, args, extra=False, history=()):
@@ -296,7 +314,7 @@ def main():
             # that cannot be filled (a holiday week with no news, a dead
             # feed) would stop every post after it. A quote takes its place.
             print(f"  no {style} post ({type(e).__name__}: {e}); posting a quote")
-            style, as_reel = "quote", True
+            style, as_reel = "quote", False
             card, content, jpeg, mp4 = build_quote(slot, as_reel, history)
     elif style == "quote":
         as_reel = slot_reel if args.mode == "auto" else args.mode == "reel"
@@ -336,9 +354,17 @@ def main():
         x_reel_caption += "\n\n" + video.credit(track, site=False)
     posted, failures = {}, []
 
-    # Single cards are Reels everywhere. Carousels carry music on Instagram
-    # only: a Facebook album cannot mix in videos, so it stays pictures.
-    if card.get("slides"):
+    # Facebook has no swipe post with sound (a lone video becomes a Reel), so
+    # it gets pictures: the album, or just the card for quotes and trending.
+    if card.get("slides") and style not in ("carousel", "science"):
+        clips = content["clips"]
+        targets = [
+            ("instagram", lambda: meta.post_instagram_carousel(
+                urls, caption, videos=clips, video_caption=reel_caption)),
+            ("facebook", lambda: meta.post_facebook(card["url"], caption)),
+            ("x", lambda: x.post_card(x_reel_caption, mp4=clips[0])),
+        ]
+    elif card.get("slides"):
         # X takes four images; on five slides keep the ending, not the detail.
         x_slides = slides if len(slides) <= 4 else slides[:3] + slides[-1:]
         targets = [
