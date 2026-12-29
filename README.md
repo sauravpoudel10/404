@@ -4,7 +4,7 @@ Finds a trending story, renders a "404 Media" style stat card, hosts it on
 GitHub Pages, and posts it to Instagram, Facebook, and TikTok on a schedule.
 
 ```
-run_meta.py     every ~68m (21/day: 7 quotes, 6 funding carousels, 4 war, 4 trending) -> Instagram + Facebook (+ X on 13: war, funding, 3 quotes)
+run_meta.py     every ~68m (21/day: 7 quotes, 6 funding carousels, 4 science explainers, 4 trending) -> Instagram + Facebook (+ X on 13: science, funding, 3 quotes)
 run_tweets.py   every ~72m (20/day: 7 trending, 7 venture/markets, 6 war) next tweet from the day's pre-generated pool -> X
 run_tiktok.py   manual only        reposts the newest IG-published card to TikTok
 ```

@@ -214,10 +214,19 @@ def fetch_articles() -> list[dict]:
 def _covered(article: dict, seen: list[str]) -> bool:
     """True if this company's round already ran, whichever outlet wrote it."""
     title = f"-{slug(article['title'])}-"
+    # Not every title names the company ("American-Estonian startup secures
+    # $6.7 million"); find_story checks the name itself once it is known.
     # One outlet's "Petrichor AI" is another's "Petrichor".
     names = [re.sub(r"-(ai|labs?|inc|io)$", "", sid[:-len("-funding")])
              for sid in seen if sid.endswith("-funding")]
     return any(f"-{name}-" in title for name in names)
+
+
+def _same_company(company: str, seen: list[str]) -> bool:
+    def key(name: str) -> str:
+        return re.sub(r"-(ai|labs?|inc|io)$", "", name).replace("-", "")
+    return key(slug(company)) in {key(sid[:-len("-funding")]) for sid in seen
+                                  if sid.endswith("-funding")}
 
 
 def _domain(url: str) -> str:
@@ -306,7 +315,9 @@ def find_story(exclude_ids: list[str], attempts: int = 3) -> dict:
         why = ""
         written = "\n".join([c["amount"], c["tagline"], c["eyebrow"], c["caption"]]
                             + [r["text"] for r in c["para1"] + c["para2"]])
-        if not _in(c["company"], source):
+        if _same_company(c["company"], exclude_ids):
+            why = "already covered"
+        elif not _in(c["company"], source):
             why = f"company {c['company']!r} is not in the article"
         elif not values(c["amount"]) or values(c["amount"])[0] < 1e5:
             why = f"no usable amount ({c['amount']!r})"

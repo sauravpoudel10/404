@@ -10,8 +10,8 @@ Posts follow a 21-slot cycle, one slot per post (see ROTATION):
    its own bank.
 2. Six FUNDING slots post a 3-slide carousel about one startup's round. They
    read full-text feeds of their own (venture.FUNDING_FEEDS), not these.
-3. Four WAR slots read one rotating war feed (Ukraine, Israel and Gaza, Iran,
-   wider military action) alongside the general conflict feed.
+3. Four SCIENCE slots post a 5-slide explainer of one discovery or invention,
+   from full-text feeds of their own (science.SOURCES).
 4. Four TRENDING slots read what is hot right now, on any subject: Google
    Trends' US search spikes (with search volume), Google News top stories,
    and one rotating Google News section. The rotating section is what keeps
@@ -129,35 +129,37 @@ OPT_IN = {"trending_searches", "top_stories", "hot_entertainment",
 
 _TRENDING = ["trending_searches", "top_stories"]
 
-# Slots that write from somewhere other than FEEDS (quotes.py, venture.py).
+# Slots that write from somewhere other than FEEDS (quotes.py, venture.py,
+# science.py).
 _QUOTE = ["quotes"]
 _FUNDING = ["funding"]
+_SCIENCE = ["science"]
 
-# One entry per post in a 21-post cycle: 7 quotes, 6 funding, 4 war, 4
-# trending. No beat runs twice in a row, including across the wrap from 20
+# One entry per post in a 21-post cycle: 7 quotes, 6 funding, 4
+# science, 4 trending. No beat runs twice in a row, including across the wrap from 20
 # to 0. run_meta.SLOT_PATTERN has the same length and indexing.
 ROTATION = [
     _TRENDING + ["hot_entertainment"],   # 0  trending
     _QUOTE,                              # 1
     _FUNDING,                            # 2
-    ["war_ukraine", "conflict"],         # 3  war
+    _SCIENCE,                            # 3
     _QUOTE,                              # 4
     _FUNDING,                            # 5
     _TRENDING + ["hot_sports"],          # 6  trending
     _QUOTE,                              # 7
     _FUNDING,                            # 8
-    ["war_israel", "conflict"],          # 9  war
+    _SCIENCE,                            # 9
     _QUOTE,                              # 10
     _FUNDING,                            # 11
     _TRENDING + ["hot_tech"],            # 12 trending
     _QUOTE,                              # 13
     _FUNDING,                            # 14
-    ["war_iran", "conflict"],            # 15 war
+    _SCIENCE,                            # 15
     _QUOTE,                              # 16
     _FUNDING,                            # 17
     _TRENDING + ["hot_science"],         # 18 trending
     _QUOTE,                              # 19
-    ["war_military", "conflict"],        # 20 war
+    _SCIENCE,                            # 20
 ]
 
 # Feeds whose slots benefit from CNBC's business wire alongside them. A
@@ -181,10 +183,7 @@ BEATS = {
     "space": "space",
     "trending_searches": "trending",
     "us_news": "US news",
-    "war_ukraine": "war and conflict",
-    "war_israel": "war and conflict",
-    "war_iran": "war and conflict",
-    "war_military": "war and conflict",
+    "science": "science and technology",
     "funding": "startup funding",
     "quotes": "quotes",
 }
@@ -197,18 +196,13 @@ def is_quote(slot: int) -> bool:
     return ROTATION[slot % len(ROTATION)] == _QUOTE
 
 
+def is_science(slot: int) -> bool:
+    return ROTATION[slot % len(ROTATION)] == _SCIENCE
+
+
 # Extra direction for a beat, beyond naming it. The system prompt's subject
 # list was written for the old niche beats; a trending slot has to be told
 # that any subject is fair game.
-_WAR_NOTE = (
-        "Pick the most significant development in a war or armed "
-        "conflict: a strike, an advance, a ceasefire, talks, aid, what it "
-        "does to prices or shipping. The conflict rules in your "
-        "instructions apply in full: only what the headlines state, "
-        "casualty figures only as a named source reported them, no blame, "
-        "no graphic detail, and a calm image."
-    )
-
 BEAT_NOTES = {
     "trending_searches": (
         "Pick whatever is genuinely hottest right now, on ANY subject: "
@@ -224,10 +218,6 @@ BEAT_NOTES = {
         "deaths, crimes and disasters with the same rules as conflict "
         "stories."
     ),
-    "war_ukraine": _WAR_NOTE,
-    "war_israel": _WAR_NOTE,
-    "war_iran": _WAR_NOTE,
-    "war_military": _WAR_NOTE,
 }
 
 

@@ -19,7 +19,7 @@ on:
       style:
         description: "Card design (auto follows the 21-a-day rotation)"
         type: choice
-        options: [auto, poster, classic, feature, carousel, quote]
+        options: [auto, poster, classic, feature, carousel, quote, science]
         default: auto
 
 # Needed to force-push the gh-pages branch that hosts the card images.

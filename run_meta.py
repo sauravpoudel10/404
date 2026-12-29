@@ -21,7 +21,7 @@ sys.stderr.reconfigure(encoding="utf-8", errors="replace")
 from datetime import datetime, timezone  # noqa: E402
 
 from pipeline import (assets, cards, carousel, feeds, meta, quotes,  # noqa: E402
-                      text, trends, venture, video, x)
+                      science, text, trends, venture, video, x)
 
 # Minimum spacing between posts. The loop checks far more often; this is what
 # actually sets the cadence. 21 a day is one every 68 minutes; 62 because
@@ -29,8 +29,8 @@ from pipeline import (assets, cards, carousel, feeds, meta, quotes,  # noqa: E40
 MIN_GAP_MINUTES = 62
 
 # One cycle of 21, a day's worth. The beat for each slot (7 quotes, 6 funding,
-# 4 war, 4 trending) is in feeds.ROTATION at the same index. Funding slots are
-# carousels. The True slots are Reels on Instagram, seven of them. Style and
+# 4 science, 4 trending) is in feeds.ROTATION at the same index. Funding and
+# science slots are carousels. The True slots are Reels on Instagram, four. Style and
 # format are laid out together rather than alternated independently, because
 # independent alternation locks them: every Reel ends up in one design and
 # every feed post in another. Here each design appears in both formats.
@@ -38,28 +38,29 @@ SLOT_PATTERN = [
     ("poster", True),      # 0  trending
     ("quote", False),      # 1
     ("carousel", False),   # 2  powered by aethvra
-    ("poster", False),     # 3  war
+    ("science", False),    # 3
     ("quote", True),       # 4
     ("carousel", False),   # 5  powered by editsz
     ("classic", False),    # 6  trending
     ("quote", False),      # 7
     ("carousel", False),   # 8  powered by aethvra
-    ("feature", True),     # 9  war
+    ("science", False),    # 9
     ("quote", True),       # 10
     ("carousel", False),   # 11 powered by editsz
     ("feature", False),    # 12 trending
     ("quote", False),      # 13
     ("carousel", False),   # 14 powered by aethvra
-    ("classic", True),     # 15 war
+    ("science", False),    # 15
     ("quote", True),       # 16
     ("carousel", False),   # 17 powered by editsz
     ("poster", False),     # 18 trending
     ("quote", False),      # 19
-    ("poster", True),      # 20 war
+    ("science", False),    # 20
 ]
 assert len(SLOT_PATTERN) == len(feeds.ROTATION)
 assert all((st == "carousel") == feeds.is_venture(i)
            and (st == "quote") == feeds.is_quote(i)
+           and (st == "science") == feeds.is_science(i)
            for i, (st, _) in enumerate(SLOT_PATTERN))
 
 # The "powered by" credit on the funding carousels: three each a day.
@@ -68,10 +69,10 @@ CAROUSEL_BRANDS = {2: "aethvra", 5: "editsz", 8: "aethvra",
 assert set(CAROUSEL_BRANDS) == {i for i in range(len(SLOT_PATTERN))
                                 if feeds.is_venture(i)}
 
-# Instagram and Facebook get everything. X gets 13 a day: every war card,
+# Instagram and Facebook get everything. X gets 13 a day: every science post,
 # every funding carousel, and three of the seven quotes. No trending cards.
 X_SLOTS = ({i for i in range(len(SLOT_PATTERN))
-            if feeds.beat_for(i) == "war and conflict" or feeds.is_venture(i)}
+            if feeds.is_science(i) or feeds.is_venture(i)}
            | {4, 10, 16})
 
 
@@ -188,6 +189,26 @@ def build_carousel(slot, seen, args, extra=False):
     return card, content, slides
 
 
+def build_science(slot, seen, args):
+    """Write, render and host a science explainer. One generated image."""
+    print(f"→ slot {slot}/{len(SLOT_PATTERN)}: science explainer")
+    content = science.find_story(seen)
+    print(f"  {content['story_id']}: {content['headline_source']}")
+    print(f"  headline: {content['headline']}")
+
+    print("→ generating slides")
+    slides = science.render(content, use_batch=not args.no_batch)
+    image_status = dict(cards.automate.IMAGE_STATUS)
+    print(f"  {len(slides)} slides, photo via {image_status['source'] or '?'}")
+
+    print("→ publishing to GitHub Pages")
+    card = assets.publish_card(slides[0], content, style="science", slot=slot,
+                               image=image_status, slides=slides[1:])
+    for url in card["slides"]:
+        print(f"  {url}")
+    return card, content, slides
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--no-batch", action="store_true",
@@ -197,7 +218,7 @@ def main():
     parser.add_argument("--mode", choices=("auto", "reel", "post"), default="auto",
                         help="Instagram format; 'auto' alternates by slot")
     parser.add_argument("--style",
-                        choices=("auto",) + cards.automate.STYLES + ("carousel", "quote"),
+                        choices=("auto",) + cards.automate.STYLES + ("carousel", "quote", "science"),
                         default="auto",
                         help="card design; 'auto' alternates by slot")
     parser.add_argument("--force", action="store_true",
@@ -240,15 +261,16 @@ def main():
         style = "carousel"
         card, content, slides = build_carousel(slot, seen, args, extra=True)
         mp4, jpeg, as_reel = None, slides[0], False
-    elif style == "carousel":
+    elif style in ("carousel", "science"):
+        build = build_carousel if style == "carousel" else build_science
         try:
-            card, content, slides = build_carousel(slot, seen, args)
+            card, content, slides = build(slot, seen, args)
             mp4, jpeg, as_reel = None, slides[0], False
         except Exception as e:
             # The rotation only moves on when something is posted, so a slot
-            # that cannot be filled (a holiday week with no rounds, a dead
+            # that cannot be filled (a holiday week with no news, a dead
             # feed) would stop every post after it. A quote takes its place.
-            print(f"  no carousel ({type(e).__name__}: {e}); posting a quote")
+            print(f"  no {style} post ({type(e).__name__}: {e}); posting a quote")
             style, as_reel = "quote", False
             card, content, jpeg, mp4 = build_quote(slot, as_reel, history)
     elif style == "quote":
@@ -273,19 +295,21 @@ def main():
         print(json.dumps({"card": card, "caption": content["caption"]}, indent=2))
         return
 
-    # One sanitise for every destination: no hashtags, no links. Funding
-    # carousels alone carry a short tag line, on Instagram and Facebook only.
+    # One sanitise for every destination: no hashtags, no links. Funding and
+    # science carousels alone carry a short tag line, on Instagram and Facebook only.
     caption = text.sanitize(content["caption"])
     tagged = "\n\n".join(p for p in (caption, content.get("hashtags")) if p)
     posted, failures = {}, []
 
     # Instagram and X both alternate image/video by slot; Facebook always
     # gets the square image. Meta fetches by URL, X takes raw bytes.
-    if style == "carousel":
+    if card.get("slides"):
+        # X takes four images; on five slides keep the ending, not the detail.
+        x_slides = slides if len(slides) <= 4 else slides[:3] + slides[-1:]
         targets = [
             ("instagram", lambda: meta.post_instagram_carousel(urls, tagged)),
             ("facebook", lambda: meta.post_facebook_album(urls, tagged)),
-            ("x", lambda: x.post_card(caption, jpegs=slides)),
+            ("x", lambda: x.post_card(caption, jpegs=x_slides)),
         ]
     else:
         targets = [
