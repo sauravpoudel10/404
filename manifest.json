@@ -1,0 +1,2436 @@
+{
+  "cards": [
+    {
+      "id": "20261231-132301-kashmir-village-avalanche",
+      "story_id": "kashmir-village-avalanche",
+      "file": "cards/20261231-132301-kashmir-village-avalanche.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261231-132301-kashmir-village-avalanche.jpg",
+      "created_at": "2026-12-31T13:23:01.434152+00:00",
+      "style": "feature",
+      "slot": 12,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "A deadly avalanche has smothered a village in Kashmir, according to a New York Times report. A separate factbox also tracks deadly avalanches across the Himalayas.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20261231-132301-kashmir-village-avalanche-2.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20261231-132301-kashmir-village-avalanche.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261231-132301-kashmir-village-avalanche-2.jpg"
+      ]
+    },
+    {
+      "id": "20261231-142630-quote-nikola-tesla-1",
+      "story_id": "quote-nikola-tesla-1",
+      "file": "cards/20261231-142630-quote-nikola-tesla-1.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261231-142630-quote-nikola-tesla-1.jpg",
+      "created_at": "2026-12-31T14:26:30.975325+00:00",
+      "style": "quote",
+      "slot": 13,
+      "image": {
+        "source": "wikimedia",
+        "note": ""
+      },
+      "caption": "\u201cThe present is theirs; the future, for which I really worked, is mine.\u201d\n\nNikola Tesla, Inventor and Engineer\n\nSource: Quoted in \"A Visit to Nikola Tesla\", Politika (April 1927)\nPhoto: Napoleon Sarony (public domain), cropped",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20261231-154122-vocals-funding",
+      "story_id": "vocals-funding",
+      "file": "cards/20261231-154122-vocals-funding.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261231-154122-vocals-funding.jpg",
+      "created_at": "2026-12-31T15:41:22.590819+00:00",
+      "style": "carousel",
+      "slot": 14,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "Vocals is a Barcelona-based startup whose voice AI copilot helps maintenance technicians diagnose and record faults by phone. The company raised \u20ac1.3 million in a pre-seed round led by Abac Nest Ventures, with participation from 4Founders Capital and Athos Capital. The funding will take the product to more sectors and countries.\n\nFOUNDERS: Cai Felip & Michael Distel\n\nINVESTORS: Abac Nest Ventures, 4Founders Capital, Athos Capital\n\nROUND: Pre-seed\nAMOUNT: \u20ac1,300,000\n\nHQ: Barcelona, Spain",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20261231-154122-vocals-funding-2.jpg",
+        "cards/20261231-154122-vocals-funding-3.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20261231-154122-vocals-funding.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261231-154122-vocals-funding-2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261231-154122-vocals-funding-3.jpg"
+      ]
+    },
+    {
+      "id": "20261231-164758-science-ai-powered-approach-could-unlock",
+      "story_id": "science-ai-powered-approach-could-unlock-more-powerful-magnets-for-fusion-energy",
+      "file": "cards/20261231-164758-science-ai-powered-approach-could-unlock.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261231-164758-science-ai-powered-approach-could-unlock.jpg",
+      "created_at": "2026-12-31T16:47:58.034184+00:00",
+      "style": "science",
+      "slot": 15,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "MIT researchers used an AI method to design tiny flaws inside superconducting thin films. The flaws help these materials carry more electric current without losing their superconducting property. The team reported the simulated design could carry 15 times more current than random flaw patterns. Stronger magnets could help make smaller and cheaper fusion reactors, though the results so far come from computer simulations.\n\nSource: MIT News\nCover image: AI illustration",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20261231-164758-science-ai-powered-approach-could-unlock-2.jpg",
+        "cards/20261231-164758-science-ai-powered-approach-could-unlock-3.jpg",
+        "cards/20261231-164758-science-ai-powered-approach-could-unlock-4.jpg",
+        "cards/20261231-164758-science-ai-powered-approach-could-unlock-5.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20261231-164758-science-ai-powered-approach-could-unlock.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261231-164758-science-ai-powered-approach-could-unlock-2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261231-164758-science-ai-powered-approach-could-unlock-3.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261231-164758-science-ai-powered-approach-could-unlock-4.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261231-164758-science-ai-powered-approach-could-unlock-5.jpg"
+      ]
+    },
+    {
+      "id": "20261231-175836-quote-sam-altman-7",
+      "story_id": "quote-sam-altman-7",
+      "file": "cards/20261231-175836-quote-sam-altman-7.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261231-175836-quote-sam-altman-7.jpg",
+      "created_at": "2026-12-31T17:58:36.984558+00:00",
+      "style": "quote",
+      "slot": 16,
+      "image": {
+        "source": "wikimedia",
+        "note": ""
+      },
+      "caption": "\u201cGrowth and momentum are the keys to great execution.\u201d\n\nSam Altman, CEO of OpenAI\n\nSource: Startup Playbook (2015)\nPhoto: TechCrunch (CC BY 2.0), cropped",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20261231-175836-quote-sam-altman-7-2.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20261231-175836-quote-sam-altman-7.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261231-175836-quote-sam-altman-7-2.jpg"
+      ]
+    },
+    {
+      "id": "20261231-190233-quote-paul-graham-7",
+      "story_id": "quote-paul-graham-7",
+      "file": "cards/20261231-190233-quote-paul-graham-7.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261231-190233-quote-paul-graham-7.jpg",
+      "created_at": "2026-12-31T19:02:33.467743+00:00",
+      "style": "quote",
+      "slot": 17,
+      "image": {
+        "source": "wikimedia",
+        "note": ""
+      },
+      "caption": "\u201cStartups take off because the founders make them take off.\u201d\n\nPaul Graham, Co-founder of Y Combinator\n\nSource: Do Things that Don't Scale (2013)\nPhoto: TechCrunch (CC BY 2.0), cropped",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20261231-190233-quote-paul-graham-7-2.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20261231-190233-quote-paul-graham-7.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261231-190233-quote-paul-graham-7-2.jpg"
+      ]
+    },
+    {
+      "id": "20261231-200715-penn-state-terry-smith-parts-ways-2027",
+      "story_id": "penn-state-terry-smith-parts-ways-2027",
+      "file": "cards/20261231-200715-penn-state-terry-smith-parts-ways-2027.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261231-200715-penn-state-terry-smith-parts-ways-2027.jpg",
+      "created_at": "2026-12-31T20:07:15.461109+00:00",
+      "style": "poster",
+      "slot": 18,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "Penn State football has parted ways with associate head coach Terry Smith, who will not be back on the staff in 2027. The reports do not say why.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20261231-211904-quote-steve-jobs-8",
+      "story_id": "quote-steve-jobs-8",
+      "file": "cards/20261231-211904-quote-steve-jobs-8.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261231-211904-quote-steve-jobs-8.jpg",
+      "created_at": "2026-12-31T21:19:04.204814+00:00",
+      "style": "quote",
+      "slot": 19,
+      "image": {
+        "source": "wikimedia",
+        "note": ""
+      },
+      "caption": "\u201cSometimes when you innovate, you make mistakes. It is best to admit them quickly, and get on with improving your other innovations.\u201d\n\nSteve Jobs, Co-founder of Apple\n\nSource: Quoted in The Journey Is the Reward (1988)\nPhoto: Photo: Bernard Gotfryd - Edited from tif by Cart (public domain), cropped",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20261231-211904-quote-steve-jobs-8-2.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20261231-211904-quote-steve-jobs-8.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261231-211904-quote-steve-jobs-8-2.jpg"
+      ]
+    },
+    {
+      "id": "20261231-222410-science-world-first-china-completes-mw-s",
+      "story_id": "science-world-first-china-completes-mw-scale-seawater-hydrogen-trial-with-99-99-pure-out",
+      "file": "cards/20261231-222410-science-world-first-china-completes-mw-s.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261231-222410-science-world-first-china-completes-mw-s.jpg",
+      "created_at": "2026-12-31T22:24:10.335200+00:00",
+      "style": "science",
+      "slot": 20,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "Chinese researchers and partners ran a 80-hour sea trial off Guangdong that made hydrogen directly from seawater. A thin membrane lets only water vapor pass through, which is then turned into clean water for an electrolyser. The team, led by Xie Heping, hopes the method can use offshore wind power to make clean fuel at lower cost.\n\nSource: Interesting Engineering\nCover image: AI illustration",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20261231-222410-science-world-first-china-completes-mw-s-2.jpg",
+        "cards/20261231-222410-science-world-first-china-completes-mw-s-3.jpg",
+        "cards/20261231-222410-science-world-first-china-completes-mw-s-4.jpg",
+        "cards/20261231-222410-science-world-first-china-completes-mw-s-5.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20261231-222410-science-world-first-china-completes-mw-s.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261231-222410-science-world-first-china-completes-mw-s-2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261231-222410-science-world-first-china-completes-mw-s-3.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261231-222410-science-world-first-china-completes-mw-s-4.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261231-222410-science-world-first-china-completes-mw-s-5.jpg"
+      ]
+    },
+    {
+      "id": "20261231-233141-davido-cnn-new-years-eve-performance",
+      "story_id": "davido-cnn-new-years-eve-performance",
+      "file": "cards/20261231-233141-davido-cnn-new-years-eve-performance.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20261231-233141-davido-cnn-new-years-eve-performance.jpg",
+      "created_at": "2026-12-31T23:31:41.393428+00:00",
+      "style": "poster",
+      "slot": 0,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "Davido is set to perform on CNN's New Year's Eve broadcast, and his name is trending in US searches. Here's where to watch.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20261231-233141-davido-cnn-new-years-eve-performance-2.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20261231-233141-davido-cnn-new-years-eve-performance.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20261231-233141-davido-cnn-new-years-eve-performance-2.jpg"
+      ]
+    },
+    {
+      "id": "20270101-003432-quote-warren-buffett-11",
+      "story_id": "quote-warren-buffett-11",
+      "file": "cards/20270101-003432-quote-warren-buffett-11.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20270101-003432-quote-warren-buffett-11.jpg",
+      "created_at": "2027-01-01T00:34:32.980373+00:00",
+      "style": "quote",
+      "slot": 1,
+      "image": {
+        "source": "wikimedia",
+        "note": ""
+      },
+      "caption": "\u201cYou only have to do a very few things right in your life so long as you don't do too many things wrong.\u201d\n\nWarren Buffett, Former Chairman and CEO of Berkshire Hathaway\n\nSource: Quoted in My Warren Buffett Bible (2015)\nPhoto: USA International Trade Administration (public domain), cropped",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20270101-014633-quote-jeff-bezos-1",
+      "story_id": "quote-jeff-bezos-1",
+      "file": "cards/20270101-014633-quote-jeff-bezos-1.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20270101-014633-quote-jeff-bezos-1.jpg",
+      "created_at": "2027-01-01T01:46:33.966676+00:00",
+      "style": "quote",
+      "slot": 2,
+      "image": {
+        "source": "wikimedia",
+        "note": ""
+      },
+      "caption": "\u201cDay 2 is stasis. Followed by irrelevance.\u201d\n\nJeff Bezos, Founder of Amazon\n\nSource: 2016 Letter to Shareholders, Amazon\nPhoto: Seattle City Council from Seattle (CC BY 2.0), cropped",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20270101-014633-quote-jeff-bezos-1-2.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20270101-014633-quote-jeff-bezos-1.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270101-014633-quote-jeff-bezos-1-2.jpg"
+      ]
+    },
+    {
+      "id": "20270101-025234-science-nasa-s-osiris-apex-probe-used-ea",
+      "story_id": "science-nasa-s-osiris-apex-probe-used-earth-as-a-stand-in-to-practice-hunting-for-habita",
+      "file": "cards/20270101-025234-science-nasa-s-osiris-apex-probe-used-ea.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20270101-025234-science-nasa-s-osiris-apex-probe-used-ea.jpg",
+      "created_at": "2027-01-01T02:52:34.593961+00:00",
+      "style": "science",
+      "slot": 3,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "NASA's OSIRIS-APEX spacecraft imaged Earth during a gravity-assist flyby on its way to the asteroid Apophis. The team, led by Amy Simon, compared the probe's light readings with satellite photos of Earth. The comparison shows how oceans, clouds and land change the sunlight reflected from our planet. The work could help astronomers read faint light from distant planets.\n\nSource: Space.com\nCover image: AI illustration",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20270101-025234-science-nasa-s-osiris-apex-probe-used-ea-2.jpg",
+        "cards/20270101-025234-science-nasa-s-osiris-apex-probe-used-ea-3.jpg",
+        "cards/20270101-025234-science-nasa-s-osiris-apex-probe-used-ea-4.jpg",
+        "cards/20270101-025234-science-nasa-s-osiris-apex-probe-used-ea-5.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20270101-025234-science-nasa-s-osiris-apex-probe-used-ea.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270101-025234-science-nasa-s-osiris-apex-probe-used-ea-2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270101-025234-science-nasa-s-osiris-apex-probe-used-ea-3.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270101-025234-science-nasa-s-osiris-apex-probe-used-ea-4.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270101-025234-science-nasa-s-osiris-apex-probe-used-ea-5.jpg"
+      ]
+    },
+    {
+      "id": "20270101-035549-quote-elon-musk-1",
+      "story_id": "quote-elon-musk-1",
+      "file": "cards/20270101-035549-quote-elon-musk-1.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20270101-035549-quote-elon-musk-1.jpg",
+      "created_at": "2027-01-01T03:55:49.995622+00:00",
+      "style": "quote",
+      "slot": 4,
+      "image": {
+        "source": "wikimedia",
+        "note": ""
+      },
+      "caption": "\u201cWhen something is important enough, you do it even if the odds are not in your favor.\u201d\n\nElon Musk, CEO of Tesla and SpaceX\n\nSource: 60 Minutes (18 March 2012)\nPhoto: Steve Jurvetson (CC BY 2.0), cropped",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20270101-035549-quote-elon-musk-1-2.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20270101-035549-quote-elon-musk-1.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270101-035549-quote-elon-musk-1-2.jpg"
+      ]
+    },
+    {
+      "id": "20270101-045850-quote-albert-einstein-2",
+      "story_id": "quote-albert-einstein-2",
+      "file": "cards/20270101-045850-quote-albert-einstein-2.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20270101-045850-quote-albert-einstein-2.jpg",
+      "created_at": "2027-01-01T04:58:50.752664+00:00",
+      "style": "quote",
+      "slot": 5,
+      "image": {
+        "source": "wikimedia",
+        "note": ""
+      },
+      "caption": "\u201cTry to become not a man of success, but try rather to become a man of value.\u201d\n\nAlbert Einstein, Theoretical Physicist\n\nSource: LIFE magazine (2 May 1955)\nPhoto: Harris & Ewing Studio, active 1905 - 1977 (CC0), cropped",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20270101-045850-quote-albert-einstein-2-2.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20270101-045850-quote-albert-einstein-2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270101-045850-quote-albert-einstein-2-2.jpg"
+      ]
+    },
+    {
+      "id": "20270101-060339-alicia-keys-hosts-2027-grammys",
+      "story_id": "alicia-keys-hosts-2027-grammys",
+      "file": "cards/20270101-060339-alicia-keys-hosts-2027-grammys.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20270101-060339-alicia-keys-hosts-2027-grammys.jpg",
+      "created_at": "2027-01-01T06:03:39.802556+00:00",
+      "style": "classic",
+      "slot": 6,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "Alicia Keys is set to return as host of the 2027 Grammys, and the news is drawing strong search interest. Music fans are already looking ahead to the show.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20270101-071522-quote-nelson-mandela-4",
+      "story_id": "quote-nelson-mandela-4",
+      "file": "cards/20270101-071522-quote-nelson-mandela-4.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20270101-071522-quote-nelson-mandela-4.jpg",
+      "created_at": "2027-01-01T07:15:22.387105+00:00",
+      "style": "quote",
+      "slot": 7,
+      "image": {
+        "source": "wikimedia",
+        "note": ""
+      },
+      "caption": "\u201cThere is nothing like returning to a place that remains unchanged to find the ways in which you yourself have altered.\u201d\n\nNelson Mandela, Former President of South Africa\n\nSource: Long Walk to Freedom\nPhoto: Wikimedia Commons (no known copyright restrictions), cropped",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20270101-082736-quote-thomas-edison-1",
+      "story_id": "quote-thomas-edison-1",
+      "file": "cards/20270101-082736-quote-thomas-edison-1.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20270101-082736-quote-thomas-edison-1.jpg",
+      "created_at": "2027-01-01T08:27:36.735298+00:00",
+      "style": "quote",
+      "slot": 8,
+      "image": {
+        "source": "wikimedia",
+        "note": ""
+      },
+      "caption": "\u201cGenius is one percent inspiration, ninety-nine percent perspiration.\u201d\n\nThomas Edison, Inventor and Businessman\n\nSource: Spoken statement, claimed by Edison in a 1927 letter\nPhoto: Louis Bachrach, Bachrach Studios, restored by Michel Vuijlsteke (public domain), cropped",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20270101-082736-quote-thomas-edison-1-2.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20270101-082736-quote-thomas-edison-1.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270101-082736-quote-thomas-edison-1-2.jpg"
+      ]
+    },
+    {
+      "id": "20270101-093415-science-this-invisible-light-could-make-",
+      "story_id": "science-this-invisible-light-could-make-indoor-air-safer",
+      "file": "cards/20270101-093415-science-this-invisible-light-could-make-.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20270101-093415-science-this-invisible-light-could-make-.jpg",
+      "created_at": "2027-01-01T09:34:15.459217+00:00",
+      "style": "science",
+      "slot": 9,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "Researchers are testing far-UVC, a type of invisible ultraviolet light, to kill airborne germs indoors. Companies such as Aerolamp sell lamps that aim this light at the air people breathe. The light is filtered to be less harmful to skin and eyes than older UV systems. Experts say more independent testing in real buildings is needed before it can be trusted.\n\nSource: MIT Technology Review\nCover image: AI illustration",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20270101-093415-science-this-invisible-light-could-make--2.jpg",
+        "cards/20270101-093415-science-this-invisible-light-could-make--3.jpg",
+        "cards/20270101-093415-science-this-invisible-light-could-make--4.jpg",
+        "cards/20270101-093415-science-this-invisible-light-could-make--5.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20270101-093415-science-this-invisible-light-could-make-.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270101-093415-science-this-invisible-light-could-make--2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270101-093415-science-this-invisible-light-could-make--3.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270101-093415-science-this-invisible-light-could-make--4.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270101-093415-science-this-invisible-light-could-make--5.jpg"
+      ]
+    },
+    {
+      "id": "20270101-103815-quote-michael-jordan-2",
+      "story_id": "quote-michael-jordan-2",
+      "file": "cards/20270101-103815-quote-michael-jordan-2.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20270101-103815-quote-michael-jordan-2.jpg",
+      "created_at": "2027-01-01T10:38:15.522763+00:00",
+      "style": "quote",
+      "slot": 10,
+      "image": {
+        "source": "wikimedia",
+        "note": ""
+      },
+      "caption": "\u201cI've failed over and over and over again in my life. And that is why I succeed.\u201d\n\nMichael Jordan, Six-Time NBA Champion\n\nSource: Nike commercial \"Failure\" (1997)\nPhoto: United Press International (public domain), cropped",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20270101-103815-quote-michael-jordan-2-2.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20270101-103815-quote-michael-jordan-2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270101-103815-quote-michael-jordan-2-2.jpg"
+      ]
+    },
+    {
+      "id": "20270101-114133-quote-tim-cook-3",
+      "story_id": "quote-tim-cook-3",
+      "file": "cards/20270101-114133-quote-tim-cook-3.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20270101-114133-quote-tim-cook-3.jpg",
+      "created_at": "2027-01-01T11:41:33.230464+00:00",
+      "style": "quote",
+      "slot": 11,
+      "image": {
+        "source": "wikimedia",
+        "note": ""
+      },
+      "caption": "\u201cNo big challenge has ever been solved, and no lasting improvement has ever been achieved, unless people dare to try something different.\u201d\n\nTim Cook, Executive Chairman of Apple\n\nSource: Duke University commencement (2018)\nPhoto: Austin Community College (CC BY 2.0), cropped",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20270101-114133-quote-tim-cook-3-2.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20270101-114133-quote-tim-cook-3.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270101-114133-quote-tim-cook-3-2.jpg"
+      ]
+    },
+    {
+      "id": "20270101-125020-nancy-mace-ethics-review-housing-charges",
+      "story_id": "nancy-mace-ethics-review-housing-charges",
+      "file": "cards/20270101-125020-nancy-mace-ethics-review-housing-charges.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20270101-125020-nancy-mace-ethics-review-housing-charges.jpg",
+      "created_at": "2027-01-01T12:50:20.556760+00:00",
+      "style": "feature",
+      "slot": 12,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "An ethics review found Rep. Nancy Mace overcharged Congress for housing costs. The finding puts her expense claims under fresh scrutiny.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20270101-125020-nancy-mace-ethics-review-housing-charges-2.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20270101-125020-nancy-mace-ethics-review-housing-charges.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270101-125020-nancy-mace-ethics-review-housing-charges-2.jpg"
+      ]
+    },
+    {
+      "id": "20270101-135352-quote-henry-ford-3",
+      "story_id": "quote-henry-ford-3",
+      "file": "cards/20270101-135352-quote-henry-ford-3.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20270101-135352-quote-henry-ford-3.jpg",
+      "created_at": "2027-01-01T13:53:52.252132+00:00",
+      "style": "quote",
+      "slot": 13,
+      "image": {
+        "source": "wikimedia",
+        "note": ""
+      },
+      "caption": "\u201cThinking is the hardest work there is, which is the probable reason why so few engage in it.\u201d\n\nHenry Ford, Founder of Ford Motor Company\n\nSource: The Forum (April 1928)\nPhoto: Fred Hartsook (public domain), cropped",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20270101-150604-quote-richard-feynman-6",
+      "story_id": "quote-richard-feynman-6",
+      "file": "cards/20270101-150604-quote-richard-feynman-6.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20270101-150604-quote-richard-feynman-6.jpg",
+      "created_at": "2027-01-01T15:06:04.320887+00:00",
+      "style": "quote",
+      "slot": 14,
+      "image": {
+        "source": "wikimedia",
+        "note": ""
+      },
+      "caption": "\u201cThe fact that you are not sure means that it is possible that there is another way someday.\u201d\n\nRichard Feynman, Nobel Prize-Winning Physicist\n\nSource: The Meaning of It All (1999)\nPhoto: Wikimedia Commons (public domain), cropped",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20270101-150604-quote-richard-feynman-6-2.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20270101-150604-quote-richard-feynman-6.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270101-150604-quote-richard-feynman-6-2.jpg"
+      ]
+    },
+    {
+      "id": "20270101-161154-science-google-scientists-reverse-quantu",
+      "story_id": "science-google-scientists-reverse-quantum-scrambling-measure-magnetic-field-using-49-qub",
+      "file": "cards/20270101-161154-science-google-scientists-reverse-quantu.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20270101-161154-science-google-scientists-reverse-quantu.jpg",
+      "created_at": "2027-01-01T16:11:54.150203+00:00",
+      "style": "science",
+      "slot": 15,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "Google Quantum AI and the Unitary Foundation reversed quantum scrambling on a 49-qubit array. Qubits can hold 0 and 1 at the same time, so scrambled data can seem lost. The team ran the steps backward to bring it back, and used the same steps to measure a magnetic field. The work is a preprint that has not yet been peer reviewed.\n\nSource: Interesting Engineering\nCover image: AI illustration",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20270101-161154-science-google-scientists-reverse-quantu-2.jpg",
+        "cards/20270101-161154-science-google-scientists-reverse-quantu-3.jpg",
+        "cards/20270101-161154-science-google-scientists-reverse-quantu-4.jpg",
+        "cards/20270101-161154-science-google-scientists-reverse-quantu-5.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20270101-161154-science-google-scientists-reverse-quantu.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270101-161154-science-google-scientists-reverse-quantu-2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270101-161154-science-google-scientists-reverse-quantu-3.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270101-161154-science-google-scientists-reverse-quantu-4.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270101-161154-science-google-scientists-reverse-quantu-5.jpg"
+      ]
+    },
+    {
+      "id": "20270101-171615-quote-larry-ellison-2",
+      "story_id": "quote-larry-ellison-2",
+      "file": "cards/20270101-171615-quote-larry-ellison-2.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20270101-171615-quote-larry-ellison-2.jpg",
+      "created_at": "2027-01-01T17:16:15.502666+00:00",
+      "style": "quote",
+      "slot": 16,
+      "image": {
+        "source": "wikimedia",
+        "note": ""
+      },
+      "caption": "\u201cI had all the disadvantages necessary for success.\u201d\n\nLarry Ellison, Co-founder of Oracle\n\nSource: Fox Business interview (2018)\nPhoto: Oracle Corporate Communications (CC BY 2.0), cropped",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20270101-171615-quote-larry-ellison-2-2.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20270101-171615-quote-larry-ellison-2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270101-171615-quote-larry-ellison-2-2.jpg"
+      ]
+    },
+    {
+      "id": "20270101-182217-space-factory-funding",
+      "story_id": "space-factory-funding",
+      "file": "cards/20270101-182217-space-factory-funding.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20270101-182217-space-factory-funding.jpg",
+      "created_at": "2027-01-01T18:22:17.453940+00:00",
+      "style": "carousel",
+      "slot": 17,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "Space Factory is a Naples-based SpaceTech company working on atmospheric reentry and microgravity experimentation. The company completed the first close of a \u20ac2.4 million capital increase, with Graded Holding investing an additional \u20ac2.2 million and EPM joining with \u20ac200k. The money will mainly support the IREOS satellite programme and the company's industrial expansion.\n\nFOUNDERS: Norberto Salza\n\nINVESTORS: Graded Holding, EPM\n\nAMOUNT: \u20ac2,400,000\n\nHQ: Naples, Italy",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20270101-182217-space-factory-funding-2.jpg",
+        "cards/20270101-182217-space-factory-funding-3.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20270101-182217-space-factory-funding.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270101-182217-space-factory-funding-2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270101-182217-space-factory-funding-3.jpg"
+      ]
+    },
+    {
+      "id": "20270101-192744-bezos-ai-three-day-workweek-predictions",
+      "story_id": "bezos-ai-three-day-workweek-predictions",
+      "file": "cards/20270101-192744-bezos-ai-three-day-workweek-predictions.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20270101-192744-bezos-ai-three-day-workweek-predictions.jpg",
+      "created_at": "2027-01-01T19:27:44.155933+00:00",
+      "style": "poster",
+      "slot": 18,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "Jeff Bezos says AI will bring a three-day workweek and more single-income households. He says his AI startup now does in 12 hours what takes a team 6 to 9 months.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20270101-203815-quote-bill-gates-3",
+      "story_id": "quote-bill-gates-3",
+      "file": "cards/20270101-203815-quote-bill-gates-3.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20270101-203815-quote-bill-gates-3.jpg",
+      "created_at": "2027-01-01T20:38:15.420118+00:00",
+      "style": "quote",
+      "slot": 19,
+      "image": {
+        "source": "wikimedia",
+        "note": ""
+      },
+      "caption": "\u201cPeople will say a lot of things about me when I die, but I am determined that \"he died rich\" will not be one of them.\u201d\n\nBill Gates, Co-founder of Microsoft\n\nSource: Gates Notes (8 May 2025)\nPhoto: Kuhlmann /MSC (CC BY 3.0 de), cropped",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20270101-203815-quote-bill-gates-3-2.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20270101-203815-quote-bill-gates-3.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270101-203815-quote-bill-gates-3-2.jpg"
+      ]
+    },
+    {
+      "id": "20270101-214401-science-milestone-cancer-vaccine-hints-a",
+      "story_id": "science-milestone-cancer-vaccine-hints-at-what-comes-next",
+      "file": "cards/20270101-214401-science-milestone-cancer-vaccine-hints-a.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20270101-214401-science-milestone-cancer-vaccine-hints-a.jpg",
+      "created_at": "2027-01-01T21:44:01.352625+00:00",
+      "style": "science",
+      "slot": 20,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "Merck and Moderna tested a personalized mRNA cancer vaccine called intismeran in a Phase 3 trial with over 1,100 people with high-risk melanoma. The vaccine targets mutations unique to each tumor and was given alongside the drug pembrolizumab. It is not yet approved, and it is unclear how long the benefit lasts or whether it extends survival. If approved, it could guide vaccines for other cancers.\n\nSource: Singularity Hub\nCover image: AI illustration",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20270101-214401-science-milestone-cancer-vaccine-hints-a-2.jpg",
+        "cards/20270101-214401-science-milestone-cancer-vaccine-hints-a-3.jpg",
+        "cards/20270101-214401-science-milestone-cancer-vaccine-hints-a-4.jpg",
+        "cards/20270101-214401-science-milestone-cancer-vaccine-hints-a-5.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20270101-214401-science-milestone-cancer-vaccine-hints-a.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270101-214401-science-milestone-cancer-vaccine-hints-a-2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270101-214401-science-milestone-cancer-vaccine-hints-a-3.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270101-214401-science-milestone-cancer-vaccine-hints-a-4.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270101-214401-science-milestone-cancer-vaccine-hints-a-5.jpg"
+      ]
+    },
+    {
+      "id": "20270101-225133-aj-dybantsa-wizards-draymond-green-rumor",
+      "story_id": "aj-dybantsa-wizards-draymond-green-rumors",
+      "file": "cards/20270101-225133-aj-dybantsa-wizards-draymond-green-rumor.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20270101-225133-aj-dybantsa-wizards-draymond-green-rumor.jpg",
+      "created_at": "2027-01-01T22:51:33.376682+00:00",
+      "style": "poster",
+      "slot": 0,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "Trending searches point to Wizards rumors about how AJ Dybantsa feels about Draymond Green after the Anthony Davis trade. The reports say the two may not share the court.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20270101-225133-aj-dybantsa-wizards-draymond-green-rumor-2.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20270101-225133-aj-dybantsa-wizards-draymond-green-rumor.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270101-225133-aj-dybantsa-wizards-draymond-green-rumor-2.jpg"
+      ]
+    },
+    {
+      "id": "20270101-235436-quote-john-d-rockefeller-1",
+      "story_id": "quote-john-d-rockefeller-1",
+      "file": "cards/20270101-235436-quote-john-d-rockefeller-1.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20270101-235436-quote-john-d-rockefeller-1.jpg",
+      "created_at": "2027-01-01T23:54:36.790906+00:00",
+      "style": "quote",
+      "slot": 1,
+      "image": {
+        "source": "wikimedia",
+        "note": ""
+      },
+      "caption": "\u201cI do not think that there is any other quality so essential to success of any kind as the quality of perseverance.\u201d\n\nJohn D. Rockefeller, Founder of Standard Oil\n\nSource: How They Succeeded (1901)\nPhoto: Published by Scientific American Compiling Dep't, New York. 1907. (public domain), cropped",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20270102-005733-quote-arnold-schwarzenegger-1",
+      "story_id": "quote-arnold-schwarzenegger-1",
+      "file": "cards/20270102-005733-quote-arnold-schwarzenegger-1.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20270102-005733-quote-arnold-schwarzenegger-1.jpg",
+      "created_at": "2027-01-02T00:57:33.542516+00:00",
+      "style": "quote",
+      "slot": 2,
+      "image": {
+        "source": "wikimedia",
+        "note": ""
+      },
+      "caption": "\u201cYou can't climb the ladder of success with your hands in your pockets.\u201d\n\nArnold Schwarzenegger, Actor and Former Governor of California\n\nSource: University of Southern California commencement (2009)\nPhoto: State of California (public domain), cropped",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20270102-005733-quote-arnold-schwarzenegger-1-2.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20270102-005733-quote-arnold-schwarzenegger-1.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270102-005733-quote-arnold-schwarzenegger-1-2.jpg"
+      ]
+    },
+    {
+      "id": "20270102-021044-science-curved-chip-wiring-passes-electr",
+      "story_id": "science-curved-chip-wiring-passes-electrical-tests-at-an-18nm-pitch-using-high-na-euv",
+      "file": "cards/20270102-021044-science-curved-chip-wiring-passes-electr.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20270102-021044-science-curved-chip-wiring-passes-electr.jpg",
+      "created_at": "2027-01-02T02:10:44.707895+00:00",
+      "style": "science",
+      "slot": 3,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "Samsung, Imec and ASML printed curved metal wiring with an 18-nanometer pitch in a single process step. The work used high-NA extreme ultraviolet lithography, a light-based printing method. Curved shapes let designers connect neighboring lines with fewer extra layers and vias. The approach could help future chips route signals more efficiently.\n\nSource: Interesting Engineering\nCover image: AI illustration",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20270102-021044-science-curved-chip-wiring-passes-electr-2.jpg",
+        "cards/20270102-021044-science-curved-chip-wiring-passes-electr-3.jpg",
+        "cards/20270102-021044-science-curved-chip-wiring-passes-electr-4.jpg",
+        "cards/20270102-021044-science-curved-chip-wiring-passes-electr-5.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20270102-021044-science-curved-chip-wiring-passes-electr.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270102-021044-science-curved-chip-wiring-passes-electr-2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270102-021044-science-curved-chip-wiring-passes-electr-3.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270102-021044-science-curved-chip-wiring-passes-electr-4.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270102-021044-science-curved-chip-wiring-passes-electr-5.jpg"
+      ]
+    },
+    {
+      "id": "20270102-031421-quote-charlie-munger-3",
+      "story_id": "quote-charlie-munger-3",
+      "file": "cards/20270102-031421-quote-charlie-munger-3.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20270102-031421-quote-charlie-munger-3.jpg",
+      "created_at": "2027-01-02T03:14:21.170617+00:00",
+      "style": "quote",
+      "slot": 4,
+      "image": {
+        "source": "wikimedia",
+        "note": ""
+      },
+      "caption": "\u201cShow me the incentive and I will show you the outcome.\u201d\n\nCharlie Munger, Former Vice Chairman of Berkshire Hathaway\n\nSource: Attributed, via Wikiquote\nPhoto: Nick Webb (CC BY 2.0), cropped",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20270102-031421-quote-charlie-munger-3-2.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20270102-031421-quote-charlie-munger-3.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270102-031421-quote-charlie-munger-3-2.jpg"
+      ]
+    },
+    {
+      "id": "20270102-041732-quote-oprah-winfrey-1",
+      "story_id": "quote-oprah-winfrey-1",
+      "file": "cards/20270102-041732-quote-oprah-winfrey-1.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20270102-041732-quote-oprah-winfrey-1.jpg",
+      "created_at": "2027-01-02T04:17:32.146822+00:00",
+      "style": "quote",
+      "slot": 5,
+      "image": {
+        "source": "wikimedia",
+        "note": ""
+      },
+      "caption": "\u201cWhat other people label or might try to call failure, I have learned is just God's way of pointing you in a new direction.\u201d\n\nOprah Winfrey, Media Entrepreneur\n\nSource: Howard University commencement (2007)\nPhoto: https://www.flickr.com/photos/aphrodite-in-nyc (CC BY 2.0), cropped",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20270102-041732-quote-oprah-winfrey-1-2.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20270102-041732-quote-oprah-winfrey-1.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270102-041732-quote-oprah-winfrey-1-2.jpg"
+      ]
+    },
+    {
+      "id": "20270102-052311-neemias-queta-jaren-jackson-shoving-matc",
+      "story_id": "neemias-queta-jaren-jackson-shoving-match",
+      "file": "cards/20270102-052311-neemias-queta-jaren-jackson-shoving-matc.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20270102-052311-neemias-queta-jaren-jackson-shoving-matc.jpg",
+      "created_at": "2027-01-02T05:23:11.743767+00:00",
+      "style": "classic",
+      "slot": 6,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "Neemias Queta and Jaren Jackson Jr. got into a shoving match in the Celtics-Jazz game, and both were hit with double technical fouls. The flare-up is one of the most searched NBA moments right now.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20270102-063605-quote-muhammad-ali-3",
+      "story_id": "quote-muhammad-ali-3",
+      "file": "cards/20270102-063605-quote-muhammad-ali-3.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20270102-063605-quote-muhammad-ali-3.jpg",
+      "created_at": "2027-01-02T06:36:05.450798+00:00",
+      "style": "quote",
+      "slot": 7,
+      "image": {
+        "source": "wikimedia",
+        "note": ""
+      },
+      "caption": "\u201cAge is whatever you think it is. You are as old as you think you are.\u201d\n\nMuhammad Ali, Three-Time Heavyweight Champion\n\nSource: Quoted in Jet magazine (August 1992)\nPhoto: Ira Rosenberg (public domain), cropped",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      }
+    },
+    {
+      "id": "20270102-075022-intodna-funding",
+      "story_id": "intodna-funding",
+      "file": "cards/20270102-075022-intodna-funding.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20270102-075022-intodna-funding.jpg",
+      "created_at": "2027-01-02T07:50:22.965694+00:00",
+      "style": "carousel",
+      "slot": 8,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "intoDNA is a Krakow-based biotech company that gives drug developers and clinicians insight into DNA damage and repair. The company raised \u20ac1 million in an early-stage round led by Bitspiration VC, its first investment from the Biotech III fund. The money will support commercial growth in the US and entry into companion diagnostics.\n\nFOUNDERS: Magda Kordon-Kiszala & Kamil Solarczyk & Mirek Zar\u0119bski\n\nINVESTORS: Bitspiration VC\n\nAMOUNT: \u20ac1,000,000\n\nHQ: Krakow, Poland",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20270102-075022-intodna-funding-2.jpg",
+        "cards/20270102-075022-intodna-funding-3.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20270102-075022-intodna-funding.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270102-075022-intodna-funding-2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270102-075022-intodna-funding-3.jpg"
+      ]
+    },
+    {
+      "id": "20270102-090435-science-new-multi-ion-optical-clocks-boo",
+      "story_id": "science-new-multi-ion-optical-clocks-boost-stability-and-measure-time-to-17-digit-precis",
+      "file": "cards/20270102-090435-science-new-multi-ion-optical-clocks-boo.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20270102-090435-science-new-multi-ion-optical-clocks-boo.jpg",
+      "created_at": "2027-01-02T09:04:35.587411+00:00",
+      "style": "science",
+      "slot": 9,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "Researchers at the Weizmann Institute of Science in Israel built optical clocks that use several charged atoms at once. Each clock holds its ions in electric fields and cools them near absolute zero. Adding more ions made the clocks more stable without losing accuracy. The work could help redefine the second and support future measurements of time and gravity.\n\nSource: Interesting Engineering\nCover image: AI illustration",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20270102-090435-science-new-multi-ion-optical-clocks-boo-2.jpg",
+        "cards/20270102-090435-science-new-multi-ion-optical-clocks-boo-3.jpg",
+        "cards/20270102-090435-science-new-multi-ion-optical-clocks-boo-4.jpg",
+        "cards/20270102-090435-science-new-multi-ion-optical-clocks-boo-5.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20270102-090435-science-new-multi-ion-optical-clocks-boo.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270102-090435-science-new-multi-ion-optical-clocks-boo-2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270102-090435-science-new-multi-ion-optical-clocks-boo-3.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270102-090435-science-new-multi-ion-optical-clocks-boo-4.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270102-090435-science-new-multi-ion-optical-clocks-boo-5.jpg"
+      ]
+    },
+    {
+      "id": "20270102-100828-quote-mark-zuckerberg-2",
+      "story_id": "quote-mark-zuckerberg-2",
+      "file": "cards/20270102-100828-quote-mark-zuckerberg-2.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20270102-100828-quote-mark-zuckerberg-2.jpg",
+      "created_at": "2027-01-02T10:08:28.037939+00:00",
+      "style": "quote",
+      "slot": 10,
+      "image": {
+        "source": "wikimedia",
+        "note": ""
+      },
+      "caption": "\u201cChange starts local. Even global changes start small.\u201d\n\nMark Zuckerberg, CEO of Meta\n\nSource: Harvard commencement speech (2017)\nPhoto: JD Lasica from Pleasanton, CA, US (CC BY 2.0), cropped",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20270102-100828-quote-mark-zuckerberg-2-2.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20270102-100828-quote-mark-zuckerberg-2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270102-100828-quote-mark-zuckerberg-2-2.jpg"
+      ]
+    },
+    {
+      "id": "20270102-111151-quote-michael-dell-2",
+      "story_id": "quote-michael-dell-2",
+      "file": "cards/20270102-111151-quote-michael-dell-2.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20270102-111151-quote-michael-dell-2.jpg",
+      "created_at": "2027-01-02T11:11:51.823932+00:00",
+      "style": "quote",
+      "slot": 11,
+      "image": {
+        "source": "wikimedia",
+        "note": ""
+      },
+      "caption": "\u201cYou don't have to be a genius or a visionary or even a college graduate to be successful. You just need a framework and a dream.\u201d\n\nMichael Dell, Founder of Dell Technologies\n\nSource: Quoted in Entrepreneur (2012)\nPhoto: Oracle PR from Redwood Shores, Calif., USA (CC BY 2.0), cropped",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": true,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20270102-111151-quote-michael-dell-2-2.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20270102-111151-quote-michael-dell-2.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270102-111151-quote-michael-dell-2-2.jpg"
+      ]
+    },
+    {
+      "id": "20270102-121735-brighton-vs-man-united-premier-league-pr",
+      "story_id": "brighton-vs-man-united-premier-league-preview",
+      "file": "cards/20270102-121735-brighton-vs-man-united-premier-league-pr.jpg",
+      "url": "https://sauravpoudel10.github.io/404/cards/20270102-121735-brighton-vs-man-united-premier-league-pr.jpg",
+      "created_at": "2027-01-02T12:17:35.906137+00:00",
+      "style": "feature",
+      "slot": 12,
+      "image": {
+        "source": "batch",
+        "note": "",
+        "model": "gemini-nano-banana-3"
+      },
+      "caption": "Brighton hosts Manchester United in a Premier League match that is drawing heavy US search interest, with live updates and team news available. Fans are tuning in for the score and commentary.",
+      "extra": false,
+      "posted": {
+        "instagram": true,
+        "facebook": true,
+        "x": false,
+        "tiktok": false
+      },
+      "slide_files": [
+        "cards/20270102-121735-brighton-vs-man-united-premier-league-pr-2.jpg"
+      ],
+      "slides": [
+        "https://sauravpoudel10.github.io/404/cards/20270102-121735-brighton-vs-man-united-premier-league-pr.jpg",
+        "https://sauravpoudel10.github.io/404/cards/20270102-121735-brighton-vs-man-united-premier-league-pr-2.jpg"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "story_id": "us-net-migration-negative-17-states-shrinking",
+      "seen_at": "2026-12-19T12:22:28.164399+00:00"
+    },
+    {
+      "story_id": "iran-hormuz-tanker-attacks-200-ships",
+      "seen_at": "2026-12-19T13:37:04.535810+00:00"
+    },
+    {
+      "story_id": "pslf-forgiveness-credit-may-be-lost",
+      "seen_at": "2026-12-19T14:53:11.074703+00:00"
+    },
+    {
+      "story_id": "lionsbot-84m-cleaning-robot-raise",
+      "seen_at": "2026-12-19T16:07:45.327523+00:00"
+    },
+    {
+      "story_id": "trump-kim-jong-un-meeting-troops-south-korea",
+      "seen_at": "2026-12-19T17:23:51.045335+00:00"
+    },
+    {
+      "story_id": "avengers-doomsday-180m-opening-day-record",
+      "seen_at": "2026-12-19T18:38:31.844437+00:00"
+    },
+    {
+      "story_id": "us-caribbean-boat-strike-fourth-in-17-days",
+      "seen_at": "2026-12-19T19:53:52.688475+00:00"
+    },
+    {
+      "story_id": "texas-tech-castellanos-cfp-court-ruling",
+      "seen_at": "2026-12-19T21:06:46.019327+00:00"
+    },
+    {
+      "story_id": "russia-hidden-draft-100k-monthly-losses-2027",
+      "seen_at": "2026-12-19T22:21:05.252196+00:00"
+    },
+    {
+      "story_id": "artly-8-8m-coffee-robot-raise",
+      "seen_at": "2026-12-19T23:31:44.461612+00:00"
+    },
+    {
+      "story_id": "somali-refugees-deportation-4000",
+      "seen_at": "2026-12-20T00:46:36.548482+00:00"
+    },
+    {
+      "story_id": "us-pacific-boat-strike-three-survivors-rescued",
+      "seen_at": "2026-12-20T01:57:05.799587+00:00"
+    },
+    {
+      "story_id": "ciara-russell-wilson-19-acre-home",
+      "seen_at": "2026-12-20T03:14:30.322314+00:00"
+    },
+    {
+      "story_id": "newcleo-nuclear-stock-61-percent-day",
+      "seen_at": "2026-12-20T04:29:28.738141+00:00"
+    },
+    {
+      "story_id": "israel-west-bank-large-scale-operation",
+      "seen_at": "2026-12-20T05:45:09.829365+00:00"
+    },
+    {
+      "story_id": "ohio-supreme-court-upholds-youth-gender-care-ban",
+      "seen_at": "2026-12-20T06:59:24.982403+00:00"
+    },
+    {
+      "story_id": "kello-3-71m-peak-xv-raise",
+      "seen_at": "2026-12-20T08:15:04.300093+00:00"
+    },
+    {
+      "story_id": "iowa-tennessee-cfp-25-24",
+      "seen_at": "2026-12-20T09:31:30.319183+00:00"
+    },
+    {
+      "story_id": "ukraine-st-petersburg-oil-terminal-1000-drones",
+      "seen_at": "2026-12-20T10:46:05.903089+00:00"
+    },
+    {
+      "story_id": "sk-hynix-us-ipo-falls-10-percent",
+      "seen_at": "2026-12-20T12:01:54.164747+00:00"
+    },
+    {
+      "story_id": "stone-countertop-lung-disease-41-dead",
+      "seen_at": "2026-12-20T13:17:37.474142+00:00"
+    },
+    {
+      "story_id": "houthi-jeddah-gas-company-drone-strike",
+      "seen_at": "2026-12-20T14:32:43.760892+00:00"
+    },
+    {
+      "story_id": "al-nassr-al-kholood-saudi-super-cup",
+      "seen_at": "2026-12-20T15:50:16.989453+00:00"
+    },
+    {
+      "story_id": "skillmatics-rs600-crore-raise",
+      "seen_at": "2026-12-20T17:04:28.311147+00:00"
+    },
+    {
+      "story_id": "senate-confirms-100-trump-nominees-2026",
+      "seen_at": "2026-12-20T18:19:33.954938+00:00"
+    },
+    {
+      "story_id": "titans-colts-cam-ward-17th-td-14-0",
+      "seen_at": "2026-12-20T19:30:39.663948+00:00"
+    },
+    {
+      "story_id": "mali-military-strike-10-civilians",
+      "seen_at": "2026-12-20T20:44:50.998193+00:00"
+    },
+    {
+      "story_id": "nfl-week-15-jaguars-panthers-clinch-3-eliminated",
+      "seen_at": "2026-12-20T22:00:11.443982+00:00"
+    },
+    {
+      "story_id": "ukraine-eu-9-85-billion-aid-zelensky",
+      "seen_at": "2026-12-20T23:16:03.636961+00:00"
+    },
+    {
+      "story_id": "savitar-45m-rmb-capitalworks-raise",
+      "seen_at": "2026-12-21T00:30:28.343729+00:00"
+    },
+    {
+      "story_id": "us-annual-defense-bill-fails-first-time",
+      "seen_at": "2026-12-21T01:45:23.159903+00:00"
+    },
+    {
+      "story_id": "ukraine-ballistic-missile-moscow-claim",
+      "seen_at": "2026-12-21T02:57:06.310890+00:00"
+    },
+    {
+      "story_id": "beyonce-948-collector-box-vinyl-fans",
+      "seen_at": "2026-12-21T04:12:21.867123+00:00"
+    },
+    {
+      "story_id": "tesla-stock-jumps-13-percent-week",
+      "seen_at": "2026-12-21T05:26:37.185074+00:00"
+    },
+    {
+      "story_id": "crimea-kerch-bridge-rail-strikes",
+      "seen_at": "2026-12-21T06:42:30.421305+00:00"
+    },
+    {
+      "story_id": "oklahoma-sues-doj-epstein-files-law",
+      "seen_at": "2026-12-21T07:57:53.011478+00:00"
+    },
+    {
+      "story_id": "desert-ant-labs-23m-seed-on-device-ai",
+      "seen_at": "2026-12-21T09:16:17.874342+00:00"
+    },
+    {
+      "story_id": "vance-turning-point-hecklers-booed",
+      "seen_at": "2026-12-21T10:31:09.874532+00:00"
+    },
+    {
+      "story_id": "israel-hamas-disarm-ultimatum-90-days",
+      "seen_at": "2026-12-21T11:45:42.542919+00:00"
+    },
+    {
+      "story_id": "dell-stock-up-181-percent-10x-forward-earnings",
+      "seen_at": "2026-12-21T13:01:17.715360+00:00"
+    },
+    {
+      "story_id": "sea-tac-snow-ice-500-flight-cancellations",
+      "seen_at": "2026-12-21T14:16:00.576287+00:00"
+    },
+    {
+      "story_id": "russia-zaporizhzhia-strikes-fivefold-ukraine-military",
+      "seen_at": "2026-12-21T15:30:40.684296+00:00"
+    },
+    {
+      "story_id": "trump-accounts-1000-gift-kids",
+      "seen_at": "2026-12-21T16:44:38.874371+00:00"
+    },
+    {
+      "story_id": "catharos-68m-direct-air-capture-raise",
+      "seen_at": "2026-12-21T17:58:15.647477+00:00"
+    },
+    {
+      "story_id": "trump-taxpayer-billions-private-companies",
+      "seen_at": "2026-12-21T19:15:56.699920+00:00"
+    },
+    {
+      "story_id": "spacex-starship-fuel-leak-halts-countdown",
+      "seen_at": "2026-12-21T20:30:57.235382+00:00"
+    },
+    {
+      "story_id": "iraq-car-attack-four-killed-us-forces",
+      "seen_at": "2026-12-21T21:44:36.999338+00:00"
+    },
+    {
+      "story_id": "richard-portnow-death-sopranos-79",
+      "seen_at": "2026-12-21T22:59:31.952744+00:00"
+    },
+    {
+      "story_id": "gaza-strikes-kill-seven-health-officials",
+      "seen_at": "2026-12-22T00:16:47.807891+00:00"
+    },
+    {
+      "story_id": "sterling-30m-ai-investing-raise",
+      "seen_at": "2026-12-22T01:36:58.404262+00:00"
+    },
+    {
+      "story_id": "us-house-chips-export-control-bill-to-trump",
+      "seen_at": "2026-12-22T02:51:57.849345+00:00"
+    },
+    {
+      "story_id": "russia-oil-output-23-year-low-drones",
+      "seen_at": "2026-12-22T04:06:41.868204+00:00"
+    },
+    {
+      "story_id": "pacers-132-124-clippers-dec-20",
+      "seen_at": "2026-12-22T05:21:42.338650+00:00"
+    },
+    {
+      "story_id": "viking-therapeutics-stock-plunges-21-percent",
+      "seen_at": "2026-12-22T06:38:34.290454+00:00"
+    },
+    {
+      "story_id": "us-cuba-military-threats-escalate",
+      "seen_at": "2026-12-22T07:52:09.250917+00:00"
+    },
+    {
+      "story_id": "us-winter-storm-power-outages-christmas",
+      "seen_at": "2026-12-22T09:06:20.478756+00:00"
+    },
+    {
+      "story_id": "pickle-73m-ai-assistant-raise",
+      "seen_at": "2026-12-22T10:21:41.032860+00:00"
+    },
+    {
+      "story_id": "six-flags-x2-coaster-regulators-14-4-percent-drop",
+      "seen_at": "2026-12-22T11:36:41.380029+00:00"
+    },
+    {
+      "story_id": "kyiv-claims-100-sq-km-donbas-reclaimed",
+      "seen_at": "2026-12-22T12:50:15.620584+00:00"
+    },
+    {
+      "story_id": "amgen-stock-up-45-percent-passes-average-target",
+      "seen_at": "2026-12-22T14:06:04.644680+00:00"
+    },
+    {
+      "story_id": "buffalo-market-shooter-hate-crime-conviction",
+      "seen_at": "2026-12-22T15:20:15.595811+00:00"
+    },
+    {
+      "story_id": "iran-blames-us-iraq-drone-strike-three-iranians",
+      "seen_at": "2026-12-22T16:28:58.818904+00:00"
+    },
+    {
+      "story_id": "nolan-wells-autopsy-petition",
+      "seen_at": "2026-12-22T17:41:21.601644+00:00"
+    },
+    {
+      "story_id": "elixrbio-15m-seed-gray-hair",
+      "seen_at": "2026-12-22T18:53:25.530274+00:00"
+    },
+    {
+      "story_id": "california-mountain-snow-100-cars-trapped",
+      "seen_at": "2026-12-22T20:06:01.949473+00:00"
+    },
+    {
+      "story_id": "joe-buck-aikman-hall-of-fame-jab",
+      "seen_at": "2026-12-22T21:16:25.427661+00:00"
+    },
+    {
+      "story_id": "ukraine-russia-no-sign-holiday-ceasefires",
+      "seen_at": "2026-12-22T22:29:02.798862+00:00"
+    },
+    {
+      "story_id": "turkey-van-5-4-magnitude-quake",
+      "seen_at": "2026-12-22T23:42:16.942421+00:00"
+    },
+    {
+      "story_id": "iran-refers-uae-un-security-council-strikes-claim",
+      "seen_at": "2026-12-23T00:55:54.054014+00:00"
+    },
+    {
+      "story_id": "metafin-16m-clean-energy-raise",
+      "seen_at": "2026-12-23T02:06:25.417412+00:00"
+    },
+    {
+      "story_id": "sheng-thao-convicted-bribery-oakland",
+      "seen_at": "2026-12-23T03:18:58.539052+00:00"
+    },
+    {
+      "story_id": "eisenkot-trump-first-talks-iran-gaza",
+      "seen_at": "2026-12-23T04:31:28.063909+00:00"
+    },
+    {
+      "story_id": "will-smith-apple-tv-sci-fi-redemption",
+      "seen_at": "2026-12-23T05:43:59.368048+00:00"
+    },
+    {
+      "story_id": "alphabet-stock-up-10-5-percent-gemini-helium",
+      "seen_at": "2026-12-23T06:57:36.614479+00:00"
+    },
+    {
+      "story_id": "taliban-pakistan-air-strike-12-killed",
+      "seen_at": "2026-12-23T08:09:52.060152+00:00"
+    },
+    {
+      "story_id": "judge-blocks-title-x-grant-conditions",
+      "seen_at": "2026-12-23T09:18:27.941407+00:00"
+    },
+    {
+      "story_id": "aetherquist-14m-seed-ai-chips",
+      "seen_at": "2026-12-23T10:31:01.962863+00:00"
+    },
+    {
+      "story_id": "clint-eastwood-dies-96",
+      "seen_at": "2026-12-23T11:43:12.841896+00:00"
+    },
+    {
+      "story_id": "thailand-seeks-russia-help-tracing-39-thais",
+      "seen_at": "2026-12-23T12:55:10.078997+00:00"
+    },
+    {
+      "story_id": "taiwan-semiconductor-down-25-percent-3-months",
+      "seen_at": "2026-12-23T14:08:38.939219+00:00"
+    },
+    {
+      "story_id": "us-bans-chinese-cars-15-years",
+      "seen_at": "2026-12-23T15:22:08.808784+00:00"
+    },
+    {
+      "story_id": "iran-attacks-ships-off-iraq-baghdad-objects",
+      "seen_at": "2026-12-23T16:38:47.533078+00:00"
+    },
+    {
+      "story_id": "steelers-fire-mike-mccarthy-phil-remark",
+      "seen_at": "2026-12-23T17:51:52.620362+00:00"
+    },
+    {
+      "story_id": "bounce-27m-sofina-eicher-raise",
+      "seen_at": "2026-12-23T19:04:03.595416+00:00"
+    },
+    {
+      "story_id": "flock-cameras-mapped-130000",
+      "seen_at": "2026-12-23T20:16:51.509406+00:00"
+    },
+    {
+      "story_id": "eagles-saquon-barkley-injured-reserve",
+      "seen_at": "2026-12-23T21:32:03.385837+00:00"
+    },
+    {
+      "story_id": "trump-no-immediate-iran-military-plan",
+      "seen_at": "2026-12-23T22:44:01.278958+00:00"
+    },
+    {
+      "story_id": "76ers-lebron-james-ruled-out-rockets",
+      "seen_at": "2026-12-23T23:56:28.250647+00:00"
+    },
+    {
+      "story_id": "imf-ukraine-debt-1-6-billion-funding",
+      "seen_at": "2026-12-24T01:09:29.034013+00:00"
+    },
+    {
+      "story_id": "palo-alto-terra-550m-acquisition",
+      "seen_at": "2026-12-24T02:24:21.029623+00:00"
+    },
+    {
+      "story_id": "trump-sidelines-36000-truckers-english-proficiency",
+      "seen_at": "2026-12-24T03:37:23.109743+00:00"
+    },
+    {
+      "story_id": "gaza-international-force-february",
+      "seen_at": "2026-12-24T04:50:15.243004+00:00"
+    },
+    {
+      "story_id": "mavericks-beat-warriors-128-118-dec-22",
+      "seen_at": "2026-12-24T06:02:07.757563+00:00"
+    },
+    {
+      "story_id": "dell-stock-186-percent-ytd-rally",
+      "seen_at": "2026-12-24T08:27:01.528520+00:00"
+    },
+    {
+      "story_id": "russia-strikes-icrc-kyiv-office-before-ceasefire",
+      "seen_at": "2026-12-24T09:39:19.951890+00:00"
+    },
+    {
+      "story_id": "texas-warehouse-collapse-3-workers-killed",
+      "seen_at": "2026-12-24T10:51:22.547406+00:00"
+    },
+    {
+      "story_id": "good-protein-c128m-alt-protein-round",
+      "seen_at": "2026-12-24T12:07:27.173191+00:00"
+    },
+    {
+      "story_id": "gonzalez-fined-mahomes-hit",
+      "seen_at": "2026-12-24T13:23:03.254019+00:00"
+    },
+    {
+      "story_id": "ukraine-allies-48-hour-truce-january",
+      "seen_at": "2026-12-24T14:38:19.131459+00:00"
+    },
+    {
+      "story_id": "dutch-court-bans-meta-glasses-sales",
+      "seen_at": "2026-12-24T15:55:01.511079+00:00"
+    },
+    {
+      "story_id": "quote-sam-altman-5",
+      "seen_at": "2026-12-24T17:06:37.213322+00:00"
+    },
+    {
+      "story_id": "cyera-funding",
+      "seen_at": "2026-12-24T18:20:40.489943+00:00"
+    },
+    {
+      "story_id": "netanyahu-iran-strike-plans-shelved",
+      "seen_at": "2026-12-24T19:26:48.490566+00:00"
+    },
+    {
+      "story_id": "quote-paul-graham-6",
+      "seen_at": "2026-12-24T20:29:04.571222+00:00"
+    },
+    {
+      "story_id": "earendil-funding",
+      "seen_at": "2026-12-24T21:40:35.680391+00:00"
+    },
+    {
+      "story_id": "brooklyn-subway-assault-death-ruled-homicide",
+      "seen_at": "2026-12-24T22:44:41.589035+00:00"
+    },
+    {
+      "story_id": "quote-steve-jobs-5",
+      "seen_at": "2026-12-24T23:56:39.462181+00:00"
+    },
+    {
+      "story_id": "gaza-strikes-kill-three-hospital-generator",
+      "seen_at": "2026-12-25T01:10:45.022199+00:00"
+    },
+    {
+      "story_id": "eagles-mckee-starts-thursday-texans",
+      "seen_at": "2026-12-25T02:18:39.131930+00:00"
+    },
+    {
+      "story_id": "quote-warren-buffett-5",
+      "seen_at": "2026-12-25T03:30:34.895183+00:00"
+    },
+    {
+      "story_id": "crux-funding",
+      "seen_at": "2026-12-25T04:45:47.467403+00:00"
+    },
+    {
+      "story_id": "ukraine-christmas-truce-holds",
+      "seen_at": "2026-12-25T06:00:18.286091+00:00"
+    },
+    {
+      "story_id": "quote-jeff-bezos-2",
+      "seen_at": "2026-12-25T07:12:48.363644+00:00"
+    },
+    {
+      "story_id": "sterling-funding",
+      "seen_at": "2026-12-25T08:19:48.175393+00:00"
+    },
+    {
+      "story_id": "shakira-puerto-rico-tourism-28m",
+      "seen_at": "2026-12-25T09:25:21.512784+00:00"
+    },
+    {
+      "story_id": "quote-elon-musk-4",
+      "seen_at": "2026-12-25T10:37:03.386856+00:00"
+    },
+    {
+      "story_id": "desert-ant-labs-funding",
+      "seen_at": "2026-12-25T11:51:35.232056+00:00"
+    },
+    {
+      "story_id": "tamir-nimrodi-idf-probe-airstrike",
+      "seen_at": "2026-12-25T13:06:00.562899+00:00"
+    },
+    {
+      "story_id": "quote-albert-einstein-3",
+      "seen_at": "2026-12-25T14:09:09.230625+00:00"
+    },
+    {
+      "story_id": "obin-funding",
+      "seen_at": "2026-12-25T15:14:26.419381+00:00"
+    },
+    {
+      "story_id": "netflix-thriller-660-million-minutes",
+      "seen_at": "2026-12-25T16:21:29.922222+00:00"
+    },
+    {
+      "story_id": "quote-nelson-mandela-3",
+      "seen_at": "2026-12-25T17:33:22.630697+00:00"
+    },
+    {
+      "story_id": "bionit-labs-funding",
+      "seen_at": "2026-12-25T18:47:26.149201+00:00"
+    },
+    {
+      "story_id": "iran-vows-us-ai-infrastructure-threat",
+      "seen_at": "2026-12-25T19:52:53.790454+00:00"
+    },
+    {
+      "story_id": "quote-thomas-edison-3",
+      "seen_at": "2026-12-25T20:55:09.539194+00:00"
+    },
+    {
+      "story_id": "axis-funding",
+      "seen_at": "2026-12-25T22:01:22.628500+00:00"
+    },
+    {
+      "story_id": "australia-v-new-zealand-third-test-mcg",
+      "seen_at": "2026-12-25T23:06:05.063661+00:00"
+    },
+    {
+      "story_id": "quote-michael-jordan-1",
+      "seen_at": "2026-12-26T00:08:18.997481+00:00"
+    },
+    {
+      "story_id": "trump-weighs-military-action-cuba",
+      "seen_at": "2026-12-26T01:22:51.859717+00:00"
+    },
+    {
+      "story_id": "jason-myers-1000-points-57-yard-fg",
+      "seen_at": "2026-12-26T02:38:09.328274+00:00"
+    },
+    {
+      "story_id": "quote-tim-cook-2",
+      "seen_at": "2026-12-26T03:40:14.561434+00:00"
+    },
+    {
+      "story_id": "elephantech-funding",
+      "seen_at": "2026-12-26T04:54:37.238062+00:00"
+    },
+    {
+      "story_id": "kyiv-residential-buildings-damaged-since-2022",
+      "seen_at": "2026-12-26T05:59:30.829659+00:00"
+    },
+    {
+      "story_id": "quote-henry-ford-1",
+      "seen_at": "2026-12-26T07:02:18.372791+00:00"
+    },
+    {
+      "story_id": "revyl-funding",
+      "seen_at": "2026-12-26T08:07:37.152039+00:00"
+    },
+    {
+      "story_id": "sa-vs-eng-second-test-centurion-day-one",
+      "seen_at": "2026-12-26T09:21:53.578763+00:00"
+    },
+    {
+      "story_id": "quote-richard-feynman-3",
+      "seen_at": "2026-12-26T10:33:50.710402+00:00"
+    },
+    {
+      "story_id": "oasys-now-funding",
+      "seen_at": "2026-12-26T11:38:17.663316+00:00"
+    },
+    {
+      "story_id": "gaza-four-killed-israeli-attacks-anadolu",
+      "seen_at": "2026-12-26T12:42:32.521278+00:00"
+    },
+    {
+      "story_id": "quote-larry-ellison-1",
+      "seen_at": "2026-12-26T13:45:51.761415+00:00"
+    },
+    {
+      "story_id": "einride-funding",
+      "seen_at": "2026-12-26T14:50:29.121709+00:00"
+    },
+    {
+      "story_id": "mr-irrelevant-corenswet-film-trending",
+      "seen_at": "2026-12-26T16:00:34.525506+00:00"
+    },
+    {
+      "story_id": "quote-bill-gates-1",
+      "seen_at": "2026-12-26T17:12:30.281589+00:00"
+    },
+    {
+      "story_id": "solid-funding",
+      "seen_at": "2026-12-26T18:27:18.015007+00:00"
+    },
+    {
+      "story_id": "gaza-strikes-kill-eight-civil-defence",
+      "seen_at": "2026-12-26T19:31:11.968306+00:00"
+    },
+    {
+      "story_id": "quote-john-d-rockefeller-2",
+      "seen_at": "2026-12-26T20:35:40.635557+00:00"
+    },
+    {
+      "story_id": "trivore-funding",
+      "seen_at": "2026-12-26T21:41:05.681515+00:00"
+    },
+    {
+      "story_id": "pelicans-nets-murphy-poole-former-team",
+      "seen_at": "2026-12-26T22:46:08.430035+00:00"
+    },
+    {
+      "story_id": "quote-arnold-schwarzenegger-2",
+      "seen_at": "2026-12-26T23:57:23.132969+00:00"
+    },
+    {
+      "story_id": "israel-hezbollah-chief-of-staff-strike-beirut",
+      "seen_at": "2026-12-27T01:01:36.915139+00:00"
+    },
+    {
+      "story_id": "vikings-kyler-murray-week-16-benching",
+      "seen_at": "2026-12-27T02:06:50.212208+00:00"
+    },
+    {
+      "story_id": "quote-charlie-munger-1",
+      "seen_at": "2026-12-27T03:15:54.374163+00:00"
+    },
+    {
+      "story_id": "moneymoon-funding",
+      "seen_at": "2026-12-27T04:31:15.782137+00:00"
+    },
+    {
+      "story_id": "ukraine-kyiv-power-plant-north-korean-missiles",
+      "seen_at": "2026-12-27T05:36:42.434451+00:00"
+    },
+    {
+      "story_id": "quote-oprah-winfrey-2",
+      "seen_at": "2026-12-27T06:39:42.151572+00:00"
+    },
+    {
+      "story_id": "lenora-health-funding",
+      "seen_at": "2026-12-27T07:46:14.766608+00:00"
+    },
+    {
+      "story_id": "ai-solves-math-mystery-proof",
+      "seen_at": "2026-12-27T08:51:32.986013+00:00"
+    },
+    {
+      "story_id": "quote-muhammad-ali-1",
+      "seen_at": "2026-12-27T09:55:29.572673+00:00"
+    },
+    {
+      "story_id": "petrichor-ai-funding",
+      "seen_at": "2026-12-27T11:10:51.773419+00:00"
+    },
+    {
+      "story_id": "gaza-israeli-strikes-kill-at-least-11-al-jazeera",
+      "seen_at": "2026-12-27T12:16:07.427770+00:00"
+    },
+    {
+      "story_id": "quote-mark-zuckerberg-1",
+      "seen_at": "2026-12-27T13:18:38.658840+00:00"
+    },
+    {
+      "story_id": "xios-3-ab-funding",
+      "seen_at": "2026-12-27T14:23:23.550265+00:00"
+    },
+    {
+      "story_id": "al-nassr-al-wasl-ronaldo-squad-rotation",
+      "seen_at": "2026-12-27T15:29:31.900803+00:00"
+    },
+    {
+      "story_id": "quote-michael-dell-1",
+      "seen_at": "2026-12-27T16:41:33.033348+00:00"
+    },
+    {
+      "story_id": "clixie-ai-funding",
+      "seen_at": "2026-12-27T17:55:20.252180+00:00"
+    },
+    {
+      "story_id": "iraq-militia-embassy-evacuation-warning",
+      "seen_at": "2026-12-27T19:00:10.135392+00:00"
+    },
+    {
+      "story_id": "quote-maya-angelou-1",
+      "seen_at": "2026-12-27T20:03:17.122404+00:00"
+    },
+    {
+      "story_id": "byzanlink-funding",
+      "seen_at": "2026-12-27T21:08:06.305830+00:00"
+    },
+    {
+      "story_id": "broncos-clinch-nfl-playoff-week-16",
+      "seen_at": "2026-12-27T22:20:45.569121+00:00"
+    },
+    {
+      "story_id": "quote-grace-hopper-1",
+      "seen_at": "2026-12-27T23:32:24.990477+00:00"
+    },
+    {
+      "story_id": "ukraine-homegrown-ballistic-missiles-russian-plant",
+      "seen_at": "2026-12-28T00:46:43.233415+00:00"
+    },
+    {
+      "story_id": "ceedee-lamb-uniform-fines-200k",
+      "seen_at": "2026-12-28T01:54:16.482722+00:00"
+    },
+    {
+      "story_id": "quote-eleanor-roosevelt-1",
+      "seen_at": "2026-12-28T02:56:36.795664+00:00"
+    },
+    {
+      "story_id": "clean-slate-clinic-funding",
+      "seen_at": "2026-12-28T04:11:58.986314+00:00"
+    },
+    {
+      "story_id": "russian-attacks-kill-12-ukraine-drone-incursions-europe",
+      "seen_at": "2026-12-28T05:25:50.734911+00:00"
+    },
+    {
+      "story_id": "quote-richard-branson-1",
+      "seen_at": "2026-12-28T06:38:46.646322+00:00"
+    },
+    {
+      "story_id": "pickle-funding",
+      "seen_at": "2026-12-28T07:43:57.496274+00:00"
+    },
+    {
+      "story_id": "air-force-iran-war-study-readiness",
+      "seen_at": "2026-12-28T08:49:42.575957+00:00"
+    },
+    {
+      "story_id": "quote-sergey-brin-2",
+      "seen_at": "2026-12-28T09:51:56.598658+00:00"
+    },
+    {
+      "story_id": "sky-spy-funding",
+      "seen_at": "2026-12-28T10:55:53.041372+00:00"
+    },
+    {
+      "story_id": "gaza-death-toll-nears-75000",
+      "seen_at": "2026-12-28T12:00:29.745732+00:00"
+    },
+    {
+      "story_id": "quote-marie-curie-1",
+      "seen_at": "2026-12-28T13:03:14.247377+00:00"
+    },
+    {
+      "story_id": "flyerft-funding",
+      "seen_at": "2026-12-28T14:09:45.350027+00:00"
+    },
+    {
+      "story_id": "ro-khanna-medicare-for-all-white-house-bid",
+      "seen_at": "2026-12-28T15:15:28.054619+00:00"
+    },
+    {
+      "story_id": "quote-andrew-carnegie-1",
+      "seen_at": "2026-12-28T16:17:45.361252+00:00"
+    },
+    {
+      "story_id": "agentwork-funding",
+      "seen_at": "2026-12-28T17:22:54.410112+00:00"
+    },
+    {
+      "story_id": "russia-modest-new-year-war-costs",
+      "seen_at": "2026-12-28T18:28:02.588328+00:00"
+    },
+    {
+      "story_id": "quote-theodore-roosevelt-2",
+      "seen_at": "2026-12-28T19:31:34.300349+00:00"
+    },
+    {
+      "story_id": "sky-spy-funding",
+      "seen_at": "2026-12-28T20:39:46.692200+00:00"
+    },
+    {
+      "story_id": "bomb-cyclone-nor-easter-east-coast-deaths-outages",
+      "seen_at": "2026-12-28T21:53:45.529903+00:00"
+    },
+    {
+      "story_id": "quote-eric-schmidt-1",
+      "seen_at": "2026-12-28T23:05:05.292438+00:00"
+    },
+    {
+      "story_id": "us-strikes-cuba-escalation",
+      "seen_at": "2026-12-29T00:23:37.888030+00:00"
+    },
+    {
+      "story_id": "simone-biles-hermes-bag-flight",
+      "seen_at": "2026-12-29T01:38:33.338433+00:00"
+    },
+    {
+      "story_id": "quote-jensen-huang-1",
+      "seen_at": "2026-12-29T02:40:59.351469+00:00"
+    },
+    {
+      "story_id": "sky-spy-funding",
+      "seen_at": "2026-12-29T03:53:10.853570+00:00"
+    },
+    {
+      "story_id": "putin-admits-missile-entered-finland",
+      "seen_at": "2026-12-29T04:58:57.739384+00:00"
+    },
+    {
+      "story_id": "quote-jack-ma-1",
+      "seen_at": "2026-12-29T06:10:56.891043+00:00"
+    },
+    {
+      "story_id": "trivore-funding",
+      "seen_at": "2026-12-29T07:16:08.996863+00:00"
+    },
+    {
+      "story_id": "william-kennedy-dies-98",
+      "seen_at": "2026-12-29T08:20:25.986095+00:00"
+    },
+    {
+      "story_id": "quote-winston-churchill-1",
+      "seen_at": "2026-12-29T09:23:01.068264+00:00"
+    },
+    {
+      "story_id": "ascertain-funding",
+      "seen_at": "2026-12-29T10:36:56.486629+00:00"
+    },
+    {
+      "story_id": "science-physicists-use-light-to-see-an-atom-without-actually-illuminating-it",
+      "seen_at": "2026-12-29T11:41:21.632330+00:00"
+    },
+    {
+      "story_id": "quote-john-f-kennedy-4",
+      "seen_at": "2026-12-29T12:43:45.617979+00:00",
+      "track": "reflective-dreams-become-real.m4a"
+    },
+    {
+      "story_id": "aniai-funding",
+      "seen_at": "2026-12-29T13:48:52.303313+00:00"
+    },
+    {
+      "story_id": "silicon-valley-ceo-h1b-visa-fraud-guilty-plea",
+      "seen_at": "2026-12-29T14:53:45.758630+00:00"
+    },
+    {
+      "story_id": "quote-mahatma-gandhi-3",
+      "seen_at": "2026-12-29T15:57:12.370190+00:00"
+    },
+    {
+      "story_id": "plastic-labs-funding",
+      "seen_at": "2026-12-29T17:02:18.352364+00:00",
+      "track": "tech-raving-energy.m4a"
+    },
+    {
+      "story_id": "science-mit-engineers-turn-plastic-waste-into-food-ingredients",
+      "seen_at": "2026-12-29T18:08:25.132981+00:00",
+      "track": "tech-cipher.m4a"
+    },
+    {
+      "story_id": "quote-helen-keller-6",
+      "seen_at": "2026-12-29T19:17:45.317320+00:00",
+      "track": "calm-energizing.m4a"
+    },
+    {
+      "story_id": "vessla-funding",
+      "seen_at": "2026-12-29T20:24:09.222328+00:00",
+      "track": "tech-jerry-five.m4a"
+    },
+    {
+      "story_id": "benfica-sporting-primeira-liga-derby",
+      "seen_at": "2026-12-29T21:30:11.551749+00:00"
+    },
+    {
+      "story_id": "quote-carl-sagan-5",
+      "seen_at": "2026-12-29T22:42:17.360875+00:00",
+      "track": "wonder-unwritten-return.m4a"
+    },
+    {
+      "story_id": "science-video-game-played-inside-fmri-scanner-maps-11-brain-regions-people-use-to-naviga",
+      "seen_at": "2026-12-29T23:48:55.332237+00:00",
+      "track": "wonder-ether-vox.m4a"
+    },
+    {
+      "story_id": "star-wars-kotor-remake-saber-ceo",
+      "seen_at": "2026-12-30T00:56:38.836220+00:00",
+      "track": "driving-realizer.m4a"
+    },
+    {
+      "story_id": "quote-mark-twain-4",
+      "seen_at": "2026-12-30T02:00:03.022803+00:00"
+    },
+    {
+      "story_id": "quote-benjamin-franklin-4",
+      "seen_at": "2026-12-30T03:12:40.404481+00:00",
+      "track": "playful-hyperfun.m4a"
+    },
+    {
+      "story_id": "science-ai-agents-helped-researchers-beat-human-competitors-in-top-cosmology-contest",
+      "seen_at": "2026-12-30T04:18:29.918323+00:00",
+      "track": "tech-space-jazz.m4a"
+    },
+    {
+      "story_id": "quote-ralph-waldo-emerson-4",
+      "seen_at": "2026-12-30T05:24:31.059451+00:00",
+      "track": "uplifting-life-of-riley.m4a"
+    },
+    {
+      "story_id": "ray-systems-funding",
+      "seen_at": "2026-12-30T06:30:34.326688+00:00",
+      "track": "driving-thinking-out-loud.m4a"
+    },
+    {
+      "story_id": "wendys-acquires-143-restaurants-meritage-bankruptcy",
+      "seen_at": "2026-12-30T07:44:19.063054+00:00"
+    },
+    {
+      "story_id": "quote-frederick-douglass-4",
+      "seen_at": "2026-12-30T08:56:29.939448+00:00"
+    },
+    {
+      "story_id": "algodin-funding",
+      "seen_at": "2026-12-30T10:01:37.219082+00:00",
+      "track": "tech-fantasia-fantasia.m4a"
+    },
+    {
+      "story_id": "science-stretchable-gold-electrodes-monitor-organ-signals-and-deliver-stimulation-only-w",
+      "seen_at": "2026-12-30T11:07:16.936007+00:00",
+      "track": "wonder-aquarium.m4a"
+    },
+    {
+      "story_id": "quote-booker-t-washington-4",
+      "seen_at": "2026-12-30T12:12:17.249393+00:00",
+      "track": "uplifting-wholesome.m4a"
+    },
+    {
+      "story_id": "quote-abraham-lincoln-1",
+      "seen_at": "2026-12-30T13:15:50.516186+00:00",
+      "track": "epic-the-descent.m4a"
+    },
+    {
+      "story_id": "gucci-kering-milked-like-cows-remark-shares-fall",
+      "seen_at": "2026-12-30T14:20:43.647773+00:00",
+      "track": "tense-man-down.m4a"
+    },
+    {
+      "story_id": "quote-stephen-hawking-3",
+      "seen_at": "2026-12-30T15:30:28.939406+00:00"
+    },
+    {
+      "story_id": "rerun-funding",
+      "seen_at": "2026-12-30T16:35:18.923120+00:00",
+      "track": "tech-werq.m4a"
+    },
+    {
+      "story_id": "science-scientists-build-world-s-first-chip-based-encryption-network-that-runs-93-miles",
+      "seen_at": "2026-12-30T17:40:42.816840+00:00",
+      "track": "tech-newer-wave.m4a"
+    },
+    {
+      "story_id": "quote-franklin-d-roosevelt-2",
+      "seen_at": "2026-12-30T18:45:00.035592+00:00",
+      "track": "reflective-on-the-shore.m4a"
+    },
+    {
+      "story_id": "quote-satya-nadella-2",
+      "seen_at": "2026-12-30T19:48:11.382967+00:00",
+      "track": "uplifting-nowhere-land.m4a"
+    },
+    {
+      "story_id": "pedro-pascal-film-flop-retort",
+      "seen_at": "2026-12-30T20:55:09.025485+00:00"
+    },
+    {
+      "story_id": "quote-neil-armstrong-2",
+      "seen_at": "2026-12-30T22:05:28.387381+00:00",
+      "track": "calm-senbazuru.m4a"
+    },
+    {
+      "story_id": "science-xiaomi-robots-fold-3-294-boxes-in-20-hour-factory-run-powered-by-new-foundation",
+      "seen_at": "2026-12-30T23:11:34.819467+00:00",
+      "track": "tech-laser-groove.m4a"
+    },
+    {
+      "story_id": "hyundai-kia-80m-engine-fire-settlement",
+      "seen_at": "2026-12-31T00:19:45.589041+00:00",
+      "track": "tense-rynos-theme.m4a"
+    },
+    {
+      "story_id": "quote-charles-darwin-1",
+      "seen_at": "2026-12-31T01:23:25.257353+00:00"
+    },
+    {
+      "story_id": "quote-marc-andreessen-1",
+      "seen_at": "2026-12-31T02:33:16.812909+00:00",
+      "track": "driving-funkorama.m4a"
+    },
+    {
+      "story_id": "science-genetically-engineered-t-cells-inch-closer-to-defeating-solid-cancers",
+      "seen_at": "2026-12-31T03:39:32.074133+00:00",
+      "track": "uplifting-neon-laser-horizon.m4a"
+    },
+    {
+      "story_id": "quote-walt-disney-1",
+      "seen_at": "2026-12-31T04:44:09.194235+00:00",
+      "track": "wonder-dream-catcher.m4a"
+    },
+    {
+      "story_id": "quote-dwight-d-eisenhower-1",
+      "seen_at": "2026-12-31T05:48:04.634116+00:00",
+      "track": "epic-long-road-ahead.m4a"
+    },
+    {
+      "story_id": "adam-driver-x-men-mister-sinister",
+      "seen_at": "2026-12-31T06:52:44.983215+00:00"
+    },
+    {
+      "story_id": "quote-amelia-earhart-1",
+      "seen_at": "2026-12-31T07:55:35.676841+00:00"
+    },
+    {
+      "story_id": "quote-linus-torvalds-1",
+      "seen_at": "2026-12-31T09:02:56.630357+00:00",
+      "track": "driving-beauty-flow.m4a"
+    },
+    {
+      "story_id": "science-video-unitree-humanoid-learns-ball-in-cup-trick-in-under-24-hours-makes-100-catc",
+      "seen_at": "2026-12-31T10:08:50.188968+00:00",
+      "track": "tech-miami-nights-extended-theme.m4a"
+    },
+    {
+      "story_id": "quote-larry-page-1",
+      "seen_at": "2026-12-31T11:13:36.031638+00:00",
+      "track": "uplifting-odyssey.m4a"
+    },
+    {
+      "story_id": "quote-ray-dalio-1",
+      "seen_at": "2026-12-31T12:17:07.555594+00:00",
+      "track": "reflective-past-sadness.m4a"
+    },
+    {
+      "story_id": "kashmir-village-avalanche",
+      "seen_at": "2026-12-31T13:23:01.434152+00:00",
+      "track": "reflective-immersed.m4a"
+    },
+    {
+      "story_id": "quote-nikola-tesla-1",
+      "seen_at": "2026-12-31T14:26:30.975325+00:00"
+    },
+    {
+      "story_id": "vocals-funding",
+      "seen_at": "2026-12-31T15:41:22.590819+00:00",
+      "track": "tech-mesmerizing-galaxy.m4a"
+    },
+    {
+      "story_id": "science-ai-powered-approach-could-unlock-more-powerful-magnets-for-fusion-energy",
+      "seen_at": "2026-12-31T16:47:58.034184+00:00",
+      "track": "tech-aerosol-of-my-love.m4a"
+    },
+    {
+      "story_id": "quote-sam-altman-7",
+      "seen_at": "2026-12-31T17:58:36.984558+00:00",
+      "track": "driving-twisting.m4a"
+    },
+    {
+      "story_id": "quote-paul-graham-7",
+      "seen_at": "2026-12-31T19:02:33.467743+00:00",
+      "track": "driving-neo-western.m4a"
+    },
+    {
+      "story_id": "penn-state-terry-smith-parts-ways-2027",
+      "seen_at": "2026-12-31T20:07:15.461109+00:00"
+    },
+    {
+      "story_id": "quote-steve-jobs-8",
+      "seen_at": "2026-12-31T21:19:04.204814+00:00",
+      "track": "driving-pyro-flow.m4a"
+    },
+    {
+      "story_id": "science-world-first-china-completes-mw-scale-seawater-hydrogen-trial-with-99-99-pure-out",
+      "seen_at": "2026-12-31T22:24:10.335200+00:00",
+      "track": "tech-killing-time.m4a"
+    },
+    {
+      "story_id": "davido-cnn-new-years-eve-performance",
+      "seen_at": "2026-12-31T23:31:41.393428+00:00",
+      "track": "playful-funky-chunk.m4a"
+    },
+    {
+      "story_id": "quote-warren-buffett-11",
+      "seen_at": "2027-01-01T00:34:32.980373+00:00"
+    },
+    {
+      "story_id": "quote-jeff-bezos-1",
+      "seen_at": "2027-01-01T01:46:33.966676+00:00",
+      "track": "driving-brain-dance.m4a"
+    },
+    {
+      "story_id": "science-nasa-s-osiris-apex-probe-used-earth-as-a-stand-in-to-practice-hunting-for-habita",
+      "seen_at": "2027-01-01T02:52:34.593961+00:00",
+      "track": "wonder-impact-prelude.m4a"
+    },
+    {
+      "story_id": "quote-elon-musk-1",
+      "seen_at": "2027-01-01T03:55:49.995622+00:00",
+      "track": "epic-undaunted.m4a"
+    },
+    {
+      "story_id": "quote-albert-einstein-2",
+      "seen_at": "2027-01-01T04:58:50.752664+00:00",
+      "track": "calm-crinoline-dreams.m4a"
+    },
+    {
+      "story_id": "alicia-keys-hosts-2027-grammys",
+      "seen_at": "2027-01-01T06:03:39.802556+00:00"
+    },
+    {
+      "story_id": "quote-nelson-mandela-4",
+      "seen_at": "2027-01-01T07:15:22.387105+00:00"
+    },
+    {
+      "story_id": "quote-thomas-edison-1",
+      "seen_at": "2027-01-01T08:27:36.735298+00:00",
+      "track": "driving-movement-proposition.m4a"
+    },
+    {
+      "story_id": "science-this-invisible-light-could-make-indoor-air-safer",
+      "seen_at": "2027-01-01T09:34:15.459217+00:00",
+      "track": "tech-ethernight-club.m4a"
+    },
+    {
+      "story_id": "quote-michael-jordan-2",
+      "seen_at": "2027-01-01T10:38:15.522763+00:00",
+      "track": "epic-hiding-your-reality.m4a"
+    },
+    {
+      "story_id": "quote-tim-cook-3",
+      "seen_at": "2027-01-01T11:41:33.230464+00:00",
+      "track": "epic-strength-of-the-titans.m4a"
+    },
+    {
+      "story_id": "nancy-mace-ethics-review-housing-charges",
+      "seen_at": "2027-01-01T12:50:20.556760+00:00",
+      "track": "tense-river-of-io.m4a"
+    },
+    {
+      "story_id": "quote-henry-ford-3",
+      "seen_at": "2027-01-01T13:53:52.252132+00:00"
+    },
+    {
+      "story_id": "quote-richard-feynman-6",
+      "seen_at": "2027-01-01T15:06:04.320887+00:00",
+      "track": "wonder-envision.m4a"
+    },
+    {
+      "story_id": "science-google-scientists-reverse-quantum-scrambling-measure-magnetic-field-using-49-qub",
+      "seen_at": "2027-01-01T16:11:54.150203+00:00",
+      "track": "wonder-soaring.m4a"
+    },
+    {
+      "story_id": "quote-larry-ellison-2",
+      "seen_at": "2027-01-01T17:16:15.502666+00:00",
+      "track": "uplifting-angel-share.m4a"
+    },
+    {
+      "story_id": "space-factory-funding",
+      "seen_at": "2027-01-01T18:22:17.453940+00:00",
+      "track": "driving-loopster.m4a"
+    },
+    {
+      "story_id": "bezos-ai-three-day-workweek-predictions",
+      "seen_at": "2027-01-01T19:27:44.155933+00:00"
+    },
+    {
+      "story_id": "quote-bill-gates-3",
+      "seen_at": "2027-01-01T20:38:15.420118+00:00",
+      "track": "reflective-disquiet.m4a"
+    },
+    {
+      "story_id": "science-milestone-cancer-vaccine-hints-at-what-comes-next",
+      "seen_at": "2027-01-01T21:44:01.352625+00:00",
+      "track": "uplifting-who-likes-to-party.m4a"
+    },
+    {
+      "story_id": "aj-dybantsa-wizards-draymond-green-rumors",
+      "seen_at": "2027-01-01T22:51:33.376682+00:00",
+      "track": "driving-impact-allegretto.m4a"
+    },
+    {
+      "story_id": "quote-john-d-rockefeller-1",
+      "seen_at": "2027-01-01T23:54:36.790906+00:00"
+    },
+    {
+      "story_id": "quote-arnold-schwarzenegger-1",
+      "seen_at": "2027-01-02T00:57:33.542516+00:00",
+      "track": "driving-voltaic.m4a"
+    },
+    {
+      "story_id": "science-curved-chip-wiring-passes-electrical-tests-at-an-18nm-pitch-using-high-na-euv",
+      "seen_at": "2027-01-02T02:10:44.707895+00:00",
+      "track": "tech-getting-it-done.m4a"
+    },
+    {
+      "story_id": "quote-charlie-munger-3",
+      "seen_at": "2027-01-02T03:14:21.170617+00:00",
+      "track": "driving-delightful-d.m4a"
+    },
+    {
+      "story_id": "quote-oprah-winfrey-1",
+      "seen_at": "2027-01-02T04:17:32.146822+00:00",
+      "track": "uplifting-nonstop.m4a"
+    },
+    {
+      "story_id": "neemias-queta-jaren-jackson-shoving-match",
+      "seen_at": "2027-01-02T05:23:11.743767+00:00"
+    },
+    {
+      "story_id": "quote-muhammad-ali-3",
+      "seen_at": "2027-01-02T06:36:05.450798+00:00"
+    },
+    {
+      "story_id": "intodna-funding",
+      "seen_at": "2027-01-02T07:50:22.965694+00:00",
+      "track": "driving-outfoxing-the-fox.m4a"
+    },
+    {
+      "story_id": "science-new-multi-ion-optical-clocks-boost-stability-and-measure-time-to-17-digit-precis",
+      "seen_at": "2027-01-02T09:04:35.587411+00:00",
+      "track": "wonder-enchanted-journey.m4a"
+    },
+    {
+      "story_id": "quote-mark-zuckerberg-2",
+      "seen_at": "2027-01-02T10:08:28.037939+00:00",
+      "track": "uplifting-adding-the-sun.m4a"
+    },
+    {
+      "story_id": "quote-michael-dell-2",
+      "seen_at": "2027-01-02T11:11:51.823932+00:00",
+      "track": "uplifting-reunited.m4a"
+    },
+    {
+      "story_id": "brighton-vs-man-united-premier-league-preview",
+      "seen_at": "2027-01-02T12:17:35.906137+00:00",
+      "track": "driving-deep-haze.m4a"
+    }
+  ],
+  "updated_at": "2027-01-02T12:19:08.979573+00:00"
+}

@@ -1,0 +1,206 @@
+{
+  "generated_at": "2027-01-02T00:56:45.638180+00:00",
+  "list_history": {},
+  "tweets": [
+    {
+      "id": 0,
+      "text": "Notre Dame and Utah are set for a College Football Playoff semifinal, and first looks at the matchup are drawing strong US search interest right now.",
+      "topic": "College football playoff",
+      "kind": "trending",
+      "subject": "",
+      "used": true,
+      "posted_at": "2027-01-02T00:56:51.062834+00:00",
+      "post_id": "2139163973740019862"
+    },
+    {
+      "id": 1,
+      "text": "Shareholders of Perion approved a $420 million sale to India's Affle after a rival bid collapsed. Does the deal close on the approved terms, or does another bidder re-enter?",
+      "topic": "venture: Perion sale to Affle",
+      "kind": "market",
+      "subject": "",
+      "used": true,
+      "posted_at": "2027-01-02T02:08:25.442677+00:00",
+      "post_id": "2139181984542769442"
+    },
+    {
+      "id": 2,
+      "text": "US and Israel have launched new airstrikes against Iran after a months-long lull in fighting, according to Reuters. Iran has warned against new attacks. What happens to oil prices and shipping in the Gulf next?",
+      "topic": "Iran strikes",
+      "kind": "war",
+      "subject": "",
+      "used": true,
+      "posted_at": "2027-01-02T03:26:28.789292+00:00",
+      "post_id": "2139201627995164783"
+    },
+    {
+      "id": 3,
+      "text": "Heavy rain in Pasadena has forced the Rose Bowl to be postponed to Saturday, and a section of Angeles Forest Highway collapsed during the California storm, per live updates.",
+      "topic": "California storm",
+      "kind": "trending",
+      "subject": "",
+      "used": true,
+      "posted_at": "2027-01-02T04:39:18.640459+00:00",
+      "post_id": "2139219956424163446"
+    },
+    {
+      "id": 4,
+      "text": "The Colorado River District nearly secures $99M to buy Shoshone, according to the Aspen Daily News. The district still needs to finish the funding before the acquisition can close.",
+      "topic": "deals: Colorado River District Shoshone acquisition",
+      "kind": "market",
+      "subject": "",
+      "used": true,
+      "posted_at": "2027-01-02T05:54:27.577102+00:00",
+      "post_id": "2139238868499009732"
+    },
+    {
+      "id": 5,
+      "text": "The UK has withdrawn embassy staff from Iran as Trump weighs major military strikes, CNBC reports.",
+      "topic": "Iran diplomacy",
+      "kind": "war",
+      "subject": "",
+      "used": true,
+      "posted_at": "2027-01-02T07:07:10.126993+00:00",
+      "post_id": "2139257165928169776"
+    },
+    {
+      "id": 6,
+      "text": "Outgoing Gov. Gavin Newsom has commuted 167 death sentences, and is urging the California Supreme Court to take more action, according to the Los Angeles Times.",
+      "topic": "Newsom death sentence commutations",
+      "kind": "trending",
+      "subject": "",
+      "used": true,
+      "posted_at": "2027-01-02T08:20:26.254611+00:00",
+      "post_id": "2139275605640093921"
+    },
+    {
+      "id": 7,
+      "text": "Rocket Lab has completed its Iridium acquisition and plans a next-generation satellite constellation, according to CompositesWorld. No deal value was included in the report.",
+      "topic": "venture: Rocket Lab completes Iridium acquisition",
+      "kind": "market",
+      "subject": "",
+      "used": true,
+      "posted_at": "2027-01-02T09:27:54.370944+00:00",
+      "post_id": "2139292584614756387"
+    },
+    {
+      "id": 8,
+      "text": "Cuban officials say drones built at a military site hit in a US strike were strictly for defense, Reuters reports. Cuba has acknowledged producing military drones.",
+      "topic": "Cuba strikes",
+      "kind": "war",
+      "subject": "",
+      "used": true,
+      "posted_at": "2027-01-02T10:40:58.152764+00:00",
+      "post_id": "2139310973840220420"
+    },
+    {
+      "id": 9,
+      "text": "Wisconsin's governor has commuted the life sentence of Brendan Dassey, the subject of 'Making a Murderer,' according to The Guardian.",
+      "topic": "Brendan Dassey sentence commuted",
+      "kind": "trending",
+      "subject": "",
+      "used": true,
+      "posted_at": "2027-01-02T11:54:30.574035+00:00",
+      "post_id": "2139329480845869556"
+    },
+    {
+      "id": 10,
+      "text": "Insulet stock fell 51% in 2026 as three rivals line up patch pumps, according to 24/7 Wall St.",
+      "topic": "markets: Insulet shares",
+      "kind": "market",
+      "subject": "",
+      "used": false,
+      "posted_at": null,
+      "post_id": null
+    },
+    {
+      "id": 11,
+      "text": "Israeli strikes killed at least 18 people in Gaza, according to AP, citing Gaza health officials. Turkey and Israel's Arab Joint List have condemned the attacks.",
+      "topic": "Gaza strikes",
+      "kind": "war",
+      "subject": "",
+      "used": false,
+      "posted_at": null,
+      "post_id": null
+    },
+    {
+      "id": 12,
+      "text": "Lizzo and her boyfriend Myke Wright have broken up after more than five years of dating, according to E! News.",
+      "topic": "Lizzo breakup",
+      "kind": "trending",
+      "subject": "",
+      "used": false,
+      "posted_at": null,
+      "post_id": null
+    },
+    {
+      "id": 13,
+      "text": "AmEx stock is 22% below its record and trades at 15 times forward earnings, according to 24/7 Wall St.",
+      "topic": "markets: American Express shares",
+      "kind": "market",
+      "subject": "",
+      "used": false,
+      "posted_at": null,
+      "post_id": null
+    },
+    {
+      "id": 14,
+      "text": "Missile alerts sounded across Ukraine minutes after the US-brokered New Year ceasefire ended, NBC News reports. Will talks on a new truce resume?",
+      "topic": "Ukraine ceasefire",
+      "kind": "war",
+      "subject": "",
+      "used": false,
+      "posted_at": null,
+      "post_id": null
+    },
+    {
+      "id": 15,
+      "text": "A JetBlue plane was evacuated in Florida after landing with its nose gear up, according to The New York Times.",
+      "topic": "JetBlue nose gear evacuation",
+      "kind": "trending",
+      "subject": "",
+      "used": false,
+      "posted_at": null,
+      "post_id": null
+    },
+    {
+      "id": 16,
+      "text": "U.S. stocks fell for a third straight day as Wall Street's losses mounted in the final stretch of 2026, according to seMissourian.",
+      "topic": "markets: US stocks third straight decline",
+      "kind": "market",
+      "subject": "",
+      "used": false,
+      "posted_at": null,
+      "post_id": null
+    },
+    {
+      "id": 17,
+      "text": "Smoke rose after a deadly military strike on a Colombian armed group, Reuters reports.",
+      "topic": "Colombia strike",
+      "kind": "war",
+      "subject": "",
+      "used": false,
+      "posted_at": null,
+      "post_id": null
+    },
+    {
+      "id": 18,
+      "text": "A truck explosion in New York City injured 8 people, and the mayor says the blast appears to be accidental, according to CBS News.",
+      "topic": "New York City truck explosion",
+      "kind": "trending",
+      "subject": "",
+      "used": false,
+      "posted_at": null,
+      "post_id": null
+    },
+    {
+      "id": 19,
+      "text": "Amazon was the only hyperscaler stock to beat the Nasdaq-100 in 2026, according to 24/7 Wall St. Which of the other hyperscalers fell furthest behind the index?",
+      "topic": "markets: Amazon vs Nasdaq-100",
+      "kind": "market",
+      "subject": "",
+      "used": false,
+      "posted_at": null,
+      "post_id": null
+    }
+  ]
+}
